@@ -1,0 +1,501 @@
+{
+ "version": "2026-11-21.1",
+ "retrieved_on": "2026-11-21",
+ "disclaimer": "Paraphrased from official U.S. government pages by an automated pass on 2026-11-21 (page text read through a summariser, not verbatim). Not legal advice. Confirm anything that matters with the school's Designated School Official (DSO) or a qualified immigration attorney. Entries older than 90 days, or marked needs_recheck, are treated as stale by the engine.",
+ "not_covered": [
+  "eCFR regulation text (blocked by a redirect)",
+  "the F-1 Form I-766 card description page (404)",
+  "ICE STEM OPT hub page (404)",
+  "USCIS cap-gap and cap-season pages at the guessed URLs (404)",
+  "whether employers may ask application questions about citizenship or sponsorship: not found on any fetched official page"
+ ],
+ "entries": [
+  {
+   "id": "f1_status_and_employment",
+   "topic": "F-1 status and employment",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+   "retrieved_on": "2026-11-21",
+   "page_date": "11/20/2025",
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors",
+     "page_date": "January 24, 2025"
+    }
+   ],
+   "rules": [
+    {
+     "text": "F-1 is a student category (academic or vocational students); the students overview page does not itself explain employment.",
+     "applies_when": "general",
+     "cfr": "none"
+    },
+    {
+     "text": "On-campus work is allowed after the first academic year, subject to conditions and restrictions.",
+     "applies_when": "F-1 student",
+     "cfr": "none"
+    },
+    {
+     "text": "Off-campus work is not allowed during the first academic year.",
+     "applies_when": "first academic year",
+     "cfr": "none"
+    },
+    {
+     "text": "After the first year the listed off-campus categories are CPT, OPT (pre- or post-completion) and the STEM OPT extension; case-by-case relief such as severe economic hardship is also mentioned.",
+     "applies_when": "off-campus work",
+     "cfr": "none"
+    },
+    {
+     "text": "Off-campus training must relate to the field of study and be authorized before any work starts, by the DSO and USCIS as applicable.",
+     "applies_when": "practical training",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "cpt",
+   "topic": "Curricular Practical Training",
+   "source_url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-curricular-practical-training-cpt",
+   "retrieved_on": "2026-11-21",
+   "page_date": "August 24, 2026",
+   "sources": [
+    {
+     "url": "https://www.ice.gov/sevis/practical-training",
+     "page_date": "Updated 12/10/2024"
+    },
+    {
+     "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-5",
+     "page_date": "Current as of November 20, 2026"
+    }
+   ],
+   "rules": [
+    {
+     "text": "A DSO authorizes CPT in SEVIS and it prints on the Form I-20; CPT must be authorized before work begins.",
+     "applies_when": "F-1 CPT",
+     "cfr": "8 CFR 214.2(f)(10), 214.2(f)(10)(i)"
+    },
+    {
+     "text": "CPT is for one specific employer and one specific period; a separate authorization is needed per employer and per segment.",
+     "applies_when": "always",
+     "cfr": "8 CFR 214.2(f)(10)(i)"
+    },
+    {
+     "text": "Eligibility: full-time enrollment for at least one full academic year (graduate programs that require earlier training are an exception); training must be integral to the curriculum and related to the major.",
+     "applies_when": "CPT request",
+     "cfr": "8 CFR 214.2(f)(10)(i)"
+    },
+    {
+     "text": "Part-time CPT is 20 hours or fewer per week; full-time is more than 20 (the DSO sets this per school policy).",
+     "applies_when": "always",
+     "cfr": "none"
+    },
+    {
+     "text": "Official pages word the effect of full-time CPT on OPT slightly differently: one year of full-time CPT (Study in the States), 12 or more months (ICE), one year or more at the same level (USCIS Policy Manual). Part-time CPT does not affect OPT (ICE).",
+     "applies_when": "full-time CPT",
+     "cfr": "see Policy Manual list"
+    },
+    {
+     "text": "No USCIS application or EAD is needed for CPT (USCIS Policy Manual).",
+     "applies_when": "CPT",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [
+    "the studyinthestates.dhs.gov/students/work/curricular-practical-training URL returned 404"
+   ],
+   "volatile": true,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "post_completion_opt",
+   "topic": "Post-completion OPT",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+   "retrieved_on": "2026-11-21",
+   "page_date": "11/25/2024",
+   "sources": [
+    {
+     "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt",
+     "page_date": "May 19, 2025"
+    },
+    {
+     "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/unemployment-counter",
+     "page_date": "July 27, 2026"
+    }
+   ],
+   "rules": [
+    {
+     "text": "Up to 12 months of OPT per education level; pre-completion OPT time is subtracted from post-completion time.",
+     "applies_when": "F-1 OPT",
+     "cfr": "8 CFR 214.2(f)(10) through (13)"
+    },
+    {
+     "text": "The DSO recommends OPT in SEVIS and endorses the I-20; USCIS decides the Form I-765. The DSO does not file the application.",
+     "applies_when": "always",
+     "cfr": "8 CFR 214.2(f)(10)"
+    },
+    {
+     "text": "The student may not start OPT until USCIS approves the I-765 and the student has the EAD, and may not start before the start date on the EAD.",
+     "applies_when": "always",
+     "cfr": "8 CFR 274a.12(c)(3)"
+    },
+    {
+     "text": "Filing: after the DSO's SEVIS entry and within 30 days of it; up to 90 days before completing the degree and no later than 60 days after; the post-completion start date must be on or after the program end date and no more than 60 days after it; the end date cannot be more than 12 months after the start.",
+     "applies_when": "post-completion OPT",
+     "cfr": "8 CFR 214.2(f)(11)"
+    },
+    {
+     "text": "Post-completion OPT must be at least 20 hours per week.",
+     "applies_when": "always",
+     "cfr": "none"
+    },
+    {
+     "text": "Unemployment limit of 90 days total (SEVIS pages; the USCIS OPT page itself does not state it).",
+     "applies_when": "post-completion OPT",
+     "cfr": "8 CFR 214.2(f)(10)(ii)(E)"
+    }
+   ],
+   "caveats": [],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "pre_completion_opt",
+   "topic": "Pre-completion OPT",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+   "retrieved_on": "2026-11-21",
+   "page_date": "11/25/2024",
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-5",
+     "page_date": "Current as of November 20, 2026"
+    }
+   ],
+   "rules": [
+    {
+     "text": "May apply after one full academic year of full-time enrollment (the Policy Manual adds: or within 90 days of completing it).",
+     "applies_when": "pre-completion OPT",
+     "cfr": "none"
+    },
+    {
+     "text": "Part-time (20 hours or less) while school is in session; full-time when school is not in session; time used reduces post-completion OPT.",
+     "applies_when": "pre-completion OPT",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "stem_opt",
+   "topic": "STEM OPT extension",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt",
+   "retrieved_on": "2026-11-21",
+   "page_date": "01/30/2026",
+   "sources": [
+    {
+     "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-stem-optional-practical-training-opt",
+     "page_date": "July 27, 2026"
+    },
+    {
+     "url": "https://studyinthestates.dhs.gov/stem-opt-hub/additional-resources/stem-opt-extension-overview",
+     "page_date": "April 28, 2025"
+    }
+   ],
+   "rules": [
+    {
+     "text": "A 24-month extension for a bachelor's, master's or doctoral degree in a field on the DHS STEM Designated Degree Program List; the school must be SEVP-certified and accredited; the degree must be earned within the prior 10 years (Study in the States).",
+     "applies_when": "active post-completion OPT",
+     "cfr": "8 CFR 214.2(f)(10)(ii)(C)"
+    },
+    {
+     "text": "The employer must be enrolled in E-Verify and in good standing, have an EIN, run a formal training program and offer comparable opportunities; the student works at least 20 hours per week.",
+     "applies_when": "STEM OPT",
+     "cfr": "8 CFR 214.2(f)(10)(ii)(C)"
+    },
+    {
+     "text": "Form I-983 is signed by the employer; material changes need a modified I-983; early departure must be reported to the DSO (5 business days per USCIS and Study in the States, 10 days per the ICE page).",
+     "applies_when": "STEM OPT",
+     "cfr": "none"
+    },
+    {
+     "text": "Timing: USCIS says file up to 90 days before current OPT expires and within 60 days after the DSO's recommendation; Study in the States says USCIS must receive it within 60 days of the recommendation and no later than the OPT end date. A timely pending application allows work for up to 180 days after the EAD expires.",
+     "applies_when": "STEM OPT",
+     "cfr": "none"
+    },
+    {
+     "text": "Unemployment limit is 150 days in total, counting days used in post-completion OPT.",
+     "applies_when": "STEM OPT",
+     "cfr": "8 CFR 214.2(f)(10)(ii)(E)"
+    }
+   ],
+   "caveats": [
+    "the STEM Designated Degree Program List is linked as PDFs of different vintages (2022 and 2024) with no stated update schedule",
+    "ice.gov/sevis/stem-opt-hub returned 404"
+   ],
+   "volatile": true,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "employment_authorization_document",
+   "topic": "Employment Authorization Document and Form I-765",
+   "source_url": "https://www.uscis.gov/i-765",
+   "retrieved_on": "2026-11-21",
+   "page_date": "11/19/2026",
+   "sources": [],
+   "rules": [
+    {
+     "text": "The Form I-765 page does not mention F-1 students or label codes as pre-completion OPT, post-completion OPT, STEM OPT or CPT.",
+     "applies_when": "n/a",
+     "cfr": "none"
+    },
+    {
+     "text": "Its filing-timing table lists (c)(3)(A), (c)(3)(B) and (c)(3)(C) with the timing windows described there; CPT needs no I-765 or EAD (USCIS Policy Manual).",
+     "applies_when": "filing I-765",
+     "cfr": "none"
+    },
+    {
+     "text": "An approved EAD card typically takes about 2 weeks to produce; the student may not start before the start date on the EAD (Study in the States OPT page).",
+     "applies_when": "always",
+     "cfr": "8 CFR 274a.12(c)(3)"
+    }
+   ],
+   "caveats": [
+    "the Form I-766 page returned 404, so what the card shows is not recorded here",
+    "the mapping of category codes to OPT and CPT is not confirmed from the official pages"
+   ],
+   "volatile": true,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "h1b_basics",
+   "topic": "H-1B specialty occupation",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+   "retrieved_on": "2026-11-21",
+   "page_date": "09/21/2026",
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process",
+     "page_date": "09/21/2026"
+    },
+    {
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students",
+     "page_date": "January 17, 2025"
+    }
+   ],
+   "rules": [
+    {
+     "text": "The employer or its agent files Form I-129; a DOL-certified Labor Condition Application accompanies the petition. Self-petitioning by the beneficiary is not described on the page.",
+     "applies_when": "H-1B",
+     "cfr": "8 CFR 214.2(h)(4)"
+    },
+    {
+     "text": "The cap is 65,000 plus 20,000 for U.S. master's degree holders per fiscal year; some employers are cap-exempt.",
+     "applies_when": "new H-1B",
+     "cfr": "none"
+    },
+    {
+     "text": "Cap-subject petitions need a valid selected electronic registration for the same beneficiary and fiscal year unless suspended; the prospective petitioner registers; each registration covers one beneficiary.",
+     "applies_when": "cap-subject",
+     "cfr": "none"
+    },
+    {
+     "text": "Cap-gap: for an F-1 student with a timely filed, selected cap-subject petition and change of status request, F-1 status and work authorization run to April 1 of the requested fiscal year or the validity start date, whichever is earlier; it ends early if the petition is denied, withdrawn, revoked, rejected or not selected.",
+     "applies_when": "F-1 with pending cap-subject H-1B",
+     "cfr": "not stated on the page"
+    }
+   ],
+   "caveats": [
+    "the pages carry alerts about fee and payment rules and court orders; rules here change often"
+   ],
+   "volatile": true,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "employer_sponsorship_vs_work_authorization",
+   "topic": "Employer sponsorship versus work authorization",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+   "retrieved_on": "2026-11-21",
+   "page_date": "11/20/2025",
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/i-9-central",
+     "page_date": "not shown"
+    }
+   ],
+   "rules": [
+    {
+     "text": "Off-campus F-1 work must be authorized before starting: CPT by the DSO in SEVIS (printed on the I-20); OPT and STEM OPT by USCIS through Form I-765 and an EAD.",
+     "applies_when": "practical training",
+     "cfr": "see CPT, OPT"
+    },
+    {
+     "text": "An H-1B requires the employer or its agent to file Form I-129; a cap-subject petition also needs a selected registration.",
+     "applies_when": "future H-1B status",
+     "cfr": "see h1b_basics"
+    },
+    {
+     "text": "Form I-9 is required of employers who hire, to verify identity and work authorization.",
+     "applies_when": "hiring",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [
+    "a single official statement of the sponsorship-versus-authorization distinction was not found; this entry is composed from the pages above"
+   ],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "form_i9_and_work_authorization_questions",
+   "topic": "Form I-9 and pre-employment questions",
+   "source_url": "https://www.uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/40-completing-section-2-employer-review-and-verification",
+   "retrieved_on": "2026-11-21",
+   "page_date": "July 15, 2025",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/crt/types-discrimination",
+     "page_date": "January 18, 2017"
+    }
+   ],
+   "rules": [
+    {
+     "text": "Employees choose which documents to present (one List A, or one List B plus one List C); employers may not dictate which documents.",
+     "applies_when": "Form I-9 Section 2",
+     "cfr": "INA 274A"
+    },
+    {
+     "text": "Employers with 4 or more employees may not treat people differently in hiring based on citizenship status; the pages describe limited exceptions (a law, regulation, executive order or government contract).",
+     "applies_when": "hiring",
+     "cfr": "none"
+    },
+    {
+     "text": "Whether employers may ask application questions about citizenship status or sponsorship: not found on the fetched official pages.",
+     "applies_when": "n/a",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "citizenship_and_lpr_terms",
+   "topic": "Citizenship and permanent residence terms",
+   "source_url": "https://www.uscis.gov/tools/glossary",
+   "retrieved_on": "2026-11-21",
+   "page_date": "not shown",
+   "sources": [
+    {
+     "url": "https://www.uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/30-completing-section-1-employee-information-and-attestation",
+     "page_date": "04/02/2025"
+    }
+   ],
+   "rules": [
+    {
+     "text": "A Lawful Permanent Resident is a noncitizen living in the U.S. with legally recorded permanent residence as an immigrant (a Green Card holder).",
+     "applies_when": "definitions",
+     "cfr": "none"
+    },
+    {
+     "text": "A nonimmigrant is a noncitizen admitted for a specific temporary period with conditions on the stay; an F-1 Nonimmigrant Student is a full-time academic student at an accredited school.",
+     "applies_when": "definitions",
+     "cfr": "none"
+    },
+    {
+     "text": "A National of the United States is a person who is not a citizen but owes permanent allegiance to the U.S.",
+     "applies_when": "definitions",
+     "cfr": "none"
+    },
+    {
+     "text": "Form I-9 Section 1 attestation categories: citizen, noncitizen national, lawful permanent resident, and an alien authorized to work.",
+     "applies_when": "Form I-9",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "sevis_and_dso_role",
+   "topic": "SEVIS and the DSO's role",
+   "source_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+   "retrieved_on": "2026-11-21",
+   "page_date": "11/20/2025",
+   "sources": [
+    {
+     "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt",
+     "page_date": "May 19, 2025"
+    },
+    {
+     "url": "https://www.ice.gov/sevis/practical-training",
+     "page_date": "Updated 12/10/2024"
+    }
+   ],
+   "rules": [
+    {
+     "text": "The DSO maintains SEVIS and issues an I-20 showing CPT approval or recommending OPT (entering the recommendation in SEVIS); the DSO does not file the work permit application.",
+     "applies_when": "CPT or OPT",
+     "cfr": "8 CFR 214.2(f)(10) through (12)"
+    },
+    {
+     "text": "Students must obtain authorization before starting work: CPT from the DSO; OPT also needs USCIS approval and an EAD.",
+     "applies_when": "always",
+     "cfr": "none"
+    },
+    {
+     "text": "For STEM OPT the DSO receives the I-983, keeps self-evaluations on file and recommends the extension in SEVIS.",
+     "applies_when": "STEM OPT",
+     "cfr": "none"
+    }
+   ],
+   "caveats": [],
+   "volatile": false,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  },
+  {
+   "id": "unemployment_and_grace",
+   "topic": "Unemployment and grace periods",
+   "source_url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-5",
+   "retrieved_on": "2026-11-21",
+   "page_date": "Current as of November 20, 2026",
+   "sources": [
+    {
+     "url": "https://studyinthestates.dhs.gov/2019/07/students-understand-your-post-completion-grace-period",
+     "page_date": "July 18, 2019"
+    }
+   ],
+   "rules": [
+    {
+     "text": "Unemployment limit: 90 days on post-completion OPT, 150 days on STEM OPT counting prior days; unemployment during cap-gap counts.",
+     "applies_when": "OPT / STEM OPT",
+     "cfr": "8 CFR 214.2(f)(10)(ii)(E)"
+    },
+    {
+     "text": "After an authorized OPT period ends, the student may remain in F-1 status for 60 days to change status, transfer or depart; the cap-gap page says no work is authorized in the grace period.",
+     "applies_when": "after OPT",
+     "cfr": "paragraph not confirmed from regulation text"
+    }
+   ],
+   "caveats": [
+    "one source page is from 2019 and warns it may be outdated"
+   ],
+   "volatile": true,
+   "needs_recheck": false,
+   "status": "curated_from_official_pages"
+  }
+ ]
+}

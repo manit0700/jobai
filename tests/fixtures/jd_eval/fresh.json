@@ -1,0 +1,1641 @@
+{
+ "about": "Fictional job postings, written for this project and modeled on the structure of real public postings, with independent requirement labels, used to measure the posting extractor. No real company's text and no applicant data. Labelled after the extractor change was frozen (clean held-out set).",
+ "postings": [
+  {
+   "id": "fresh-01",
+   "company": "Bramblecrest Technologies",
+   "title": "Cloud Operations Engineer- Entry Level",
+   "description": "Bramblecrest Technologies designs and runs secure digital services for federal civilian and defense agencies, from cloud migration and cyber defense to AI-assisted case handling. Our 900 engineers, analysts and designers hold more than 60 active federal contracts and support programs in 30 states.\n Employees have voted Bramblecrest a best place to work in each of our last five internal surveys, and the company has grown every year since it opened its doors in 2011. We look for people who like hard problems, steady mentorship and work that the public actually feels.\n Bramblecrest is hiring an entry-level Cloud Operations Engineer to help run the AWS environments that host mission applications for a federal health agency. You will join a small operations crew, pair with senior engineers, and take on more of the automation and on-call work as your skills grow.\n Responsibilities \n Keep AWS platform services healthy day to day: monitoring, logging, access control, patch cycles, backups and configuration management.\n Work the operations ticket queue and hand off the harder problems with well-written notes.\n Replace repetitive manual steps with scripts, reusable automation and standard deployment patterns.\n Write Infrastructure as Code modules in Terraform and CloudFormation, with review from senior engineers.\n Help application teams move their workloads onto the shared platform.\n Keep runbooks, operating procedures and system documentation current.\n Coordinate with the agency security office, our architects and fellow cloud engineers to satisfy DoD security and compliance controls\n Requirements \n 0\u20133 years of hands-on time in DevOps, cloud operations, IT infrastructure, systems administration or something close to it (internships, home labs and military service all count).\n An AWS certification already in hand, or a plan to earn one within your first 90 days.\n You know your way around the core AWS services: S3, EC2, VPC, IAM and CloudWatch.\n Some scripting ability in Python, Bash or PowerShell.\n Day-to-day comfort on Linux and in Git-based workflows.\n Eligible to obtain and keep a Public Trust determination.\n Preferred Qualifications \n An Associate-level AWS certification (Solutions Architect or SysOps).\n CompTIA Security+.\n Terraform or CloudFormation experience, even from personal or class projects.\n Some exposure to Docker and to ECS or EKS.\n Experience with CI/CD tooling such as GitLab or Jenkins.\n Earlier work supporting a federal or DoD program.\n A degree in Computer Science, IT or a neighboring field (or equivalent experience).\n Compensation\n We expect to pay between $70,000 and $110,000 for this role; where you land depends on certifications, technical depth and experience.\n Benefits \n Medical, dental and vision coverage\n 401(k) with company match\n Life and AD&D insurance\n Paid vacation, sick leave and federal holidays\n Paid parental leave\n Short- and long-term disability\n Certification and training budget\n Employee wellness program"
+  },
+  {
+   "id": "fresh-02",
+   "company": "Northgale Networks",
+   "title": "Software Engineer Backend / Full Stack 1",
+   "description": "Applications for this role are accepted until: 12/04/2026 Meet the team \n Our group is a fast-moving engineering team behind Northgale Pulse, the full-stack observability and application performance monitoring (APM) suite inside Northgale's network operations platform. Our customers are operations teams at large enterprises who need to see, in seconds, why a checkout page or a trading screen just slowed down across hundreds of cloud-native services. The group is one of the main bets in Northgale's operations strategy, and we run it as a friendly, deeply technical place where managers spend real time on mentoring and on long-term growth. Day to day we lean on AI coding tools, sub-agents that take on routine changes, and automation around the developer workflow as normal parts of how software gets delivered!\n Your impact \n On the Pulse team you will design, build and release end-to-end features and fixes, working as a Full Stack Software Engineer across our Java backend microservices and our React frontend applications.\n Join a planned on-call rotation (about three weeks per year) to investigate and fix backend faults and customer escalations before they spread.\n Ship dependable, high-performance features in Java services and React user interfaces so customers get a smooth, trustworthy view of their systems.\n Use AI-assisted coding, helper sub-agents and automated workflows in everyday delivery to move faster while keeping token spend sensible.\n Sit down with UX designers, Product Owners and Technical Owners and turn tricky observability requirements into scalable, easy-to-use designs.\n Write clear technical documentation, give and receive thoughtful code reviews, and bring system design ideas that raise the bar for the whole team.\n Minimum qualifications \n You meet one of these (completed in the past 3 years, or due to finish in the coming 12 months):\n -Bachelor's degree, no work experience needed; or\n -Associate's degree, apprenticeship, boot camp or industry certification, plus a year of work experience; or\n -High school diploma or equivalent, plus 2 years of work experience.\n The education or work should be in a technical field such as Software Engineering, Computer Science, Information Technology, Computer Engineering or similar\n Proven experience writing backend services and applications in Java (or Python / Go).\n You have shipped user interfaces and interactive web applications in React (or another modern JavaScript/TypeScript framework).\n Preferred qualifications \n Real use of Model Context Protocol (MCP) servers, developer sub-agents or AI-assisted development tools to speed up engineering workflows and automation.\n Earlier exposure to metrics platforms, cloud telemetry, distributed tracing or APM products.\n Hands-on work designing NoSQL and SQL data stores, wiring up GraphQL or RESTful APIs, and running containerized services on Kubernetes (K8s).\n Familiarity with D3.js or similar charting and visualization libraries, and with building interactive dashboards that stay fast.\n Clear communication and strong analytical problem-solving, a record of working well with Product and UX partners, and an appetite for growing as a full-stack engineer.\n Why Northgale? \n Northgale started as a small team wiring up regional telephone exchanges and now builds the gear and software that keep large organizations connected. For more than three decades we have cared about one thing above all: when something breaks, our customers should know first, know why, and fix it fast.\n We like building things that last. Our people work across eleven countries, swap ideas freely, and treat each other with patience and good humor. When you join, you join a group of builders who would rather solve a hard problem together than argue about whose problem it is. The work reaches hospitals, schools, airlines and city governments, so it matters that we get it right. \n Northgale is where curious people do the best work of their careers. \n A note for applicants in the U.S. and/or Canada:\nFor new hires in U.S. and Canadian locations, base pay for this role is expected to start between $86,200.00 and $116,900.00. That figure leaves out incentive pay*, equity and benefits. \n Actual pay depends on the hiring location, local market conditions, job-related skills, experience, qualifications, education, certifications and training. Full ranges for selected locations are listed below; for any other location, your recruiter can walk you through the range during the process.\n Benefits for U.S. employees (subject to plan eligibility rules) include health, dental and vision plans, basic life cover, paid parental leave, disability cover for short and long absences, and a 401(k) that Northgale matches. Eligible employees may also receive restricted stock unit grants that vest over several years of continued service.\n U.S. employees receive paid time away as follows, subject to Northgale's policies:\n 11 company holidays a year, and 2 floating holidays for non-exempt staff\n A paid day off near your work anniversary, a paid winter shutdown, and 3 rest-and-recovery days chosen by Northgale\n Non-exempt employees** earn 15 vacation days a year, at 4.62 hours per pay period for full-time staff\n Exempt staff follow Northgale's open vacation program, with no set cap on days (subject to business needs and manager approval)\n 72 hours of sick time when you start and again every new year, with up to 72 unused hours rolling over\n Additional paid time for urgent family matters can be requested\n Up to 8 paid volunteering days a year\n Employees in non-sales roles may also earn an annual bonus under Northgale's bonus plan.\n Employees on sales plans earn incentive pay on top of base salary, split into quota and non-quota parts under the applicable Northgale plan. Quota incentives are usually paid like this:\n .60% of target incentive per 1% of revenue attainment, up to 40% of quota;\n 1.4% of target incentive per 1% of attainment from 40% to 70%;\n 1.1% of target incentive per 1% of attainment from 70% to 100%; and\n Past 100% attainment, the rate stays at 1.1% or more per 1% of attainment, uncapped.\n For non-quota sales elements such as strategic account goals, Northgale may pay from 0% to 120% of target. Northgale sales plans set no minimum performance threshold before incentive pay is earned.\n Full base pay ranges for this position in selected states:\n Greater Boston Area:\n$109,400.00 - $159,800.00 \n Rest of Massachusetts & Oregon:\n$96,300.00 - $142,100.00 \n * On quota-carrying sales plans, the ranges shown here add together base pay and target incentive compen"
+  },
+  {
+   "id": "fresh-03",
+   "company": "Willowmere Research",
+   "title": "2027 Wearable Health AI Scholar, Physiological Signals Algorithms Team",
+   "description": "Lab Overview: \n The Willowmere Research Physiological Signals Algorithms Team ( https://research.willowmere.example/signals/ ) works with university labs, clinics and regional health systems to gather large study cohorts and design new AI/ML methods that change how people are cared for between doctor visits. We start from the person wearing the device, and we work backwards from their day to the algorithm, aiming to catch problems earlier, cut the cost of follow-up, and bring good care to people who live far from a specialist.&nbsp;\n Our team blends signal processing engineers, clinicians, designers and machine learning scientists. We work on rings, watches, patches and phone apps, and on the cloud services behind them. Sensors capture heart rhythm, breathing, skin temperature and movement; our models turn those streams into digital biomarkers and gentle nudges that help people sleep, move and recover better. The same pipelines also support remote patient monitoring programs run by our clinical partners.&nbsp;Our researchers have published more than 50 peer-reviewed papers and the group's products have won several industry design honors.\n The algorithms we build help clinicians and patients follow long-term conditions such as heart failure, COPD, sleep apnea and diabetes, and everyday concerns such as stress, mood, fatigue and weight. We carry work from first idea through clinical study to a shipped feature, and we keep improving features after they reach customers.\n Position Overview: \n We are seeking a driven researcher with a strong ML/AI/GenAI foundation to join the Physiological Signals Algorithms Team as a Wearable Health AI Scholar in our 12-month residency.This role suits a PhD&nbsp;candidate in the 3 rd &nbsp;year of study or later, or a postdoctoral researcher, who has digital health research experience building algorithms on multi-modal physiological timeseries and who wants to point modern artificial intelligence at real health problems. You will work inside a varied, inventive team and help push our AI-driven health research forward. &nbsp; \n Willowmere's millions of active wearable users give our researchers unusually large data sets and plenty of hard questions in healthcare analytics. &nbsp; \n The residency begins in January 2027. Residents join a cohort of four to six scholars, each paired with a staff scientist mentor and a clinical advisor. Most residents present their work at an internal research day halfway through the year, and many go on to submit a first-author paper before the residency ends.\n Residents may work from our main research campus or from one of two satellite offices, and spend about one week each quarter on site with the full team. We cover reasonable travel for those visits and for one academic conference during the residency.\n Position Responsibilities: \n Create and refine state-of-the-art AI models for health use cases, self-supervised methods among them. \n Dig into tabular and time-series data at large scale, and develop robust algorithms that surface signals clinicians can trust.\n Build agentic frameworks that speed up the search for new health biomarkers.\n Partner with clinicians, engineers and designers to turn AI-driven findings into useful care features.\n Use AWS AI services to train deep learning models and fine-tune them, keeping scalability and cost in mind.\n Help invent new AI methods for difficult healthcare questions.\n Take an active part in team reviews and reading groups, and help keep the team welcoming and collaborative. &nbsp; \n Required Skills: \n A PhD that is nearly finished, or postdoctoral experience, in Machine Learning, Artificial Intelligence, Computer Science, Biomedical Engineering or a neighboring field.\n Deep knowledge of deep learning methods such as CNNs, RNNs, transformer architectures and self-supervised learning.\n Hands-on experience with time-series datasets, ideally from health-related domains.\n Proficiency building and deploying models with AWS AI services (SageMaker, Redshift).\n A record of peer-reviewed publications at leading AI or health venues.\n Programming in Python, Java, C/C++, R, Android or similar.\n Shown ability to work well in multidisciplinary teams.\n Applicants must be eligible to work in the United States without restriction.\n Total rewards at Willowmere are built to attract and keep outstanding people. The hourly pay range for residents at this level is shown below and may be adjusted up or down in other states to reflect local labor markets. Within the range, an individual rate depends on the role's function and location and on the person's skills, knowledge, training, schooling and background. Residents also receive bonus eligibility and a full set of benefits. Hourly Pay Rate Range $58 &mdash; $71 USD Additional Information \n Protection of Confidential Information \n Willowmere takes confidential information seriously. While applying and interviewing with us, please do not share any confidential or proprietary information belonging to a current or former employer.\n Essential Job Functions \n The work is done in an office. The resident will remain seated or standing at a desk for long periods, speak with colleagues in person and over video, and routinely use computers and other common office equipment.\n Willowmere Research complies with Federal, State and local rules on hiring people with disabilities. Anyone with a disability who would like a reasonable accommodation during hiring can contact their recruiter or write to placeholder@example.com. \n Equal Employment Opportunity \n Good research comes from people who see problems differently, and that is the team Willowmere wants to be. We want a team where everyone belongs, has a fair chance to grow, and feels free to do their best work for the people who rely on our products.\n We also know that a strong research culture depends on room to ask naive questions, to disagree in the open and to change one's mind. Our managers are trained to make that room, and our residents are encouraged to use it from the first week. Every resident also has a peer buddy from the previous cohort, and the whole cohort meets monthly with the lab director to talk through progress and plans.\n Willowmere Research is an equal opportunity employer and &nbsp;makes employment decisions regardless of age, gender, gender identity, sexual orientation, race, color, religion, national origin, marital status, genetic information, protected veteran status, disability, or any other status that the law protects.\n To read about Federal anti-discrimination protections for job seekers and staff, see: Pay Transparency"
+  },
+  {
+   "id": "fresh-04",
+   "company": "Saffron Loyalty Labs",
+   "title": "Applied AI Engineer",
+   "description": "Work Somewhere People Like Working\nSaffron Loyalty Labs has been rated a great remote employer by its own team three years running. We design and operate rewards programs for retailers, airlines and restaurant groups, and we spend our days figuring out why members come back. Curious, kind and careful people tend to do well here, and we are always glad to meet more of them.\nWork From Wherever You Do Your Best Thinking\nOur home base is in Asheville, North Carolina, but most of Saffron works remotely. We back that up with:\nOpen, trust-based time off\nTen company holidays each year\nA benefits package built around health, learning and life outside work\nA yearly home-office stipend and a monthly allowance for internet and phone\nPaid volunteer days and a donation match for causes you care about\nBenefits\nFind the full list of perks and benefits on our careers page.\nAt Saffron, leadership is a behavior, not a title, and everyone is expected to show it.\nTravel Requirements:\nSaffron is remote-first, but we still believe some things go better face to face. Depending on the role, you may travel a few times a year for team planning weeks, client workshops, onboarding and company gatherings. Applicants should be willing and able to travel when the role calls for it.\nAbout The Team And The Platform We Are Building\nSaffron runs rewards programs with tens of millions of members. We're putting together an in-house agent platform, running on AgentCore, that takes routine analyst work off people's plates, answers questions about program data held in Snowflake, and offers our teams and clients a way to work through tangled points, tiers and offer rules that is LLM-native from the ground up.\nWe need a hands-on Applied AI Engineer to build on that platform: designing agent harnesses, building the tools they call, and owning how reliable and well-evaluated each release is. This is a shipping role, not a research seat. You will prototype, release, watch, and improve features that real teams depend on\nThe people on this team think before they type, ship code that works,and learn new tools without waiting to be taught. We do not care how you got here. We care about what you have built and whether it held up in use.\nHow You Will Contribute\nBuilding Agents\nWrite Python agent harnesses on LangGraph and LangChain that handle memory, streaming, retries, tool-calling and structured outputs (Pydantic/JSON schema)\nShip each harness to the AgentCore Runtime along with the context, tools, skills and subagents it needs, so it fits cleanly into production flows\nOwn the tools and skills behind each agent SQL queries against Snowflake, API integrations, knowledge retrieval over Snowflake data with Pydantic validation and well-defined contracts\nQuality and Reliability\nStand up evaluation harnesses with AgentCore Evaluations (regression suites, LLM-as-judge, golden datasets) and run them in CI\nWrap tool execution in guardrails: hallucination mitigation, PII and prompt-injection protections, input/output validation and auth scoping\nOwn your releases end to end: prototype, deploy through AgentCore, monitor traces, and fix things when they break\nWorking With Others\nDesign retrieval over Snowflake together with our data engineers, using Cortex Search Services and Cortex Analyst\nHelp shape our internal engineering conventions as the stack matures\nRequired\nWhat will help you succeed\n3+ years writing Python professionally, with production services you built and operated\n1+ years shipping LLMs in production, covering RAG, structured outputs, tool/function calling and prompt/context engineering\nLangChain/LangGraph, or another framework of that kind (Semantic Kernel, CrewAI, AgentCore Strands), at a working level\nHands-on use of LLM observability tools such as OpenTelemetry, Langfuse, LangSmith, CloudWatch or MLflow\nA track record designing evaluation frameworks (multi-turn regression, LLM-as-judge, DeepEval, MLFlow)\nFluent day-to-day use of Docker, Git and modern API frameworks\nGood judgment about when a feature is ready to ship, and clear writing to explain why\nNo bachelor's degree required. Practical experience of equal weight counts, whether from bootcamps, self-teaching, a career change, or a technical degree outside CS.\nStrongly Preferred\nReal project work on Bedrock and/or AgentCore, e.g. evaluations, observability, guardrails, policy, memory, gateways, runtime, awscli\nSnowflake experience, ideally including Snowflake Cortex or Snowpark\nStrong SQL, both reading and writing it, plus a grasp of semantic models\nFamiliarity with multi-agent patterns like human-in-the-loop, reflection, subagent/handoff and supervisor/router\nA thought-out opinion on where agents belong and where they do not, and the confidence to say so when \"let's add an agent\" is the wrong call\nTime spent in Loyalty, AdTech, MarTech or another data-heavy B2B field\nWho we are Saffron Loyalty Labs builds and runs loyalty programs from strategy through technology for brands that want members to stay. We start with what members actually value, test our ideas against real behavior, and keep refining programs long after launch. Our team's craft and care are why clients stay with us, and why we keep being named a great place to work.\nEveryone is welcome here We value difference at Saffron!\nHiring and promotion at Saffron are based on merit, qualifications and ability to do the job. No teammate or applicant is treated differently because of age, disability, pregnancy, marital status, veteran status, genetic information, national origin, race,color, religion, gender, gender identity or expression, sexual orientation, or any other legally protected characteristic.\nWe want every teammate to feel they can show up as themselves. Employee-led councils on equity and inclusion help keep that promise across the company, and while our leaders stand firmly behind equal opportunity, living it is a job for every one of us.\nHow we hire Our process is short and predictable: a conversation with a recruiter, a practical exercise you can do on your own schedule, a working session with two future teammates, and a final chat with the hiring manager. We tell you what each step covers before it starts, we pay for take-home work that runs longer than two hours, and we try to give every applicant a decision within three weeks.\nInterested? If you want to do meaningful work alongside people who care, we want to hear from you. Send us your application today!\nParts of our hiring process may be supported by artificial intelligence (AI) tools, for example to help sort applications, summarize resumes, or flag answers that need a closer human look. People on our recruiting team review these outputs, and every hiring decision is made by a person. To learn how your information is handled, contact us."
+  },
+  {
+   "id": "fresh-05",
+   "company": "Mossbank Health",
+   "title": "Junior Full Stack Engineer",
+   "description": "About Mossbank Health\n Mossbank Health is the software behind hundreds of independent virtual care practices: clinicians, nutrition coaches and small health brands use it to open, run and grow online clinics.\n One platform covers patient intake and visits, clinical charting, prescription fulfillment and online checkout.\n Our engineers are a small, product-minded group who care about owning outcomes, sweating the details and solving problems customers really have. Engineers sit with product and the founders, carry features from rough sketch to production, and help decide where the platform goes next.\n We build with AI from the start. AI pair-programming tools and terminal coding agents are part of everyone's toolkit, and we still hold a high bar for reliability, testing and code quality.\n About the Role\n Mossbank is adding a Junior Full Stack Engineer to the team that builds the applications at the heart of our virtual care platform.\n You will split your time between frontend and backend development: user-facing screens, integrations, databases and APIs. One quarter it might be clinic owner tools, patient journeys, staff-only applications, or shared platform pieces.\n It suits someone early in their career who has already built web applications in classes, internships, side projects or a job, and who wants to keep growing as a full-stack engineer.\n Day to day you will pair with designers, product managers and senior engineers so the software you ship is dependable and easy to change. Expect plenty of guidance at first and steadily more say over features and design choices.\n We want someone who likes untangling problems, does not wait to be asked, and is excited to become an engineer who can own features across the whole stack.\n What You'll Do\n Polish existing full-stack features and add new ones across Mossbank's web applications.\n Create frontend screens with JavaScript, TypeScript, and React.\n Work on applications built with Next.js.\n Write backend logic in TypeScript on Node.js.\n Create APIs and connect frontend applications to backend services.\n Use SQL databases to read, change, and organize application data.\n Add features for clinic owners and for patients.\n Help build internal tools and operations workflows.\n Write reusable frontend components and shared application logic.\n Agree with designers and product managers on what each feature needs.\n Turn technical specifications into working software.\n Help with third-party API integrations.\n Make the application faster, easier to use, and more accessible.\n Track down and fix bugs in frontend and backend systems.\n Write clear, maintainable, well-tested code.\n Take part in code reviews and act on technical feedback.\n Learn and use good practices for authentication, authorization, and protecting patient data.\n Add to our automated testing and quality assurance.\n Learn the application architecture from senior engineers.\n Help document technical changes and team processes.\n Join engineering planning and design conversations.\n Learn how cloud-based applications are built and released.\n Work in Git alongside the rest of the team.\n Lean on AI-assisted development tools, but read and check every line they produce.\n Own a growing share of the features and improvements you are assigned.\n Early software engineering experience from coursework, internships, side projects, freelance work, or a job.\n Experience building web applications that have both a frontend and a backend.\n You can write JavaScript or TypeScript comfortably.\n You have used React, or a comparable modern frontend framework.\n You know the basics of CSS, HTML and responsive web development.\n Some time spent with Node.js or a different backend development environment.\n You understand REST APIs and the way frontends and backends exchange data.\n Some knowledge of relational data or SQL databases.\n Comfort with the ideas behind asynchronous programming.\n A grasp of application state and of building reusable frontend components.\n You can find your way around existing application code and change it safely.\n Everyday use of version control with Git.\n You can debug and troubleshoot problems at a basic level.\n Awareness of everyday development and testing practices.\n Eagerness to learn application security principles, including authentication and authorization.\n Comfort working from written guidance and technical documentation.\n A real interest in production web applications and keeping them running.\n Strong problem-solving and an eye for detail.\n Clear updates on progress, blockers and technical questions.\n Happy to work hand in hand with designers, product managers and other engineers.\n Open to mentoring, feedback and learning on the job.\n Able to take a well-scoped task and finish it independently while working remotely.\n Nice to Have\n A past junior developer role or software engineering internship.\n Hands-on time with Next.js, React and TypeScript.\n Backend applications you have built on Node.js.\n Use of ORM tools on top of SQL databases.\n Prisma or Drizzle ORM in a real project.\n tRPC or a similar typed API framework.\n Time on AWS or another cloud platform.\n Serverless application development.\n AWS Lambda or other cloud functions.\n SST or a comparable infrastructure framework.\n Automated testing on the frontend or backend.\n Application deployment through CI/CD pipelines.\n SaaS products or internal business tools you helped build.\n An understanding of multi-tenant application concepts.\n Work inside a TypeScript monorepo.\n Curiosity about subscription software, merchant platforms or online stores.\n Curiosity about virtual care or healthcare technology.\n Experience with AI pair-programming tools or terminal coding agents.\n A GitHub profile or portfolio that shows full-stack projects."
+  },
+  {
+   "id": "fresh-06",
+   "company": "97 Timberline Supply",
+   "title": "Associate Web Developer",
+   "description": "Overview\n The Associate Web Developer helps maintain, refresh & build the websites & web tools that serve the whole company. The right person will work side by side with our Web Developer and should be keen to pick up a wide mix of technologies. \nResponsibilities\n Act as Junior Webmaster & Editor for the internal & customer-facing 97 Timberline Supply websites & related tools \n Team up with our engineers, the Web Developer & other developers to plan, design, build & deploy websites & web apps \n Build websites & web apps in a mix of languages (C#, PHP, SQL, HTML, CSS, JavaScript) & frameworks (Angular, .NET, Umbraco, WordPress) \n Carry out technical upgrades & repairs on 97 Timberline Supply websites as assigned by the Web Developer \n Publish content changes & releases when content owners ask for them \n Sketch wireframes, prototypes, process flow diagrams & application architecture diagrams that show how a page should look & behave \n Build good working relationships with people across the business to shape complete, end-to-end experiences \n Look into better ways of working on your own & suggest changes that make our sites easier to use & cheaper to run \n Support our 6,500 team members & 280 lumber yards so they can serve contractors & homeowners well, using the tools they rely on every day \u2013 come help us do it! \n Coordinate project work with managers & IT teams \n Work alongside peers on several projects at once in a busy, quickly changing environment \nQualifications\n Excited to learn whatever new technology a project calls for \n Has used classes/interfaces in project work with an object-oriented programming language (e.g. Python, Ruby, Java, C#) \n Experience designing & building web sites \n Experience creating, managing & keeping web site content up to date \n Finishes assigned work on schedule \n Can explain technical ideas to non-technical people, in writing & out loud \n At ease talking with business users to understand & frame a problem \n Solves problems well: can compare several possible fixes & spell out what each one gains & costs (tangible/intangible) \n Picks up new business ideas fast \n Can estimate how long a task will take with reasonable accuracy \n Works well with colleagues across different teams"
+  },
+  {
+   "id": "fresh-07",
+   "company": "Larchmont Advisory",
+   "title": "Machine Learning / Data Science Engineer",
+   "description": "Larchmont Advisory is a technology consultancy that helps organizations turn their data and software into better decisions. We take pride in the work itself and even more pride in the long relationships it builds. The firm was started by a handful of consultants who wanted a practice where a client's trust is earned over years, not quarters. Today we serve national retailers, regional banks, health insurers and public agencies in every corner of the country. Most of our consultants stay with us for many years, and a good number of our current leaders started here as first-year analysts. We are organized in small regional offices so that clients see the same familiar faces from the first workshop to the final handoff, and so that our people can build careers without moving across the country. New consultants spend their first month in a paid onboarding cohort before joining a client team, and each one is paired with a senior sponsor who checks in throughout the first year.\nJob Description\nLarchmont Machine Learning Engineers design and deliver data-driven solutions for clients, with an emphasis on building and running scalable machine learning systems inside large enterprises. Our consultants work in close-knit teams and keep learning from one another, from Larchmont architects and analysts, and from the clients they serve.\nWhat a Machine Learning Engineer at Larchmont typically works on includes:\nSitting with client leaders, data scientists, engineers and other cross-functional partners to shape end-to-end machine learning solutions, and suggesting fresh data science and machine learning ideas that serve business goals\nTranslating what a client needs into analytical measures, models and repeatable data-driven processes.\nExploring and transforming large datasets that live on enterprise data platforms (e.g., GCP, AWS, Azure).\nShipping models that put client data to work on real problems, such as recommendation engines, natural language processing for documents and calls, and credit or fraud risk scoring.\nTaking ML systems from notebook to production and tuning them for cost, speed and scalability so they meet client requirements.\nGrowing Larchmont's Machine Learning and Data Science practice by presenting to clients, helping write proposals, joining business development events, and mentoring small groups of junior engineers and data scientists.\nQualifications\nA Bachelor's degree, or a comparable blend of experience and schooling.\nPractical work with very large data sets (multi-billion record) and analyzing them.\nBuilding data-driven solutions in Scala, Python, or a comparable language.\nProduction proficiency with Spark, SQL, cloud data processing frameworks and/or NoSQL.\nStrong working skills with microservices and with containers such as Docker.\nProficiency with data warehousing tools and platforms, for example AWS RDS, Azure SQL, Databricks or Snowflake\nComfort turning loosely defined business requirements from many industries into well-framed data problems.\nAnalytical methods applied in more than one business area (e.g., finance, marketing, digital channels, customer analytics)\nHands-on experience putting production-scale machine learning systems into service in at least one area (i.e., computer vision, personalization, natural language processing).\nUnderstanding of DevOps practices and automation.\nGrounding in statistics and statistical modeling.\nUnderstanding of how to manage and version models across their lifecycle.\nProduction use of LLMs (e.g., GPT-family, Mistral or open-weight models)\nExperience with RAG, MCP, prompt engineering and agentic AI architectures\nSolid understanding of conversational UX and of metrics for evaluating prompts\nPractical experience with agentic frameworks (langchain, n8n, pydantic, etc.)\nExperience orchestrating several cooperating agents\nAdditional Information\nWe want every Larchmont consultant to picture a long, satisfying career here, so we offer several career tracks shaped around your strengths and interests. You choose the direction, and we back you with a flexible progression path and a broad benefits package. On top of the usual benefits, including generous paid time off, medical coverage, disability insurance and paid family leave, we have added extras that reflect what our people asked for.\nLarchmont aims to give consultants flexibility and a work-life balance that fits their lives. Consultants must be able to work on site at a client location or a Larchmont office when needed, and may work remotely when that suits both Larchmont and the client.\nLearning & Growth \u2013 Certification and tuition support, on-demand courses, mentoring, and structured skill paths\nMind & Body \u2013 A well-being service offering one-on-one counseling, group sessions and self-guided resources for employees and their families\nFamily Building \u2013 Coverage and employer-funded support for every route to parenthood, including fertility care, surrogacy, adoption and pregnancy\nFlex Stipend \u2013 A company-paid monthly allowance employees can spend on what matters to them, from streaming and fitness to travel or student loan payments\nCommunity Circles \u2013 Employee-led groups that keep inclusion part of how we work every day\nGiving Back \u2013 Pro bono projects and nonprofit partnerships that support the communities where we live\n401(k) Matching \u2013 A generous match with immediate vesting to help you build long-term financial security\nHome & Commute \u2013 A yearly allowance toward a home workspace, plus pre-tax transit and parking accounts for days at the office or a client site\nTime to Recharge \u2013 A paid week between late December and New Year's on top of regular time off, and a four-week paid sabbatical after every seven years of service\nCareer Coaching \u2013 A dedicated career coach outside your project team who meets with you each quarter to talk through goals, feedback and next steps\nLarchmont provides equal employment opportunity and is committed to fairness, inclusion and respect, which sit at the center of our values. We work to build a firm where every employee feels free to bring their own ideas, background and experience to the table. As part of that commitment, Larchmont provides reasonable accommodations to people with disabilities. If you need an accommodation to apply, interview, carry out essential job functions or receive other employment benefits, please contact our recruiting team at placeholder@example.com.\nLarchmont cannot sponsor or transfer a work visa for this role right now. Applicants must already be authorized to work for any US employer without visa sponsorship."
+  },
+  {
+   "id": "fresh-08",
+   "company": "Quarrystone Process Intelligence",
+   "title": "Associate Value Engineer (AI-Powered Analytics & Data Science) - Ascent Program",
+   "description": "Quarrystone is the process intelligence platform that large enterprises use to put AI to work on how they really operate. At its center sits the Quarrystone Process Graph, which links event records from business systems with operating know-how to form a live model of the company that AI can reason over, so blind spots in daily operations become visible and fixable. Manufacturers, retailers and insurers around the world rely on Quarrystone and its partner network to get people, systems, workflows and their AI agents moving in the same direction. We think there is enormous room to make work faster, fairer and less wasteful once AI understands how each process actually runs. Come help us make work run better for the planet, for companies and for the people in them.\n The Group: Solutions Value Office \n Join our international, varied and fast-moving Solutions Value Office. Value Engineers here act as trusted advisors, working where technology meets business , teaming with account executives and customers to shape convincing Quarrystone solutions and prototypes for problems that cost real money.\n We keep a quick, collaborative pace grounded in trust, constant learning, and growth through coaching and mentoring.\n The Role: Start Your Enterprise Software Career Here \n Begin your career in enterprise software with our hands-on 12-month Ascent Program . The program combines real customer work, a dedicated mentor, and a team that celebrates shared wins. You will use your technical background to learn the craft of value engineering, build lasting customer relationships, and grow into a trusted advisor, with a clear path to bigger roles at Quarrystone.\n Ascent runs in cohorts , with two start windows each year. Most people join either a summer cohort (June/July) or a winter cohort (January/February) , so you learn and grow next to a group of peers who started when you did.\n You begin with a thorough onboarding and enablement period, then move into customer engagements alongside focused training. As you go, you will build skill in:\n Building and querying inside the Quarrystone platform (SQL and QQL)\n Scoping business and technical requirements\n Responding to customer objections with confidence\n Learning the language of an industry\n Giving clear, persuasive presentations and demos\n Understanding how value is sold and then realized\n Looking after customer accounts\n What You'll Do: \n Work with customers through systems analysis to find their most expensive business problems and decide how Quarrystone can help. \n Present Quarrystone's AI value story and vision and connect it to each customer's AI plans.\n Prototype and build AI solutions for specific customer needs, from traditional machine learning to LLM-based solutions .\n Deliver proof projects that show what Quarrystone Process Intelligence can do for a customer's strategy, initiatives and pain points\n Build and adjust Quarrystone data models with SQL and write analyses in QQL (Quarrystone's own query language) to create prototypes that speak to customer pain points.\n Run proof-of-concept projects on the Quarrystone platform that prove clear value against customer goals.\n Co-design Quarrystone solutions with customers and partners that pay for themselves.\n Earn a trusted advisor role with customers through technical depth, product knowledge and business sense.\n Explain and put numbers on strategic business value, and present it to senior executives. \n Work with the implementation services team so customers realize the value they were promised.\n Spot chances to innovate and bring them to Product &amp; Engineering to shape what we build next.\n Give back to the Solutions Value Office by creating reusable materials, tools and best practices. \n What You Need: \n A Bachelor\u2019s degree in a STEM field or in Business, such as Mathematics, Computer Science, Economics, Data Analytics or Engineering .\n Meaningful internships, or 0-1 years in a full-time job. \n Practical use of at least one of:&nbsp; Tableau, Microsoft Power BI, SQL, or another data analytics tool. \n A real&nbsp; enthusiasm for technology, big data, and what they can change. \n Sharp&nbsp; analytical thinking and creative problem-solving , and a knack for applying technology to business problems.\n A customer-first attitude, always aimed at value.\n Skill at&nbsp; earning the trust of senior leaders and influencing their decisions.\n Confidence&nbsp; presenting to many kinds of audiences.\n You tackle problems proactively and learn from what goes wrong.\n Curious and self-motivated, committed to continuous learning, and keen to thrive in a fast-growing company.\n Strong organizational skills and the ability to prioritize and meet deadlines.\n Clear communication and fluent English.\n Bonus Points: \n A GPA of 3.6 or above. \n An&nbsp; Industrial Engineering degree or something close to it.\n A degree combining business study (e.g., Marketing, Economics) with technical study (e.g., Data Science, Computer Science).\n Python and Machine Learning experience. \n Sales, customer success/service, or other Customer-facing experience.\n Hands-on Proof of Concept projects. \n Supply Chain process experience (Inventory Management, Procurement, Production, Order Management).\n Finance process experience (Accounts Receivable, Accounts Payable).\n Building ROI and TCO models to support a business case justification.\n SAP and/or Oracle experience. \n French and/or Spanish fluency. \n This role does not offer visa sponsorship.&nbsp; \n What Quarrystone can offer you: \n Shape a New Category: Work on the leading process intelligence platform and the Quarrystone Process Graph as AI changes how companies run.\n Ownership From the Start: Every full-time \"Quarrier\" is an owner, with Restricted Stock Units (RSUs) at hire and performance-based refresh grants.\n Real Family Support: Our parental leave gives 22 weeks of fully paid leave to primary caregivers and 10 weeks to secondary caregivers, starting from your first day.\n Room to Breathe: Unlimited PTO (where offered) and generous PTO everywhere else, plus a flexible hybrid setup that mixes quiet remote days with lively office days.\n Keep Growing: Build your skills through on-the-job stretch work, coaching, mentoring programs and a dedicated learning library.\n Feel Well: Subsidized gym and fitness memberships, mental health counseling, and company-wide recharge weeks that protect time off.\n Give Back: Paid Community Days each year to volunteer for local or environmental causes with your office, in person or online.\n Belonging for Everyone: Join our employee belonging network and our yearly Belonging Week, where every voice counts.\n Values That Guide Us: Join a mission-led company where our values (Customers First, Win Together, Own the Outcome, Leave It Better) shape every decision.\n About Us: \n Quarrystone is the process intelligence platform for enterprise AI, helping organizations understand, redesign and run AI-driven processes. The platform is built on the Quarrystone Process Graph, which links event records, operating know-how and business context into a live model of the company that AI can reason over. Companies in many industries trust Quarrystone and its partners to get their people, systems and AI working together. Quarrystone has offices in Rotterdam and Chicago, plus 15 more locations around the world.\n Take a quick tour of the Quarrystone Process Intelligence Platform in this short video .\n Quarrystone Belonging Statement: \n At Quarrystone, we believe our people define us, and that we \"Win Together\". The strongest teams bring many points of view, and when everyone feels included, safe to speak up and sure they will be heard, that is when new ideas show up. \n Your Privacy: \n Information you share with Quarrystone in your application is handled under Quarrystone's Accessibility and Candidate Notices \n By applying, you agree that Quarrystone may store and process your personal data as described in our Applicant Privacy Notice .\n How We Use Artificial Intelligence Tools \nWe use an artificial intelligence tool to compare the information in your resume with open Quarrystone roles. It only looks at what you put in your resume or candidate profile. The tool gives each candidate a fit score for a role, proposes an initial order, and offers suggestions.\nThe tool only supports certain steps of the process, such as helping candidates and recruiters find suitable Quarrystone roles. Hiring managers and the Quarrystone recruiting team make every final decision. Everyone who uses the tool is trained on its limits, including the risk of bias, and on how to counter it.\n Please watch out for fake job offers, impersonators and other recruiting scams. Read more here ."
+  },
+  {
+   "id": "fresh-09",
+   "company": "Halvorsen & Pike Consulting",
+   "title": "Junior Forward Deployed Engineer",
+   "description": "&nbsp; \n At Halvorsen & Pike Federal, our work comes down to one thing: helping US government agencies keep the country secure, run smoothly and serve people well.\u202fMore than 9,000 of our consultants, engineers and analysts share that goal and bring technology and practical creativity to clients in defense, homeland security, justice, civilian services and veterans' health.&nbsp; \n &nbsp; \n Halvorsen & Pike Federal is the government-focused arm of Halvorsen & Pike Consulting. Our people have named us a top employer in our annual engagement survey for six years in a row, and we offer a supportive, close-knit community where you can grow through real project work, paid certifications, hands-on labs and structured training.&nbsp; \n &nbsp; \n Come build the kind of change that helps missions and the people behind them move faster! \n &nbsp; \n FORGE Forward Deployed Engineer (FDE) &nbsp; \n At Halvorsen & Pike Federal, our work comes down to one thing: helping US government agencies keep the country secure, run smoothly and serve people well.\u202fMore than 9,000 of our consultants, engineers and analysts share that goal and bring technology and practical creativity to clients in defense, homeland security, justice, civilian services and veterans' health.&nbsp; &nbsp; \n Halvorsen & Pike Federal is the government-focused arm of Halvorsen & Pike Consulting. Our people have named us a top employer in our annual engagement survey for six years in a row, and we offer a supportive, close-knit community where you can grow through real project work, paid certifications, hands-on labs and structured training.&nbsp; &nbsp; \n About the FORGE Forward Deployed Engineer (FDE) Program: &nbsp; \n FORGE (Frontier Operations &amp; Rapid Generative Engineering) is a Center of Excellence inside the H&P Federal Data &amp; AI practice. The FORGE FDE Program is our bet that government should not wait years for useful AI. It places strong technical people directly inside federal client teams to speed up the adoption of modern platforms such as Databricks, the OpenAI API, Bedrock, Vertex AI and other emerging AI tools. &nbsp;\n&nbsp;\n As an FDE, you will be the link between fast-moving AI technology and the strict, high-stakes needs of federal programs. You will work hands-on with today's strongest AI models and turn what they can do into results for civilian, public health, intelligence and defense clients. This is not slide-deck consulting; FDEs are builders, problem solvers and trusted advisors who do their best work in tightly regulated, high-security environments.&nbsp; &nbsp; \n &nbsp;\n What You Will Do: &nbsp; \n FORGE exists because federal missions cannot afford slow, disconnected delivery. They need engineers on site who act with urgency, independence and care, and who can still call on the wider H&P Federal bench when they need help. In the Junior FDE role you will sit where engineering, product sense and client delivery meet, helping teams go from a fuzzy client problem, to a working proof-of-concept, to a production-ready deployment within weeks. Day to day you will: &nbsp; \n Join a forward deployed engineering (FDE) team on site with the client and put together quick prototypes using modern frameworks, coding assistants and AI tools &nbsp; \n Make AI tools (agentic frameworks, coding assistants, LLMs) a routine part of how you develop software &nbsp; \n Help fit solutions into complicated client settings, from regulated data to legacy systems &nbsp; \n Contribute across the tech stack (APIs, simple data pipelines, backend, frontend) to applications and workflows built on enterprise data, both structured and unstructured &nbsp; \n Support testing workflows, evaluating model outputs, and adding responsible AI guardrails &nbsp; \n Deliver AI features like simple agent behaviors, prompt engineering patterns, semantic search and RAG workflows &nbsp; \n Turn fuzzy problem statements into technical plans together with senior FDEs &nbsp; \n Take part in fast experiment cycles, fold user feedback into each update, write down solution decisions and add to our internal knowledge base &nbsp; \n Help clients make sense of a fast-changing technology landscape, acting as a trusted advisor on new AI capabilities so more users adopt them and missions see more impact &nbsp; \n Bring field lessons, user pain points and reusable assets back to the FORGE team so every engagement goes better than the last &nbsp; \n Wh at You Bring : &nbsp; \n Mission Focus &amp; Stubborn Problem Solving: You move quickly because the people relying on the work cannot wait. You make sensible calls when the picture is incomplete, take ownership early, and give a hard problem everything before you ask for a way out. You work through uncertainty, flag risks and trade-offs openly, dig into answers on your own, and keep things moving even when the next step is unclear. &nbsp; \n Steadiness &amp; Persistence in the Field : You stay calm when a project gets messy and keep going through quick rounds of experiments. You show up prepared in client working sessions, back up senior FDEs on site, adjust on the fly, and help the team act with confidence even when not everything is known. &nbsp; \n Builder's Instinct: You iterate fast, speak plainly with technical and non-technical colleagues, ask pointed questions, and sum up decisions so the team leaves aligned and ready to act. You build things clients actually use, and you turn ambitious ideas into working software quickly.&nbsp; &nbsp; \n Endless Curiosity &amp; Learning at the Frontier: You pick up new things quickly across a broad, shifting technical field, covering cloud platforms, enterprise AI tools, agent frameworks and LLMs. You meet new tools with curiosity and flexibility, and you would rather build and test than write long specifications. &nbsp; \n Here\u2019s What It Takes : &nbsp; \n A Bachelor\u2019s Degree, or a clear record of building and shipping software projects through hands-on coding &nbsp; \n Proficiency in a modern programming language (e.g., Rust, R, Python) and a sense of how production services are built &nbsp; \n Familiarity with Generative AI (AI-powered apps, chatbots or LLMs), plus real interest in how model outputs shape product workflows &nbsp; \n Exposure to simple data flows and APIs, to handling unstructured and structured data, and to keeping data quality high. &nbsp; \n Willingness to travel as the team and client require &nbsp; \n U.S. Citizenship is required, along with the ability to obtain a federal security clearance &nbsp; \n &nbsp; Bonus Points if You Have:&nbsp; &nbsp; \n A degree in Statistics, Economics, Engineering, Computer Science or another technical field &nbsp; \n Experience with Bedrock, Vertex AI, Databricks, the OpenAI API or other emerging AI platforms &nbsp; \n Earlier collaborative technical or client work (hackathons, team builds, customer success engineering, consulting internships) &nbsp; \n Exposure to cloud services (GCP, Azure, AWS) through classes, certificates, internships, or personal projects &nbsp; \n Experience fitting or deploying code into constrained environments (legacy systems, governance, access controls) &nbsp; \n Proof that you can carry a small idea zero-to-prototype by yourself &nbsp; \n Interest in how the major model providers operate and in learning their platforms (Azure OpenAI, Bedrock, Vertex AI, etc.) &nbsp; \n Relevant AI vendor or cloud training courses or certifications &nbsp; \n Travel of up to 50% when business and client needs call for it &nbsp; \n Active federal security clearance &nbsp; \n &nbsp;\n Where pay transparency laws apply, including in Colorado, California, Delaware, Rhode Island, Illinois, Maryland, Minnesota, Hawaii, New Jersey, Vermont, New York, Washington and the District of Columbia , Halvorsen & Pike Federal publishes a good-faith pay range. The range for those places appears below. Pay at Halvorsen & Pike Federal depends on many things, among them work location, role, skills and experience. We also offer a broad set of benefits, which you can read about here. We review applications as they arrive and this posting has no fixed closing date. \n &nbsp;\n In those locations this role pays: $70,400 &mdash; $128,900 USD \n &nbsp; \n Our Commitments \n Because we work only for the US government, we owe it the best people we can find, people who will help agencies rethink how they work and deliver more for the public. We are committed to a workplace where every person is treated with respect, feels they belong, and has a fair shot at every opportunity. Everyone at Halvorsen & Pike Federal shares the job of keeping it that way. Experience has taught us that teams built from many different backgrounds and points of view produce better ideas and better results for the clients and the country that depend on us. \n &nbsp; \n Equal Employment Opportunity Statement \n No one should be treated unfairly because of who they are. We make every employment decision without considering citizenship status, marital status, genetic information, gender identity or expression, sexual orientation, veteran status, disability, ancestry, national origin, sex, religion, color, creed, race, age, or any other status that federal, state, or local law protects. A workforce this varied makes us more inventive and more competitive, and it helps us serve clients and communities better. For details, see the \u202fHalvorsen & Pike Federal Equal Opportunity Policy. \n &nbsp; \n We are an Equal Employment Opportunity and Affirmative Action employer for people with disabilities and veterans, and we work hard to open doors for those who have served. \n &nbsp; \n Asking for an Accommodation &nbsp; \n Halvorsen & Pike Federal provides equal opportunity to people with disabilities or religious practices, including reasonable accommodations when they are needed. Once hired, anyone who needs an accommodation to do the core duties of the job will be guided through our accommodation process. An accommodation granted during recruiting does not by itself guarantee the same accommodation after hire. \n &nbsp; \n Interviewing with us\u202fand need a\u202fdisability or religious accommodation\u202fat any stage? Please tell your recruiter. \n &nbsp; \n Further Employment Notices &nbsp; \n Candidates for US roles must have work authorization that will not, now or later, depend on visa sponsorship from the company. \n &nbsp; \n People currently employed by a Halvorsen & Pike client or by another Halvorsen & Pike business may be ineligible for this role. \n &nbsp; \n At no point in hiring will applicants be asked about expunged or sealed arrest or conviction records. \n &nbsp; \n We will not fire or otherwise retaliate against anyone for asking about, discussing or sharing what they, a coworker or another applicant are paid. Employees whose jobs give them access to other people's pay records may not share that information with people who lack such access, except (a) when answering a formal charge or complaint, (b) when taking part in a hearing, proceeding, action or investigation, the employer's own included, or (c) where the law requires the company to provide it. \n &nbsp; \n Some states and cities require extra notices for job seekers and staff. Anyone who lives in, or will work from, one of those places should please&nbsp; click here for the notices that apply to them."
+  },
+  {
+   "id": "fresh-10",
+   "company": "Ravenstep Security",
+   "title": "Forward Deployed Engineer, Agent Platform (Early Career)",
+   "description": "ABOUT RAVENSTEP SECURITY\n\nRavenstep is an applied AI company building autonomous AI agents for security teams. Attackers now use AI to probe networks faster and wider than any human crew could, and defenders are buried under alerts they cannot read in time. Our agent fleet works through enormous volumes of enterprise telemetry and closes risky gaps before they turn into incidents.\n\nWe pair long-horizon research with work that ships to customers every week. Next to the product team, Ravenstep Labs runs our applied research group, which studies how agents can reason safely about live security environments.\n\nSince launching publicly, Ravenstep has grown quickly and now protects some of the largest and most complicated production estates in banking, healthcare and manufacturing.\n\nWe're backed by two well-known venture firms, and our people come from:\n\n - Leading research universities across the US, Canada and Europe\n\n - Fast-growing startups in payments, logistics and autonomous vehicles\n\n - Security teams at large cloud and identity providers\n\n - Industrial and academic AI research labs\n\n\n\n\nABOUT THE ROLE\n\nThis is a New Grad opening for a Forward Deployed Engineer who will put our agents to work inside demanding customer environments and deliver security results customers can measure. The job is cross-functional and close to the customer - you will learn how each customer operates, fit our platform to their setup, and keep improving solutions that run across millions of real events.\n\nYou will own real work from your first week. Each project is yours from start to finish: early setup and bringing customer data in, going live in production, and feeding what you learn back into the core agent platform. What you build will shape how our agents spot attackers, sort alerts and take repetitive security tasks off analysts' desks.\n\nThe role suits engineers who want big responsibility early, like seeing their work used in the field, and are happy to work independently from day one.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build & Ship Security Agents - create AI agents that reason over huge datasets, call into security tools, and carry out messy real-world workflows\n\n - Run Deployments From Start to Finish - lead technical delivery for each customer, covering workflow design, configuration, new features, and the data ingestion and transformation pipelines underneath\n\n - Bring New Models Into Production - test, evaluate, and roll out text, speech, and multi-modal models across live customer deployments\n\n - Meet Customers Where They Are - work side by side with customer security teams to connect our agents to the data sources, processes and tools they already use\n\n - Shape the Platform - notice patterns across customers and turn field observations into new capabilities and a better platform\n\n - Crack Hard Technical Problems - chase down edge cases, debug far down the stack, and make sure our agents hold up to enterprise expectations for reliability and performance\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Finishing a Computer Science, Mathematics, Physics, Software Engineering or similar degree in December 2026 or Spring 2027\n\n - Proficiency in at least one programming language such as Java, TypeScript, Go or Python\n\n - Strong software fundamentals, shown in real projects you built and shipped (in class, at an internship, or on your own), and the ability to debug what breaks whether or not AI tooling is helping\n\n - Clear communication, and an easy switch between technical and non-technical conversations\n\n - Comfort with ambiguity, end-to-end ownership, and a focus on customer outcomes over raw output\n\n\n\n\nBONUS POINTS\n\n - Project or internship work in consulting, forward-deployed or customer-facing engineering roles\n\n - Time at an early-stage startup where the scope was fuzzy and you worked across functions\n\n - Familiarity with large-scale data pipelines, security operations, enterprise SaaS or multi-modal AI models\n\n\n\n\nFOR CALIFORNIA BASED APPLICANTS\n\nBase salary for this role ranges from $105,000 to $155,000 per year. Your offer will reflect location, level, experience and job-related skills and knowledge. Some roles may also include variable pay, equity, and benefits.\n\n\nRavenstep is building a company where people of every background can do their best work. We do not discriminate on the basis of race, age, disability, civil or family status, religion, sexual orientation, ethnicity, or gender.\n\n"
+  },
+  {
+   "id": "fresh-11",
+   "company": "Ashgrove Systems",
+   "title": "Software Engineer New Grad",
+   "description": "ABOUT ASHGROVE \n\nAshgrove makes AI software for 911 centers, so the people answering calls can spend their attention where lives are at stake and every community gets help on time.\n\n\n\nWREN https://www.ashgrove.example/wren is a voice agent built on conversational AI that picks up non-emergency lines; it routes, sorts and settles calls from start to finish with no human in the loop. Because it takes the routine calls, like barking dogs, blocked driveways and questions about towed cars, callers stop waiting on hold and call-takers can give their full focus to real emergencies.\n\n\n\nLANTERN https://www.ashgrove.example/lantern stands beside call-takers when it counts most. LANTERN is an on-screen helper that brings up step-by-step protocol checklists, timely prompts and context-aware tips while an emergency call is happening, so dispatchers stay steady and thorough when seconds matter. If WREN realizes mid-call that a caller has a real emergency, it passes the caller to a telecommunicator along with their location, the incident type, key statements and other caller details, all straight into LANTERN. Nobody has to start over.\n\n\n\nThe stakes are high. Across the country, emergency communications centers run about a third short of the staff they need. Short staffing leads to burnout and people leaving, which deepens the shortage. On top of that, most incoming calls are not emergencies at all. Ashgrove works on both problems at once: WREN cuts the volume of calls that never needed a person, and LANTERN makes each true emergency easier to handle for the call-taker on the line.\n\n\nAshgrove is already running in centers across the country and answers thousands of non-emergency calls a day. We are backed by Fieldstone Ventures https://www.example.com/fieldstone-ashgrove and Harbor Seed https://www.example.com/harbor-seed/ashgrove. We are growing quickly and looking for people who want to scale this work and strengthen public safety for communities everywhere.\n\n\nWHY JOIN US\n\nWe're hiring recent graduates as Software Engineers to own product results from start to finish. Ashgrove has no product managers \u2014 our engineers speak with customers, choose what gets built, and then build and ship it.\n\nThis job is for someone who cares as much about why we build something as about how. You will write code every week, but what will set you apart is how deeply you understand a problem, how well you make product calls, and how fully you own the result.\n\n\u00a0\n\n\nWHAT YOU\u2019LL BE DOING\n\n - Results over tickets: Nobody will hand you a spec. You will talk with customers, find the problems that matter most, decide what is worth building, and then build it.\n\n - Act as the PM for your area: You will set the roadmap, weigh prioritization tradeoffs, and keep the rest of the company informed.\n\n - Ship quickly and keep iterating: Build and release features anywhere on the platform \u2014 dispatcher tools, analytics and integrations, AI call handling. Put things in customers' hands, learn, and improve.\n\n - Spend time with customers: The people using Ashgrove are PSAP supervisors and 9-1-1 dispatchers. You will visit dispatch floors, watch the product in use, and let what you see shape the next thing you build.\n\n\nWHO WE\u2019RE LOOKING FOR\n\n - Bachelors degree in computer science. \n\n - Product first, code second: You have taken a product or feature from idea to launch end-to-end, rather than only building what someone else chose. You think about user problems and results, not only about technical answers.\n\n - At home anywhere in the stack: You can build whatever is needed \u2014 frontend, backend, or both. You do not have to be the deepest expert on the team, but you build with confidence and skill.\n\n - High ownership: When you spot a problem, you work out the right fix and see it through. You take responsibility for results, not just for your code.\n\n - Customer empathy: You truly enjoy learning how people use software. Customer conversations give you energy instead of wearing you out.'\n\n\n\n\nONLY CANDIDATES WHO HAVE ALREADY GRADUATED WILL BE CONSIDERED. \n\n\n\nTo see what working at Ashgrove is like, visit our About page https://www.ashgrove.example/about and follow us on our company page https://www.example.com/company/ashgrove for news and updates!\n\n\n\nPlease apply even if you do not tick every box above. Great people come from all sorts of paths, and we would rather meet you than miss you.\n\n\n\n\nCome do the most meaningful work of your career and help build technology that people depend on in their worst moments.\n\n\n\n\n\n\n\nFOR FULL-TIME ROLES, ASHGROVE PROVIDES A RANGE OF BENEFITS, INCLUDING:\n\n - Full Medical, Dental, & Vision Coverage\n\n - 401(k)\n\n - Unlimited PTO\n\n - Twice-yearly team offsites \n\n - Home office stipend \n\n - Relocation support\n\n - Catered lunch every day\n\n - Office in Seattle \n\n - Startup Equity \n"
+  },
+  {
+   "id": "fresh-12",
+   "company": "Tidewater Fab Robotics",
+   "title": "Computer Vision Software Engineer",
+   "description": "About Tidewater\n\nTidewater builds whatever it needs. We design the hardware and software for making chips, and we build our own fabs, tools and parts in-house.\n\nWe want people who are practical, hands-on, and happy to keep iterating until a machine does something nobody thought it could.\n\n\u00a0\n\nTidewater was started by Ines Calloway https://www.example.com/@inescalloway and Rowan Thistlewood https://www.example.com/wiki/Rowan_Thistlewood. Ines first became known for making working transistors in a converted boathouse, and Rowan has spent three decades designing processors and leading chip teams.\n\n\n\nAbout the Team\n\nOur equipment software group writes the microcontroller firmware and Linux-based control software that runs Tidewater's in-house fab tools. That covers sensor reading, real-time firmware, closed loop control, sequencing, recipe runs, safety interlocks, operator screens, and diagnostics.\n\n\n\nAbout the Role\n\nYour job is to write the computer vision software behind lithography and metrology on our chipmaking tools. That means modeling optical systems and getting alignment down to the nanometer scale (fiducials, calibration routines) by iterating on real hardware. Beyond that, you will build vision systems for wafer-handling robots and process automation. Post-lithography metrology is part of the job too, from defect detection to optical proximity correction (OPC) models.\n\n\n\nExpect to solve cross-discipline problems alongside process, optical, electrical, mechanical and full-stack engineers.\n\n\n\nWe welcome a wide range of experience, from early-career to seasoned engineers. What matters most is a solid footing in mathematics and programming, along with a habit of running experiments and learning fast.\n\n\n\nResponsibilities\n\n - Write classical computer vision algorithms covering camera calibration, defect detection, positioning, alignment, inspection and measurement/metrology.\n\n - Write software that pulls dependable measurements and process data out of images, such as dimensions, edges of features, and run-to-run variation.\n\n - Create pose estimation, image registration and camera calibration tools for precision machines and optical assemblies.\n\n - Apply frequency-domain and spatial-domain processing to scientific and industrial imaging problems.\n\n - Connect computer vision systems to cameras, motion stages, robots, and other electromechanical equipment.\n\n - Harden experimental methods into dependable production code, covering testing, validation, speed tuning, and graceful failure handling.\n\n - Build new metrology and manufacturing tools together with process, optical, electrical, mechanical and software engineers.\n   \n   \n\nRequired Experience\n\n - A Bachelor\u2019s or master\u2019s in Applied Physics, Optical Engineering, Electrical Engineering, Robotics, Computer Science or a nearby field, or equivalent hands-on experience.\n\n - Deep grounding in image processing and classical computer vision.\n\n - Hands-on use of techniques like feature detection, image registration, geometric transformations, camera calibration, image filtering or pose estimation.\n\n - You have analyzed images in the frequency domain as well as the spatial domain.\n\n - A working understanding of how optics, lighting, sensors, noise, and resolution shape image quality and vision accuracy.\n\n - Experience writing computer vision software in Python, C++, OpenCV, or comparable tools.\n\n - Ability to plan experiments, weigh competing approaches, and measure an algorithm's accuracy and repeatability.\n\n - Ability to carry computer vision work past the prototype stage and release it as maintainable, dependable software.\n\n\n\nNice-to-have\n\n - Background in industrial automation, scientific instruments, microscopy, manufacturing inspection, metrology or semiconductor equipment.\n\n - Characterizing optical systems using PSF, MTF, resolution and similar measures.\n\n - A feel for optical imperfections like astigmatism and chromatic/spherical aberrations.\n\n - Work on sensor fusion, robotics, motion stages or precision alignment.\n\n - Hands-on time with industrial or scientific cameras.\n\n - Publications, research experience, or a strong portfolio of computer vision projects.\n   \n   \n\nWorking at Tidewater\n\nWe're a young, well-funded hardware startup with experienced advisors, and labs and offices in Galveston, TX, Bastrop, TX, and Oakland, CA.\n\n\n\nBenefits: Tidewater provides the following benefits, subject to the usual eligibility rules:\u00a0\n\n - Health, dental and vision coverage\n\n - Paid time off that includes holidays and sick days\n\n - Visa Sponsorship\n\n - Disability and life insurance\n\n - Paid leave for new parents\n\n - 401(k) plan\n\n - Lunch-and-learn sessions every week\n\n - Commuter perks such as paid parking and a ride home after late nights\n\n - Lunch every day, dinner three nights a week, and a kitchen full of snacks\n   \n   \n\nTidewater hires without regard to age, disability, veteran status, sexual orientation, gender, national origin, religion, race or any other status protected by law, and is an equal-opportunity employer.\n\n\n\nExport Control Notice:\u00a0This role involves technology covered by U.S. export controls. Any offer of employment depends on the applicant being able to do the job in compliance with those controls.\n\n\n\nTidewater Fab Robotics, formerly known as Saltmarsh Semiconductor"
+  }
+ ],
+ "labels": [
+  {
+   "id": "fresh-01",
+   "company": "Bramblecrest Technologies",
+   "required": [
+    "cloud computing",
+    "DevOps",
+    "systems administration",
+    "IT infrastructure",
+    "AWS certification",
+    "AWS",
+    "EC2",
+    "S3",
+    "IAM",
+    "VPC",
+    "CloudWatch",
+    "scripting",
+    "Python",
+    "Bash",
+    "PowerShell",
+    "Linux",
+    "Git",
+    "Public Trust clearance"
+   ],
+   "preferred": [
+    "AWS Associate certification",
+    "CompTIA Security+",
+    "Terraform",
+    "CloudFormation",
+    "Docker",
+    "ECS",
+    "EKS",
+    "CI/CD",
+    "GitLab",
+    "Jenkins",
+    "federal/DoD environment"
+   ],
+   "responsibility": [
+    "monitoring",
+    "logging",
+    "access control",
+    "patching",
+    "backup",
+    "configuration management",
+    "automation",
+    "Infrastructure as Code",
+    "deployment patterns",
+    "troubleshooting",
+    "runbooks",
+    "technical documentation",
+    "security compliance"
+   ],
+   "soft_skills": [
+    "collaboration",
+    "ownership",
+    "clear written handoffs",
+    "willingness to learn"
+   ],
+   "degree_years": "0-3 years in cloud operations, DevOps, systems administration, IT infrastructure or similar (internships/home labs/military count); Bachelor's in IT/CS or related or equivalent experience is preferred; AWS cert now or within 90 days; must obtain Public Trust",
+   "aliases": {
+    "cloud computing": [
+     "cloud",
+     "cloud operations"
+    ],
+    "AWS": [
+     "AWS platform services",
+     "core AWS services"
+    ],
+    "Git": [
+     "Git-based workflows"
+    ],
+    "Infrastructure as Code": [
+     "Infrastructure as Code modules"
+    ],
+    "AWS Associate certification": [
+     "Associate-level AWS certification"
+    ],
+    "CI/CD": [
+     "CI/CD tooling"
+    ],
+    "federal/DoD environment": [
+     "federal or DoD program",
+     "DoD"
+    ],
+    "security compliance": [
+     "DoD security and compliance controls"
+    ],
+    "troubleshooting": [
+     "Work the operations ticket queue"
+    ],
+    "scripting": [
+     "scripting ability",
+     "scripts"
+    ],
+    "patching": [
+     "patch cycles"
+    ],
+    "backup": [
+     "backups"
+    ],
+    "AWS certification": [
+     "An AWS certification"
+    ],
+    "Public Trust clearance": [
+     "Public Trust determination"
+    ]
+   }
+  },
+  {
+   "id": "fresh-02",
+   "company": "Northgale Networks",
+   "required": [
+    "backend development",
+    "Java",
+    "Python",
+    "Go",
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "web applications",
+    "user interfaces"
+   ],
+   "preferred": [
+    "AI-assisted development",
+    "Model Context Protocol",
+    "AI agents",
+    "observability platforms",
+    "Application Performance Monitoring",
+    "distributed tracing",
+    "telemetry",
+    "metrics platforms",
+    "database design",
+    "SQL",
+    "NoSQL",
+    "REST APIs",
+    "GraphQL",
+    "containerization",
+    "Kubernetes",
+    "D3.js",
+    "data visualization",
+    "dashboards"
+   ],
+   "responsibility": [
+    "full-stack development",
+    "microservices",
+    "observability",
+    "on-call",
+    "debugging",
+    "bug fixing",
+    "code reviews",
+    "technical documentation",
+    "system design",
+    "high-performance systems",
+    "automated workflows"
+   ],
+   "soft_skills": [
+    "communication",
+    "analytical problem-solving",
+    "cross-functional collaboration",
+    "growth mindset"
+   ],
+   "degree_years": "Bachelor's with 0 years experience, or associate/apprenticeship/bootcamp/certification + 1 year, or high school + 2 years; in CS, SE, CE, IT or related; finished within the last 3 years or within the next 12 months",
+   "aliases": {
+    "backend development": [
+     "backend services",
+     "Java backend microservices"
+    ],
+    "web applications": [
+     "interactive web applications"
+    ],
+    "AI-assisted development": [
+     "AI-assisted development tools",
+     "AI-assisted coding",
+     "AI coding tools"
+    ],
+    "Model Context Protocol": [
+     "Model Context Protocol (MCP) servers",
+     "MCP"
+    ],
+    "AI agents": [
+     "developer sub-agents",
+     "helper sub-agents"
+    ],
+    "observability platforms": [
+     "APM products"
+    ],
+    "Application Performance Monitoring": [
+     "APM",
+     "application performance monitoring (APM)"
+    ],
+    "telemetry": [
+     "cloud telemetry"
+    ],
+    "database design": [
+     "designing NoSQL and SQL data stores"
+    ],
+    "REST APIs": [
+     "RESTful"
+    ],
+    "GraphQL": [
+     "GraphQL or RESTful APIs"
+    ],
+    "Kubernetes": [
+     "K8s"
+    ],
+    "containerization": [
+     "containerized services"
+    ],
+    "data visualization": [
+     "charting and visualization libraries"
+    ],
+    "dashboards": [
+     "interactive dashboards"
+    ],
+    "full-stack development": [
+     "full-stack observability",
+     "Full Stack Software Engineer",
+     "end-to-end features"
+    ],
+    "observability": [
+     "full-stack observability",
+     "observability requirements"
+    ],
+    "bug fixing": [
+     "fixes"
+    ],
+    "on-call": [
+     "on-call rotation"
+    ]
+   }
+  },
+  {
+   "id": "fresh-03",
+   "company": "Willowmere Research",
+   "required": [
+    "artificial intelligence",
+    "machine learning",
+    "generative AI",
+    "deep learning",
+    "self-supervised learning",
+    "transformers",
+    "CNNs",
+    "RNNs",
+    "time-series analysis",
+    "AWS",
+    "AWS SageMaker",
+    "AWS Redshift",
+    "model deployment",
+    "peer-reviewed publications",
+    "Python",
+    "R",
+    "Android",
+    "C",
+    "C++",
+    "Java"
+   ],
+   "preferred": [
+    "digital health",
+    "multimodal data",
+    "physiological signals"
+   ],
+   "responsibility": [
+    "model optimization",
+    "tabular data",
+    "large-scale datasets",
+    "algorithm development",
+    "agentic frameworks",
+    "health biomarkers",
+    "model training",
+    "fine-tuning",
+    "scalability",
+    "healthcare analytics"
+   ],
+   "soft_skills": [
+    "collaboration",
+    "multidisciplinary teamwork",
+    "drive"
+   ],
+   "degree_years": "PhD (close to completion; 3rd year or later) or postdoctoral experience in CS, AI, ML, Biomedical Engineering or related; 12-month residency starting January 2027",
+   "aliases": {
+    "machine learning": [
+     "ML",
+     "AI/ML"
+    ],
+    "artificial intelligence": [
+     "AI"
+    ],
+    "generative AI": [
+     "GenAI"
+    ],
+    "transformers": [
+     "transformer architectures"
+    ],
+    "time-series analysis": [
+     "time-series datasets",
+     "timeseries",
+     "time-series"
+    ],
+    "AWS": [
+     "AWS AI services"
+    ],
+    "AWS SageMaker": [
+     "SageMaker"
+    ],
+    "AWS Redshift": [
+     "Redshift"
+    ],
+    "model deployment": [
+     "building and deploying models"
+    ],
+    "C": [
+     "C/C++"
+    ],
+    "C++": [
+     "C/C++"
+    ],
+    "peer-reviewed publications": [
+     "record of peer-reviewed publications"
+    ],
+    "digital health": [
+     "digital health research",
+     "health-related domains"
+    ],
+    "multimodal data": [
+     "multi-modal"
+    ],
+    "physiological signals": [
+     "physiological timeseries"
+    ],
+    "agentic frameworks": [
+     "agentic frameworks"
+    ],
+    "fine-tuning": [
+     "fine-tune"
+    ],
+    "health biomarkers": [
+     "digital biomarkers",
+     "health biomarkers"
+    ],
+    "model optimization": [
+     "refine state-of-the-art AI models"
+    ],
+    "algorithm development": [
+     "develop robust algorithms"
+    ]
+   }
+  },
+  {
+   "id": "fresh-04",
+   "company": "Saffron Loyalty Labs",
+   "required": [
+    "Python",
+    "production services",
+    "LLMs",
+    "prompt engineering",
+    "context engineering",
+    "tool calling",
+    "structured outputs",
+    "RAG",
+    "LangChain",
+    "LangGraph",
+    "Strands Agents",
+    "CrewAI",
+    "Semantic Kernel",
+    "LLM observability",
+    "CloudWatch",
+    "LangSmith",
+    "Langfuse",
+    "MLflow",
+    "OpenTelemetry",
+    "LLM evaluation",
+    "DeepEval",
+    "LLM-as-judge",
+    "regression testing",
+    "Git",
+    "Docker",
+    "API frameworks"
+   ],
+   "preferred": [
+    "AWS Bedrock",
+    "AWS AgentCore",
+    "guardrails",
+    "agent memory",
+    "AWS CLI",
+    "Snowflake",
+    "Snowpark",
+    "Snowflake Cortex",
+    "SQL",
+    "semantic models",
+    "multi-agent systems",
+    "human-in-the-loop",
+    "loyalty domain",
+    "MarTech",
+    "AdTech",
+    "B2B data"
+   ],
+   "responsibility": [
+    "AI agents",
+    "Pydantic",
+    "JSON schema",
+    "retries",
+    "streaming",
+    "API integrations",
+    "knowledge retrieval",
+    "golden datasets",
+    "CI/CD",
+    "authorization",
+    "input validation",
+    "PII protection",
+    "prompt injection protection",
+    "hallucination mitigation",
+    "tracing",
+    "monitoring",
+    "production deployment"
+   ],
+   "soft_skills": [
+    "written communication",
+    "judgment",
+    "ownership",
+    "careful reasoning",
+    "self-directed learning",
+    "pushing back"
+   ],
+   "degree_years": "3+ years professional Python; 1+ years LLMs in production; no bachelor's degree required (equivalent practical experience counts)",
+   "aliases": {
+    "LLMs": [
+     "shipping LLMs in production",
+     "LLM-native"
+    ],
+    "prompt engineering": [
+     "prompt/context engineering"
+    ],
+    "context engineering": [
+     "prompt/context engineering"
+    ],
+    "tool calling": [
+     "tool/function calling",
+     "function calling",
+     "tool-calling"
+    ],
+    "LangChain": [
+     "LangChain/LangGraph"
+    ],
+    "LangGraph": [
+     "LangChain/LangGraph"
+    ],
+    "Strands Agents": [
+     "AgentCore Strands"
+    ],
+    "MLflow": [
+     "MLFlow",
+     "MLflow"
+    ],
+    "LLM evaluation": [
+     "evaluation frameworks",
+     "evaluation harnesses",
+     "AgentCore Evaluations",
+     "evaluations"
+    ],
+    "regression testing": [
+     "multi-turn regression",
+     "regression suites"
+    ],
+    "API frameworks": [
+     "modern API frameworks"
+    ],
+    "AWS Bedrock": [
+     "Bedrock"
+    ],
+    "AWS AgentCore": [
+     "AgentCore",
+     "AgentCore Runtime"
+    ],
+    "AWS CLI": [
+     "awscli"
+    ],
+    "Snowflake Cortex": [
+     "Cortex Analyst",
+     "Cortex Search Services"
+    ],
+    "multi-agent systems": [
+     "multi-agent patterns",
+     "supervisor/router",
+     "subagent/handoff",
+     "subagents"
+    ],
+    "loyalty domain": [
+     "Loyalty"
+    ],
+    "AI agents": [
+     "agent harnesses",
+     "agent platform"
+    ],
+    "JSON schema": [
+     "Pydantic/JSON schema"
+    ],
+    "CI/CD": [
+     "CI"
+    ],
+    "authorization": [
+     "auth scoping"
+    ],
+    "input validation": [
+     "input/output validation",
+     "Pydantic validation"
+    ],
+    "PII protection": [
+     "PII"
+    ],
+    "prompt injection protection": [
+     "prompt-injection protections"
+    ],
+    "tracing": [
+     "monitor traces"
+    ],
+    "B2B data": [
+     "data-heavy B2B field"
+    ]
+   }
+  },
+  {
+   "id": "fresh-05",
+   "company": "Mossbank Health",
+   "required": [
+    "full-stack development",
+    "web applications",
+    "frontend development",
+    "backend development",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "frontend frameworks",
+    "HTML",
+    "CSS",
+    "responsive web design",
+    "Node.js",
+    "REST APIs",
+    "SQL",
+    "relational databases",
+    "asynchronous programming",
+    "reusable components",
+    "state management",
+    "Git",
+    "version control",
+    "debugging",
+    "software testing",
+    "authentication",
+    "authorization",
+    "application security"
+   ],
+   "preferred": [
+    "Next.js",
+    "ORM",
+    "Prisma",
+    "Drizzle ORM",
+    "tRPC",
+    "typed APIs",
+    "AWS",
+    "cloud platforms",
+    "serverless",
+    "AWS Lambda",
+    "SST",
+    "automated testing",
+    "CI/CD",
+    "deployment",
+    "SaaS",
+    "internal tools",
+    "multi-tenancy",
+    "monorepo",
+    "e-commerce",
+    "healthcare",
+    "telehealth",
+    "AI-assisted development",
+    "AI pair-programming tools",
+    "terminal coding agents",
+    "GitHub portfolio",
+    "software engineering internship"
+   ],
+   "responsibility": [
+    "API integration",
+    "third-party APIs",
+    "accessibility",
+    "usability",
+    "performance optimization",
+    "code reviews",
+    "data security",
+    "quality assurance",
+    "technical documentation",
+    "application architecture"
+   ],
+   "soft_skills": [
+    "problem-solving",
+    "attention to detail",
+    "communication",
+    "collaboration",
+    "openness to feedback",
+    "continuous learning",
+    "independent work",
+    "initiative",
+    "ownership",
+    "remote work"
+   ],
+   "degree_years": "No degree or years stated; early-career, experience via coursework, internships, side projects, freelance or a job",
+   "aliases": {
+    "full-stack development": [
+     "full-stack features",
+     "full-stack engineer"
+    ],
+    "frontend frameworks": [
+     "modern frontend framework"
+    ],
+    "responsive web design": [
+     "responsive web development"
+    ],
+    "REST APIs": [
+     "REST APIs",
+     "APIs"
+    ],
+    "SQL": [
+     "SQL databases"
+    ],
+    "relational databases": [
+     "relational data"
+    ],
+    "reusable components": [
+     "reusable frontend components"
+    ],
+    "state management": [
+     "application state"
+    ],
+    "software testing": [
+     "testing practices",
+     "well-tested code"
+    ],
+    "application security": [
+     "application security principles"
+    ],
+    "ORM": [
+     "ORM tools"
+    ],
+    "Drizzle ORM": [
+     "Drizzle"
+    ],
+    "typed APIs": [
+     "typed API framework"
+    ],
+    "cloud platforms": [
+     "another cloud platform",
+     "cloud-based applications",
+     "cloud functions"
+    ],
+    "serverless": [
+     "serverless application development"
+    ],
+    "SST": [
+     "SST or a comparable infrastructure framework"
+    ],
+    "CI/CD": [
+     "CI/CD pipelines"
+    ],
+    "deployment": [
+     "application deployment"
+    ],
+    "SaaS": [
+     "SaaS products"
+    ],
+    "multi-tenancy": [
+     "multi-tenant application concepts"
+    ],
+    "monorepo": [
+     "TypeScript monorepo"
+    ],
+    "AI-assisted development": [
+     "AI-assisted development tools",
+     "We build with AI"
+    ],
+    "API integration": [
+     "third-party API integrations",
+     "integrations"
+    ],
+    "e-commerce": [
+     "online stores",
+     "online checkout"
+    ],
+    "telehealth": [
+     "virtual care"
+    ],
+    "performance optimization": [
+     "Make the application faster"
+    ],
+    "data security": [
+     "protecting patient data"
+    ],
+    "software engineering internship": [
+     "software engineering internship",
+     "junior developer role"
+    ]
+   }
+  },
+  {
+   "id": "fresh-06",
+   "company": "97 Timberline Supply",
+   "required": [
+    "object-oriented programming",
+    "C#",
+    "Java",
+    "Ruby",
+    "Python",
+    "web design",
+    "web development",
+    "web content management"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "HTML",
+    "JavaScript",
+    "CSS",
+    "SQL",
+    "PHP",
+    ".NET",
+    "Angular",
+    "WordPress",
+    "Umbraco",
+    "web applications",
+    "deployment",
+    "architecture diagrams",
+    "process flow diagrams",
+    "wireframing",
+    "prototyping",
+    "website maintenance"
+   ],
+   "soft_skills": [
+    "communication",
+    "written communication",
+    "verbal communication",
+    "explaining technical concepts to non-technical people",
+    "problem-solving",
+    "eagerness to learn",
+    "time estimation",
+    "meeting deadlines",
+    "collaboration",
+    "cross-functional teamwork",
+    "stakeholder management",
+    "multitasking"
+   ],
+   "degree_years": "No degree or years stated",
+   "aliases": {
+    "object-oriented programming": [
+     "object-oriented programming language",
+     "classes/interfaces"
+    ],
+    "web design": [
+     "designing & building web sites",
+     "design, build & deploy websites"
+    ],
+    "web development": [
+     "Build websites",
+     "web sites"
+    ],
+    "web content management": [
+     "creating, managing & keeping web site content up to date",
+     "content changes"
+    ],
+    "web applications": [
+     "web apps"
+    ],
+    "architecture diagrams": [
+     "application architecture diagrams"
+    ],
+    "wireframing": [
+     "wireframes"
+    ],
+    "prototyping": [
+     "prototypes"
+    ],
+    "website maintenance": [
+     "technical upgrades & repairs"
+    ]
+   }
+  },
+  {
+   "id": "fresh-07",
+   "company": "Larchmont Advisory",
+   "required": [
+    "big data",
+    "data analysis",
+    "Python",
+    "Scala",
+    "SQL",
+    "Spark",
+    "NoSQL",
+    "cloud data processing",
+    "containerization",
+    "Docker",
+    "microservices",
+    "data warehousing",
+    "Snowflake",
+    "Databricks",
+    "Azure SQL",
+    "AWS RDS",
+    "customer analytics",
+    "marketing analytics",
+    "finance analytics",
+    "machine learning",
+    "production ML systems",
+    "personalization",
+    "natural language processing",
+    "computer vision",
+    "DevOps",
+    "automation",
+    "statistics",
+    "statistical modeling",
+    "model management",
+    "model versioning",
+    "LLMs",
+    "GPT",
+    "Mistral",
+    "open-weight models",
+    "prompt engineering",
+    "Model Context Protocol",
+    "RAG",
+    "agentic AI",
+    "conversational UX",
+    "prompt evaluation metrics",
+    "LangChain",
+    "n8n",
+    "Pydantic",
+    "multi-agent orchestration"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "data science",
+    "end-to-end ML solutions",
+    "AWS",
+    "Azure",
+    "GCP",
+    "data transformation",
+    "recommender systems",
+    "risk scoring",
+    "ML deployment",
+    "scalability",
+    "optimization",
+    "analytical modeling"
+   ],
+   "soft_skills": [
+    "problem framing",
+    "client presentations",
+    "proposal writing",
+    "team leadership",
+    "cross-functional collaboration",
+    "business acumen"
+   ],
+   "degree_years": "Bachelor's degree or equivalent mix of education and experience; no years stated",
+   "aliases": {
+    "big data": [
+     "very large data sets (multi-billion record)",
+     "large datasets"
+    ],
+    "data analysis": [
+     "analyzing",
+     "analytical methods"
+    ],
+    "cloud data processing": [
+     "cloud data processing frameworks"
+    ],
+    "containerization": [
+     "containers such as Docker"
+    ],
+    "data warehousing": [
+     "data warehousing tools and platforms"
+    ],
+    "production ML systems": [
+     "production-scale machine learning systems",
+     "Taking ML systems from notebook to production",
+     "scalable machine learning systems"
+    ],
+    "DevOps": [
+     "DevOps practices"
+    ],
+    "model management": [
+     "manage and version models"
+    ],
+    "model versioning": [
+     "version models"
+    ],
+    "LLMs": [
+     "LLMs (e.g., GPT-family, Mistral or open-weight models)"
+    ],
+    "GPT": [
+     "GPT-family"
+    ],
+    "Model Context Protocol": [
+     "MCP"
+    ],
+    "agentic AI": [
+     "agentic AI architectures",
+     "agentic frameworks"
+    ],
+    "LangChain": [
+     "langchain"
+    ],
+    "Pydantic": [
+     "pydantic"
+    ],
+    "multi-agent orchestration": [
+     "orchestrating several cooperating agents"
+    ],
+    "prompt evaluation metrics": [
+     "metrics for evaluating prompts"
+    ],
+    "marketing analytics": [
+     "marketing"
+    ],
+    "finance analytics": [
+     "finance"
+    ],
+    "end-to-end ML solutions": [
+     "end-to-end machine learning solutions"
+    ],
+    "data transformation": [
+     "transforming large datasets"
+    ],
+    "recommender systems": [
+     "recommendation engines"
+    ],
+    "ML deployment": [
+     "Taking ML systems from notebook to production"
+    ]
+   }
+  },
+  {
+   "id": "fresh-08",
+   "company": "Quarrystone Process Intelligence",
+   "required": [
+    "SQL",
+    "Microsoft Power BI",
+    "Tableau",
+    "data analytics",
+    "big data",
+    "English"
+   ],
+   "preferred": [
+    "Python",
+    "machine learning",
+    "customer-facing experience",
+    "proof of concept",
+    "supply chain",
+    "procurement",
+    "order management",
+    "inventory management",
+    "production processes",
+    "finance processes",
+    "accounts payable",
+    "accounts receivable",
+    "ROI modeling",
+    "TCO modeling",
+    "business case development",
+    "SAP",
+    "Oracle",
+    "French",
+    "Spanish",
+    "sales experience",
+    "customer success"
+   ],
+   "responsibility": [
+    "QQL",
+    "Quarrystone platform",
+    "process mining",
+    "process intelligence",
+    "data modeling",
+    "systems analysis",
+    "requirements scoping",
+    "prototyping",
+    "AI solutions",
+    "LLMs",
+    "demos",
+    "value selling",
+    "enterprise AI strategy"
+   ],
+   "soft_skills": [
+    "analytical problem-solving",
+    "creative problem-solving",
+    "customer-centric mindset",
+    "relationship building",
+    "influencing decision-making",
+    "presentation skills",
+    "proactive",
+    "willingness to learn",
+    "curiosity",
+    "self-motivation",
+    "continuous learning",
+    "organizational skills",
+    "prioritization",
+    "meeting deadlines",
+    "communication",
+    "objection handling",
+    "business acumen"
+   ],
+   "degree_years": "Bachelor's in Business, Engineering, Data Analytics, Economics, CS, Mathematics or related STEM; substantial internship experience or 0-1 years full-time; GPA 3.6+ and Industrial Engineering or mixed technical/business degree are bonus",
+   "aliases": {
+    "Microsoft Power BI": [
+     "Power BI"
+    ],
+    "data analytics": [
+     "data analytics tool"
+    ],
+    "proof of concept": [
+     "Proof of Concept projects",
+     "proof-of-concept projects",
+     "proof projects"
+    ],
+    "supply chain": [
+     "Supply Chain process experience"
+    ],
+    "production processes": [
+     "Production"
+    ],
+    "finance processes": [
+     "Finance process experience"
+    ],
+    "ROI modeling": [
+     "ROI and TCO models"
+    ],
+    "TCO modeling": [
+     "TCO"
+    ],
+    "business case development": [
+     "business case justification"
+    ],
+    "customer-facing experience": [
+     "Customer-facing"
+    ],
+    "customer success": [
+     "customer success/service"
+    ],
+    "Quarrystone platform": [
+     "Quarrystone platform",
+     "Quarrystone data models"
+    ],
+    "process mining": [
+     "process intelligence platform"
+    ],
+    "process intelligence": [
+     "Quarrystone Process Intelligence",
+     "Quarrystone Process Graph"
+    ],
+    "requirements scoping": [
+     "Scoping business and technical requirements"
+    ],
+    "LLMs": [
+     "LLM-based solutions"
+    ],
+    "machine learning": [
+     "traditional machine learning",
+     "Machine Learning"
+    ],
+    "demos": [
+     "presentations and demos"
+    ],
+    "value selling": [
+     "how value is sold and then realized"
+    ],
+    "objection handling": [
+     "Responding to customer objections"
+    ],
+    "QQL": [
+     "QQL (Quarrystone's own query language)"
+    ],
+    "enterprise AI strategy": [
+     "AI plans"
+    ]
+   }
+  },
+  {
+   "id": "fresh-09",
+   "company": "Halvorsen & Pike Consulting",
+   "required": [
+    "Python",
+    "R",
+    "Rust",
+    "production services",
+    "software development",
+    "generative AI",
+    "LLMs",
+    "chatbots",
+    "APIs",
+    "data flows",
+    "structured data",
+    "unstructured data",
+    "data quality",
+    "U.S. citizenship",
+    "security clearance eligibility",
+    "travel"
+   ],
+   "preferred": [
+    "Databricks",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Vertex AI",
+    "Azure OpenAI",
+    "AWS",
+    "Azure",
+    "GCP",
+    "AI certifications",
+    "consulting experience",
+    "hackathons",
+    "customer success engineering",
+    "constrained-environment deployment",
+    "legacy systems",
+    "governance",
+    "access controls",
+    "rapid prototyping",
+    "active security clearance"
+   ],
+   "responsibility": [
+    "AI coding assistants",
+    "agentic frameworks",
+    "AI agents",
+    "frontend development",
+    "backend development",
+    "full-stack development",
+    "data pipelines",
+    "systems integration",
+    "regulated data",
+    "model evaluation",
+    "workflow testing",
+    "responsible AI",
+    "AI guardrails",
+    "RAG",
+    "semantic search",
+    "prompt engineering",
+    "technical documentation",
+    "cloud platforms",
+    "enterprise AI"
+   ],
+   "soft_skills": [
+    "ownership",
+    "problem-solving",
+    "communication",
+    "communicating with technical and non-technical audiences",
+    "communicating risks and trade-offs",
+    "ambiguity tolerance",
+    "adaptability",
+    "curiosity",
+    "persistence",
+    "urgency",
+    "autonomy",
+    "rapid learning",
+    "client-facing confidence"
+   ],
+   "degree_years": "Bachelor's degree or a record of hands-on coding and shipping software; bonus degree in CS, Engineering, Economics, Statistics or related; must be U.S. citizen able to obtain federal clearance; travel up to 50%",
+   "aliases": {
+    "generative AI": [
+     "Generative AI",
+     "AI-powered apps"
+    ],
+    "software development": [
+     "building and shipping software projects"
+    ],
+    "production services": [
+     "production services are built"
+    ],
+    "data flows": [
+     "simple data flows"
+    ],
+    "AWS Bedrock": [
+     "Bedrock"
+    ],
+    "OpenAI API": [
+     "the OpenAI API"
+    ],
+    "AI certifications": [
+     "Relevant AI vendor or cloud training courses or certifications"
+    ],
+    "consulting experience": [
+     "consulting internships",
+     "client work"
+    ],
+    "constrained-environment deployment": [
+     "fitting or deploying code into constrained environments"
+    ],
+    "legacy systems": [
+     "legacy systems"
+    ],
+    "rapid prototyping": [
+     "zero-to-prototype",
+     "quick prototypes"
+    ],
+    "AI coding assistants": [
+     "coding assistants"
+    ],
+    "AI agents": [
+     "simple agent behaviors"
+    ],
+    "data pipelines": [
+     "simple data pipelines"
+    ],
+    "systems integration": [
+     "fit solutions into complicated client settings"
+    ],
+    "model evaluation": [
+     "evaluating model outputs"
+    ],
+    "AI guardrails": [
+     "responsible AI guardrails"
+    ],
+    "RAG": [
+     "RAG workflows"
+    ],
+    "prompt engineering": [
+     "prompt engineering patterns"
+    ],
+    "full-stack development": [
+     "across the tech stack"
+    ],
+    "active security clearance": [
+     "Active federal security clearance"
+    ],
+    "technical documentation": [
+     "write down solution decisions"
+    ],
+    "regulated data": [
+     "regulated data"
+    ]
+   }
+  },
+  {
+   "id": "fresh-10",
+   "company": "Ravenstep Security",
+   "required": [
+    "Python",
+    "Go",
+    "TypeScript",
+    "Java",
+    "software fundamentals",
+    "debugging",
+    "shipped projects"
+   ],
+   "preferred": [
+    "forward deployed engineering",
+    "customer-facing engineering",
+    "consulting engineering",
+    "startup experience",
+    "multimodal AI",
+    "enterprise SaaS",
+    "security operations",
+    "data pipelines"
+   ],
+   "responsibility": [
+    "AI agents",
+    "cybersecurity",
+    "data ingestion",
+    "data transformation",
+    "workflow design",
+    "model evaluation",
+    "LLMs",
+    "speech models",
+    "production deployment",
+    "systems integration",
+    "threat detection",
+    "alert triage",
+    "security automation",
+    "reliability",
+    "performance",
+    "large datasets"
+   ],
+   "soft_skills": [
+    "communication",
+    "switching between technical and non-technical conversations",
+    "ambiguity tolerance",
+    "ownership",
+    "customer focus",
+    "autonomy",
+    "cross-functional collaboration"
+   ],
+   "degree_years": "Graduating December 2026 or Spring 2027 with a degree in CS, Software Engineering, Mathematics, Physics or related",
+   "aliases": {
+    "software fundamentals": [
+     "Strong software fundamentals"
+    ],
+    "shipped projects": [
+     "real projects you built and shipped"
+    ],
+    "forward deployed engineering": [
+     "forward-deployed"
+    ],
+    "multimodal AI": [
+     "multi-modal AI models",
+     "multi-modal models"
+    ],
+    "security operations": [
+     "security operations"
+    ],
+    "data pipelines": [
+     "large-scale data pipelines",
+     "transformation pipelines"
+    ],
+    "AI agents": [
+     "Security Agents",
+     "agent platform",
+     "AI agents"
+    ],
+    "cybersecurity": [
+     "security tools",
+     "security results"
+    ],
+    "data ingestion": [
+     "data ingestion",
+     "bringing customer data in"
+    ],
+    "LLMs": [
+     "text, speech, and multi-modal models",
+     "New Models"
+    ],
+    "speech models": [
+     "speech"
+    ],
+    "systems integration": [
+     "connect our agents to the data sources, processes and tools"
+    ],
+    "threat detection": [
+     "spot attackers"
+    ],
+    "alert triage": [
+     "sort alerts"
+    ],
+    "security automation": [
+     "take repetitive security tasks off analysts' desks"
+    ],
+    "model evaluation": [
+     "test, evaluate, and roll out"
+    ],
+    "large datasets": [
+     "huge datasets"
+    ]
+   }
+  },
+  {
+   "id": "fresh-11",
+   "company": "Ashgrove Systems",
+   "required": [
+    "full-stack development",
+    "frontend development",
+    "backend development",
+    "product thinking",
+    "end-to-end product ownership"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "conversational AI",
+    "AI call handling",
+    "analytics",
+    "integrations",
+    "product roadmap",
+    "prioritization",
+    "customer discovery",
+    "rapid iteration"
+   ],
+   "soft_skills": [
+    "ownership",
+    "customer empathy",
+    "communication",
+    "product sense",
+    "initiative"
+   ],
+   "degree_years": "Bachelor's degree in computer science; must have already graduated (new grad)",
+   "aliases": {
+    "full-stack development": [
+     "At home anywhere in the stack",
+     "frontend, backend, or both"
+    ],
+    "product thinking": [
+     "Product first",
+     "product calls"
+    ],
+    "end-to-end product ownership": [
+     "taken a product or feature from idea to launch end-to-end",
+     "Results over tickets"
+    ],
+    "conversational AI": [
+     "conversational AI"
+    ],
+    "product roadmap": [
+     "set the roadmap"
+    ],
+    "prioritization": [
+     "prioritization tradeoffs"
+    ],
+    "customer discovery": [
+     "talk with customers",
+     "Spend time with customers"
+    ],
+    "rapid iteration": [
+     "Ship quickly and keep iterating"
+    ]
+   }
+  },
+  {
+   "id": "fresh-12",
+   "company": "Tidewater Fab Robotics",
+   "required": [
+    "computer vision",
+    "image processing",
+    "image registration",
+    "feature detection",
+    "camera calibration",
+    "geometric transformations",
+    "pose estimation",
+    "image filtering",
+    "frequency-domain analysis",
+    "spatial-domain analysis",
+    "optics",
+    "illumination",
+    "image sensors",
+    "image noise",
+    "image resolution",
+    "Python",
+    "C++",
+    "OpenCV",
+    "experiment design",
+    "algorithm characterization",
+    "production software",
+    "mathematics",
+    "programming"
+   ],
+   "preferred": [
+    "semiconductor equipment",
+    "metrology",
+    "manufacturing inspection",
+    "microscopy",
+    "scientific instrumentation",
+    "industrial automation",
+    "optical system characterization",
+    "MTF",
+    "PSF",
+    "optical aberrations",
+    "precision alignment",
+    "motion systems",
+    "robotics",
+    "sensor fusion",
+    "industrial cameras",
+    "research publications",
+    "computer vision portfolio"
+   ],
+   "responsibility": [
+    "lithography",
+    "optical modeling",
+    "fiducials",
+    "wafer handling",
+    "process automation",
+    "defect detection",
+    "optical proximity correction",
+    "measurement",
+    "positioning",
+    "hardware integration",
+    "electromechanical systems",
+    "testing",
+    "validation",
+    "performance optimization",
+    "failure handling"
+   ],
+   "soft_skills": [
+    "experimentation",
+    "learning quickly",
+    "cross-functional collaboration",
+    "hands-on"
+   ],
+   "degree_years": "Bachelor's or master's in CS, Robotics, EE, Optical Engineering, Applied Physics or related, or equivalent hands-on experience; open to early-career through seasoned engineers",
+   "aliases": {
+    "computer vision": [
+     "classical computer vision",
+     "computer vision software",
+     "vision systems"
+    ],
+    "frequency-domain analysis": [
+     "frequency domain",
+     "frequency-domain"
+    ],
+    "spatial-domain analysis": [
+     "spatial domain",
+     "spatial-domain"
+    ],
+    "illumination": [
+     "lighting"
+    ],
+    "image sensors": [
+     "sensors"
+    ],
+    "image noise": [
+     "noise"
+    ],
+    "image resolution": [
+     "resolution"
+    ],
+    "experiment design": [
+     "plan experiments"
+    ],
+    "algorithm characterization": [
+     "measure an algorithm's accuracy and repeatability"
+    ],
+    "production software": [
+     "release it as maintainable, dependable software",
+     "dependable production code"
+    ],
+    "mathematics": [
+     "footing in mathematics"
+    ],
+    "metrology": [
+     "measurement/metrology",
+     "post-lithography metrology"
+    ],
+    "manufacturing inspection": [
+     "inspection"
+    ],
+    "scientific instrumentation": [
+     "scientific instruments"
+    ],
+    "optical system characterization": [
+     "Characterizing optical systems"
+    ],
+    "optical aberrations": [
+     "chromatic/spherical aberrations",
+     "astigmatism",
+     "optical imperfections"
+    ],
+    "precision alignment": [
+     "alignment down to the nanometer scale",
+     "alignment"
+    ],
+    "motion systems": [
+     "motion stages"
+    ],
+    "industrial cameras": [
+     "industrial or scientific cameras",
+     "cameras"
+    ],
+    "research publications": [
+     "Publications, research experience"
+    ],
+    "optical proximity correction": [
+     "OPC",
+     "optical proximity correction (OPC) models"
+    ],
+    "optical modeling": [
+     "modeling optical systems"
+    ],
+    "hardware integration": [
+     "Connect computer vision systems to cameras, motion stages, robots"
+    ],
+    "electromechanical systems": [
+     "electromechanical equipment"
+    ],
+    "performance optimization": [
+     "speed tuning"
+    ],
+    "wafer handling": [
+     "wafer-handling robots"
+    ],
+    "failure handling": [
+     "graceful failure handling"
+    ]
+   }
+  }
+ ]
+}

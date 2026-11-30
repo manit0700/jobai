@@ -1,0 +1,39 @@
+{
+ "approved_on": "2026-01-01",
+ "approved_by": "fictional test applicant",
+ "rule": "These applications are unresolved for pilot reporting: excluded from confirmed-success counts and pilot metrics, still anchors for duplicate and prior-application checks, never retried, resubmitted, withdrawn or modified. Records stay as they are.",
+ "uncertain": [
+  "f00da3d354e02726",
+  "f00dc634efe21c09",
+  "f00dee80b1488b1a",
+  "6eb11de2f116d2b1",
+  "75afdfa43fb8e6a1",
+  "140c5563334cddff",
+  "5bc0f9e85460a50e",
+  "5a9ebe80fb7b65e0",
+  "bb892478aaf61abd",
+  "33cbb523899519ff",
+  "1f50634079860ab3",
+  "b526ec0cfb97c23f",
+  "d4938110ea07e7e8",
+  "7c88ba592a2d5e59",
+  "8fee47c854670df0",
+  "f818bceecac748f3",
+  "b3151454f8630675",
+  "dce0fbb33cee706c",
+  "ed54426ff8c613b5",
+  "542933b4d2e953d2",
+  "eb4ba6a98184481b",
+  "677c0aee3c190c30",
+  "47f81de75cab3f85",
+  "4af8b10e0e5a826f",
+  "0fc16c2f347a3817",
+  "0a2960df3ed105b7"
+ ],
+ "weak_evidence": [
+  "f00d23305c0c70ea",
+  "d00c1677bb82f504",
+  "5d3e817dfbe6c521",
+  "3f6e82485227a49b"
+ ]
+}

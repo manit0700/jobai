@@ -1,0 +1,995 @@
+{
+ "about": "Fictional job postings, written for this project and modeled on the structure of real public postings, with independent requirement labels, used to measure the posting extractor. No real company's text and no applicant data.",
+ "postings": [
+  {
+   "id": "holdout-01",
+   "company": "Ironfern Cloud",
+   "title": "Software Engineer New Grad - Backend - Go",
+   "description": "About Ironfern Cloud \n Ironfern Cloud makes the software that lets a company run its own GPU clusters as calmly as it runs a web shop. Our platform sits on top of Kubernetes and gives platform teams one place to carve up accelerators, enforce quotas, and keep AI, machine learning, and analytics jobs running on hardware they own, rent, or share between regions. We began as a small open source scheduler for overnight batch jobs and grew into a company that ships a supported distribution to banks, research labs, and manufacturers who want scalable, secure clusters without handing their data to a third party. Customers choose where it runs, whether that is a rack in their own basement, a colocation cage, or three different clouds at once, and our job is to make that choice uneventful.\nWe are hiring a new graduate software engineer for the team behind Ironfern Fleet, the control plane that lets many tenants share one pool of GPUs safely. Day to day you will build in Go, extend our Kubernetes controllers, and add checks that run against live clusters, paired with senior engineers in North America, Europe, and South Asia who will read your changes closely and coach you as you grow.\n We want someone who enjoys variety. Nobody expects you to know our codebase on day one; we expect you to pick it up quickly, ask precise questions, and volunteer for whatever is most useful that week, be it a new endpoint, a flaky check, a client library, or chasing a fault through a running cluster. We plan in short iterations and work in an agile way, and new hires put real code in front of customers within their first quarter.\n Main Responsibilities: \n Own Go services from schema to deploy, including their database schemas and the REST API endpoints that Ironfern Fleet exposes.\n Ship every change with its own unit, integration, and end-to-end coverage, never as a follow-up ticket.\n Debug problems wherever they live: a wrong API response, a bug in service code, a stuck workflow orchestration step, or a misbehaving Kubernetes node.\n Speed up other engineers with better internal tooling, more automation, and cleaner client SDKs.\n Take part in code review, first mostly as the author and later as a reviewer for others.\n Keep technical documentation current so teammates can find the answer without having to ask you.\n Pick up problems you have never seen before, learn the technology around them, and return with something that works.\nA Bachelor's in Computer Science or Software Engineering (or a neighboring field), or equal ability you can demonstrate through your own work.\n Solid grounding in computer science: algorithms, data structures, networking, concurrency, and how HTTP and databases behave under the hood.\n Proficiency in a backend or systems language such as Python, Java, C#, C++, Rust, or Go, and the willingness to get productive in Go within a few weeks.\n Practical SQL and a sense for modeling relational data.\n Comfortable on Linux, at the command line, and with Git.\n Proof that you build things on your own: internships, side projects, open-source patches, hackathon entries, or a class project you kept extending after it was graded.\n Clear written communication; you can describe a fault and a proposed fix in a message that a teammate in another time zone can act on.\n A genuine interest in how big platforms, infrastructure, and distributed systems are put together.\n Must Have\n A habit of digging in first: you read the error output, try a hypothesis, and open the source before asking for help, and when you do ask, the question is specific.\n One project you built and can walk through from start to finish: what it does, the choices behind its design, and what you would redo today.\n Comfort with rigorous review and a view of feedback as the shortest path to improving.\n A testing mindset: you can show why you trust the code you wrote.\n U.S. work authorization, current and ongoing.\n Nice to Have\n Some Go in a class, internship, or side project.\n Any amount of time with containers or Kubernetes (Helm, kubectl, docker).\n Cloud experience on GCP, Azure, or AWS.\n Any exposure to client SDKs, OpenAPI specs, or REST API design.\n You have built or fixed a CI/CD pipeline, in GitHub Actions or a similar system.\n Classes or side interest in GPU computing, distributed systems, or AI/ML infrastructure.\n Test harnesses or small tools written in TypeScript or Python.\n Open-source contributions, however small; a bug report or a typo fix counts.\n CTF events, systems-programming courses, or security classes.\nWhy you\u2019ll enjoy Ironfern \n Join a team that customers trust to run serious cloud infrastructure.\n Work next to sharp, generous colleagues who help large enterprises adopt modern cluster technology.\n Build in the open alongside a lively open-source community.\n Grow inside a young company where candor, teamwork, experiments, and steady learning are rewarded.\n Competitive pay and a strong benefits plan.\n Rated a top container platform by independent reviewers, second only to AWS!\n Some steps in our hiring may rely on automated decision-making technology (ADMT). You can ask that ADMT not be used to evaluate your application, and you can appeal any decision it informed, by writing to placeholder@example.com \n When you send us your resume, you agree that we may process and keep your personal data under the data protection laws that apply, so that we can consider you for this opening and for later ones.\n Rated a top container platform by independent reviewers, second only to AWS!"
+  },
+  {
+   "id": "holdout-02",
+   "company": "Skylark Sensing",
+   "title": "Machine Learning Systems Engineer",
+   "description": "About the company\n The hiring company is a hardware-focused software firm.\n The role\n Skylark Sensing is running this search for a client company. The work is close-to-the-metal software that gets big machine learning jobs to finish sooner and cost less on several families of specialized chips. You will be the person who answers for the live systems, weighing reliability, observability and spend against each other, and you will help customers and engineers decide what is worth building next.\n What you'll do\n - Take freshly published open-weight models and get them serving traffic within days, tuned for speed and volume.\n - Rework the serving path that hands back model outputs so callers wait less and every machine carries more requests.\n - Hand-write GPU kernels for accelerators sold by more than one chip maker.\n - Plan, stand up and run compute clusters that blend chips from different suppliers.\n - Keep mixed-hardware fleets healthy in production, keeping an eye on uptime, monitoring and the monthly bill.\n - Spend a real slice of each week on calls with customers, learning what they need.\n Requirements \n What we're looking for\n - Something that clearly stands out: a top finish in a programming olympiad, a production system you carried the pager for, or promotions well ahead of schedule.\n - Backend, infrastructure or systems work, either at an established tech company or at a young startup.\n - A deep feel for operating system internals, memory hierarchy and computer architecture, well past application code.\n - Ready to start right away and to work in person in Seattle.\n - Eagerness to lean on AI agents and coding tools in your own work.\n - Friendly, plain-spoken communication with customers.\n - A degree in computer science from a highly selective undergraduate school; where you did your undergraduate study counts for more than any graduate program.\n Bonus points\n - Experience making machine learning models quicker and cheaper to serve.\n - History of keeping large, many-machine hardware fleets dependable.\n - Some GPU programming, preferably with a popular accelerator toolkit.\n - Recent graduates with strong internships are welcome.\n Benefits \n Pay and perks\n - Base pay: $210K - $290K\n - Equity\n - Medical, dental and vision plans\n - Flexible time off\n - Paid family leave\n Location and work model\n - Seattle, Washington, USA\n - In the office five days a week\n - Full-time role"
+  },
+  {
+   "id": "holdout-03",
+   "company": "Thistledown Outfitters",
+   "title": "Commercial Analyst - AI & Automation",
+   "description": "Thistledown Outfitters sells trail-tested packs, layers and camp kitchens to people who would rather be outside, and we are growing faster than our spreadsheets can keep up. Staying ahead means working smarter, with sharper tools and fewer manual steps.\n As our Commercial Analyst \u2013 AI & Automation, you\u2019ll sit inside the FP&A group and lead the everyday use of AI across the company, finding the slow, repetitive parts of how we work and replacing them with something better. It is a first or second job for a sharp, numbers-minded person who wants to connect commercial decisions with new tools. It is not an engineering job, and it is not a monthly reporting role either.\n You\u2019ll work with Inventory Planning, Buying, Digital Commerce, Marketing, and Fulfillment to break down messy questions, write up technical specs with the Data & Engineering team when a project calls for it, and then do the work yourself: analysis, quick prototyping, building, testing, validation, and one more round after that.\n You bring the analytical muscle and the itch to make things - we\u2019ll bring the room and the coaching to grow a career where strategy, data, and technology meet.\n The role is based at our headquarters in Bend, OR; we cover relocation for candidates who live elsewhere. \n Responsibilities \n Build, test, and refine the analysis tools that Inventory Planning, Buying, Digital Commerce, Fulfillment, and Marketing lean on for actual calls\n Dig into data with SQL, BigQuery, Hex, and AI tools, surface clear recommendations, mock up solutions, and strip manual steps out of recurring workflows\n Sit with each team to learn how they decide things now and where a better tool would pay off\n Turn business questions into precise analytical requirements, and bring in Data & Engineering when a problem needs deeper architecture or production support\n Ship internal tools and prototypes, validate the outputs of each one against what really happened in the business, and keep iterating on user feedback so results stay useful\n Check AI-generated work with a critical eye instead of assuming the model got it right\n Document assumptions, edge cases, and business rules behind each tool so others can understand it, trust it, and keep it running\n Help turn proven prototypes into tools that teams open every week\n Real curiosity about the business. You want to know why a number matters before you model it\n A learning mindset. You ask for feedback, treat unfamiliar problems as practice, and get up to speed fast\n Comfort with an unclear problem: you make sensible assumptions, say out loud what they are, and keep going\n 0\u20132 years of experience; recent graduates are welcome to apply\n Bachelor\u2019s degree in any field \u2013 we weigh analytical ability, drive, and appetite for results above your major\n At ease with data. Knowing SQL is a plus, though we will happily back someone who has proven they learn tools fast. Some Python, or any other scripting language, helps but is not a must\n Excel and/or Google Sheets fluency, plus the ownership to work things out without a perfectly written brief\n Real, hands-on use of AI tools to build, automate, analyze, or crack problems \u2013 in classes, internships, side projects, or a job\n Ability to explain technical ideas plainly to people outside tech. You work well across teams: you can sit with any group, learn what it needs, and describe the technical side in everyday language"
+  },
+  {
+   "id": "holdout-04",
+   "company": "Marigold Annotation Co.",
+   "title": "Generative AI Rater -  Flexible Schedule",
+   "description": "Marigold Annotation Co.&nbsp;is a privately held data services company. We think useful AI starts with careful people and clean data.&nbsp;Our purpose is to help AI grow up responsibly by supplying the examples, review methods, and expert judgment that model builders need before they can trust what they ship.&nbsp;We run labeling, review, and evaluation programs for teams that build or adopt Generative AI tools. For nearly two decades we have earned repeat business by caring more about the quality of each item than the size of each batch.\n Scope of the Role:&nbsp; \n Marigold works with several model developers on the next wave of large language models (LLMs) and generative AI. We are looking for thoughtful, careful, and curious Generative AI Raters to join our worldwide contributor pool through our Expert Reviewer Network.\n Please read this before applying: this is not a salaried position. It is part-time, remote, flexible, and organized project by project, built for people who want meaningful work that fits around everything else in their week. Writers, editors, teachers, translators, graduate students, and anyone who simply loves language and careful argument are all a good fit, and you decide when and how much you work.&nbsp;\n Your judgment teaches LLMs how language and reasoning really work, from choosing the right word to following an argument to its end.&nbsp;\n If you have ever wanted a hand in how future software thinks, from wherever you happen to live, this is a practical way in.&nbsp;\n What You\u2019ll Own: \n Scoring how well AI models or algorithms perform by answering a fixed set of review questions about what they produced.&nbsp;&nbsp;\n Tagging individual parts of a document, image, or clip instead of judging the whole thing at once.&nbsp;&nbsp;\n Sorting items into a fixed list of categories.&nbsp;&nbsp;\n Judging whether content is well made, accurate, and suitable for its audience.&nbsp;&nbsp;\n Writing new tags that capture an idea, a theme, or a pattern you notice across items.&nbsp;&nbsp;\n Creating more training examples for machine learning models by altering existing ones, for instance turning or mirroring photos, rewording or condensing passages, or speeding up and re-pitching recordings, so that models see more variety and overfit less.&nbsp;&nbsp;\n Checking whether a product feature behaves the way the project instructions say it should.&nbsp;&nbsp;\n Marking model outputs as yes or no for a stated property, such as a misleading headline, a cooking video, or a paid promotion.&nbsp;\n Putting items in order from best to worst against a list of criteria.&nbsp;&nbsp;\n Drafting prompts and questions that will be put to a language model or another AI system.&nbsp;&nbsp;\n Rating how relevant a result is on a short scale (1-3, 1-5, and so on).&nbsp;&nbsp;\n Writing answers to prompts with the help of a language model or another AI system.&nbsp;&nbsp;\n Rephrasing existing passages so they keep their meaning but read more clearly or follow the style guide.&nbsp;&nbsp;\n Boiling long documents or tables down to short summaries.&nbsp;&nbsp;\n Typing up recordings and spoken audio as written text.&nbsp;&nbsp;\n Rendering text or speech from one language into another.&nbsp;&nbsp;\n Finding and assembling text, photos, video, audio, and other digital material that will be used to train, test, or fine-tune AI models.\n This Role Suits You If You Have: \n At least a Bachelor\u2019s degree in a&nbsp; humanities discipline &nbsp;(required); a Master\u2019s or PhD is strongly preferred\n Professional or native-level English (C1/C2)&nbsp;\n Pay for this work is $16 per hour and may vary with your background. \n &nbsp;\n Be careful of hiring scams in which people pretend to recruit for real employers. Marigold will never ask you for money, bank details, or sensitive personal information while you apply. Our short guide to spotting fake offers is at&nbsp; https://marigold-annotation.example/hiring-scams. &nbsp; \n If you think a scammer has contacted you in our name, write to&nbsp; placeholder@example.com &nbsp;\u2014 and please also think about reporting the scam to your national consumer protection agency."
+  },
+  {
+   "id": "holdout-05",
+   "company": "Tackwell Navigation Devices",
+   "title": "Software Developer 1 - Web Applications",
+   "description": "Overview \n Tackwell Navigation Devices is hiring a full-time Software Developer 1 at our main campus outside Omaha, Nebraska. You will extend software we already ship and write straightforward new code for Tackwell chartplotters, handheld receivers, and the companion apps that pair with them.\n Essential Functions \n Designs and writes software for new products and applications, and maintains software for products already in customers\u2019 hands, in C++, C, Java, C#, assembly language, or whatever language a project calls for\n Works through basic bug reports: reproduces the problem, pins down its technical cause, then builds and tests a fix\n Finds and fixes defects of limited scope with standard engineering tools, among them logic analyzers, simulators, emulators, and debuggers\n Follows team design standards and procedures to record and carry out simple designs in a tidy, organized way\n Covers assigned hours in a rotating on call schedule that keeps Tackwell\u2019s around-the-clock operations supported\n Basic Qualifications \n Bachelor\u2019s Degree in Computer Engineering, Computer Science, Software Engineering, Electrical Engineering, Physics, Math, Aerospace Engineering or another related field, OR a comparable mix of schooling and work experience\n Strong academic record (cumulative GPA of 3.0 or higher in most cases)\n Education, training, or hands-on experience enough to write basic software in C++, Java, C, C#, assembly language, or similar languages\n Desired Qualifications \n Exceptional academic record (cumulative GPA of 3.5 or higher)\n Prior job or internship experience in design, especially for consumer electronics\n Tackwell Navigation Devices provides equal employment opportunity. We consider every qualified applicant regardless of age, disability, veteran status, gender identity, sexual orientation, sex, citizenship, national origin, color, religion or race. \n This role qualifies for the Tackwell benefits program. See Tackwell Benefits for details."
+  },
+  {
+   "id": "holdout-06",
+   "company": "Ospreyline Talent",
+   "title": "Full Stack Engineer",
+   "description": "Location: Huntsville, AL office.\nWorking arrangement: Hybrid, roughly 3 days onsite per week\nPay: $125,000\u2013$175,000 base, with equity on top\nSchedule: Full-time, permanent\nAbout The Company\nOspreyline Talent is partnering with a growth-stage software company that builds mission control software for fleets of uncrewed aircraft. Its platform lets commercial operators and public agencies plan flights, task onboard sensors and track dozens of aircraft from a single console.\nThe founders used to fly and maintain these aircraft themselves and grew tired of stitching together one-off ground tools for every new program.\nAround 80 people, most of them engineers\nReal equity and a direct say in the roadmap\nSoftware already flying for paying commercial operators and public-sector programs\nCompact teams that each own a whole part of the system\nA chance to build core products instead of patching old ones\nDay-to-day work alongside software, flight test and operations staff\nThe Role\nOur client needs a Full Stack Engineer to build scalable, cloud-based software for flight operations using Python, AWS, and current web tooling. You will move between backend and frontend work, delivering program-specific features for U.S. government customers while strengthening the shared platform. Aviation experience is not needed; strong engineering habits and an interest in high-stakes systems are.\nWhat You'll Do\nCreate backend services, APIs, and cloud applications for flight operations and keep them healthy\nDeliver features built for individual government programs and feed what you learn back into the shared platform\nDesign, integrate, and troubleshoot systems built on AWS services: CloudWatch, EKS, Fargate, RDS, S3, and EC2\nWork across the frontend and backend with React, TypeScript, GraphQL, and current web tooling\nMake the product cheaper to run in the cloud, faster, more secure, more reliable, and more scalable\nBuild and run containerized and serverless workloads with Docker, Kubernetes, and Terraform\nPartner with engineers, product managers, flight operators, and customers to ship new capabilities\nDig into production incidents, tune system performance, and lift code quality and maintainability\nAutomate builds, testing, and releases with CI/CD tooling\nRequired Experience\nA Bachelor\u2019s in Computer Science or another technical field, or equivalent experience on the job\nAt least 4+ years working as a backend, full-stack, DevOps, or similar software engineer\nExcellent Python programming skills, proven on backend applications running in production\nExperience designing APIs and distributed systems, and working with both relational and NoSQL databases inside a modern architecture\nPractical, hands-on use of Terraform (or a similar Infrastructure-as-Code tool), Kubernetes, Docker, and AWS\nFamiliarity with TypeScript or JavaScript, and with connecting a frontend to backend services\nGood at debugging and problem solving, and used to a Git-based workflow\nWorks independently, delivers dependable software, and collaborates well across functions\nMust be a U.S. Person; visa sponsorship is unavailable\nAn active U.S. Secret Clearance is mandatory\nNice to Have\nExperience with React and TypeScript, ideally with Vite, Refine, or Next.js\nDeeper AWS and Kubernetes work: RDS, EC2, S3, CloudWatch, ECS, EKS\nCI/CD experience, especially GitHub Actions\nBackground in aviation, uncrewed systems, defense, or government software\nEligibility\nCandidates must hold an active TS/SCI clearance , keep it for as long as they are employed, and come into the office on the hybrid schedule above.\nWhy Consider It?\nWork hands-on with real aircraft, untangle hard integration problems, and shape software that flies on actual missions.\nBenefits include: unlimited PTO (at least 15 days encouraged), fully paid employee health insurance, a 4% 401(k) match, quarterly wellness stipends, paid holidays, and equity.\nCurious where this could lead? Reach out for a confidential chat."
+  },
+  {
+   "id": "holdout-07",
+   "company": "Mapleheart Health Software",
+   "title": "Data Engineer",
+   "description": "Mapleheart reaches out to candidates only by email from an address ending in @mapleheart.example, or through the messaging tool inside our applicant tracking system. We ask for sensitive personal details only through our official application site, never by text message or on social media, and we never hold interviews over chat apps.\nAbout The Role\nOn the Applied Intelligence team you\u2019ll be a Data Engineer focused on AI/ML , designing, running, and speeding up the data foundations behind the smart features in Mapleheart\u2019s clinic software. You\u2019ll partner with ML Engineers, Data Scientists, and fellow Software Engineers to turn messy healthcare data from thousands of therapy and chiropractic clinics into trustworthy training sets and real-time features that machine learning models can learn from.\nYou will write code every day here. You\u2019ll help grow scalable data pipelines, raise the bar on data quality, and make sure our AI features run on data that is dependable, fast to query, and properly governed. Along the way you\u2019ll get hands-on time with a modern data platform and learn what it takes to feed model training as well as production inference.\nWhere You'll Focus\nOwn scalable data pipelines for model monitoring, training data generation, and feature extraction.\nExtend the systems, our feature store and data lakehouse among them, that serve machine learning and analytics workloads.\nWatch production data pipelines, catch data quality problems or failed runs early, and put fixes in place that keep data reliable and fresh.\nJoin engineering design reviews and help shape decisions about data architecture and how pipelines get built.\nPackage reusable building blocks for data engineering: testing frameworks, schema validation, and automated data quality checks.\nTurn questions from clinicians, product, and operations into scalable data solutions for analytics and machine learning.\nSpeed up Spark workloads, SQL queries, and the data processing pipelines around them.\nWork with ML Engineers and other partners on MLOps practices such as data versioning, lineage, and reproducibility.\nSplit large pieces of technical work into small tasks and deliver them well inside an agile team.\nQualifications for This Role\n3+ years working professionally in Software Engineering or Data Engineering, or a closely related field.\n2+ years spent building and running production data pipelines that feed reporting, analytics, or machine learning workloads.\nStrong proficiency in SQL and Python, including production-grade pipeline code.\nHands-on time with distributed data platforms like Kafka, Airflow, Spark, or similar tools.\nWork on cloud data platforms, for example Snowflake, Databricks, Delta Lake, or another lakehouse technology.\nA solid grasp of data governance, data warehousing, and data modeling practices.\nFamiliarity with how ML teams consume data: feature engineering, training datasets, and data quality basics.\nExperience operating production pipelines with CI/CD, testing, and monitoring in place.\nStrong problem-solving skills, care for detail, and an easy working style with product and engineering partners.\nAn excellent communicator who keeps learning new tools and engineering practices.\nWe want to hire and keep great people, and we pay them fairly and competitively. The range below is our Band A (national midpoint) range. Your actual pay depends on your experience, your qualifications, what the role needs, and the pay band for where you live. Our location bands keep pay competitive in every market, because the cost of hiring differs from place to place.We use four location bands:Band A: National MidpointBand B: Above-Midpoint MarketsBand C: Highest-Cost MarketsBand D: Below-Midpoint MarketsOn top of base pay, eligible employees can earn variable pay and receive a full benefits package, because we care about your whole life. Under pay transparency laws, your recruiter will share the range for your band during the first screening call.\nBand A (National Midpoint): $126,000 USD - $147,500 USD\nAbout Mapleheart\nMapleheart is an all-in-one practice platform built for independent physical therapy and chiropractic clinics. Instead of a patchwork of tools meant for big hospital groups, Mapleheart brings scheduling, clinical notes, billing, reminders, video visits, and patient outreach together, so clinicians can spend their hours with patients rather than paperwork. Over 18,000 clinics use Mapleheart to run their front desk, get paid faster, and go home on time. Read more at www.mapleheart.example.\nOur Values Start with the Patient\nWe learn how our clinics and their patients actually work, and we build from what we see.\nMake It Plain\nHealthcare already has enough complexity. We take some away.\nAct Like Owners\nWe question habits and fix problems with imagination, persistence, and a lean toward action.\nOne Team\nWe are varied, modest, and generous with each other. The team comes before any one of us.\nMark the Wins\nWork is a big part of life, so we make room to enjoy it and to celebrate what we finish.\nPerks & Benefits\nUnited States: Alongside medical, dental, and vision plans, we offer a home-office stipend for your desk setup, a fitness reimbursement you can use at most gyms and studios, and a confidential employee assistance line for mental health and everyday questions.\nPortugal: We add a childcare and wellness allowance and a learning budget for courses and degrees, plus the same fitness reimbursement and employee assistance line our U.S. team uses.\nCompliance & Privacy Disclosures\nNOTE: Mapleheart provides equal employment opportunity and considers every applicant without regard to disability or veteran status, national origin, gender identity, sexual orientation, sex, religion, color, race, or age.\nCalifornia residents applying to or being recruited by Mapleheart should read our California applicant privacy notice here: https://www.mapleheart.example/privacy/california-applicants/\nIf you see a fake Mapleheart job posting, please let us know at placeholder@example.com; you may also want to report it to your local consumer protection office so others are protected too.\nTo keep our hiring fair and consistent, Mapleheart uses an AI notetaking feature built into our recruiting software during phone and video screens. It records and transcribes the conversation so interviewers can focus on you, compare candidates on the same evidence, and reduce bias. By applying, you agree that your screening call may be recorded. If you would rather not be recorded, tell your recruiter before the call and we will take written notes instead."
+  },
+  {
+   "id": "holdout-08",
+   "company": "Basalt Orbital Systems",
+   "title": "Data Scientist 1 - SATCOM Programs",
+   "description": "Data Scientist I (SATCOM) - Basalt Orbital Systems - Openings \n Jump to Posting \n All Openings \n Company Home \n Look through our openings and apply for any that suit your experience.\n Most roles here need a federal security clearance \n Benefits \n Benefits for full-time staff begin on day one:\n Medical Insurance - Basalt covers employees and their dependents under a broad medical plan that includes vision. Premiums are shared between Basalt and the employee.\n Dental Insurance - Offered together with Medical Insurance at an added cost. Covers routine dental care for employees and dependents.\n Basic Life Insurance - Provided by the company at no cost to every full-time employee.\n Supplemental Life Insurance - Extra life coverage employees may buy at group rates.\n Spouse and Child Life Insurance - Optional coverage for family members, also at group rates.\n Long Term Disability Insurance - Optional group-rate coverage for employees.\n Vacation and Sick Leave - Accrual grows with years of service.\n Holidays - Basalt observes eleven paid holidays a year.\n Retirement 401(k) Plan - Basalt matches 401K contributions every pay period and adds a year-end profit sharing contribution for eligible employees. You choose from a menu of funds.\n Basalt Orbital Systems offers equal employment opportunity to everyone, regardless of citizenship, marital status, disability, age, national origin, sexual orientation, sex, religion, color, race, or any other status that U.S. law protects. Basalt will make reasonable accommodations for applicants and staff who need them.\n Data Scientist I (SATCOM)\n Chesapeake, VA \n Full-Time \n SATCOM Division \n Early Career \n Share\n Basalt Orbital Systems is looking for a sharp, careful Data Scientist I to support engineering and program-management work on the Wideband Relay Modernization (WRM) effort and the Portable Low-Orbit Terminal (PLOT) project \n This role has two halves: you will connect how SATCOM systems perform in the field with how the projects that build them are run. You will pull useful operational insight out of large, untidy datasets using business intelligence (BI) tools, database design, statistical modeling, and current data science methods. On the program side, you will work with project leads to bring in, standardize, and study internal tracking data, turning scattered cost, schedule, deliverable, and milestone numbers into leadership briefings, predictive models, and interactive dashboards. \n We expect this to suit an early-career data scientist or a motivated new graduate who has solid foundational skills in data visualization, Power Platform, SQL, and Python, and who wants to work where defense communications meets program management. \n DUTIES OF THE POSITION \n Engineering Data Analysis Load, clean, validate, and organize complex operational, field-trial, and engineering datasets from WRM and PLOT systems. \n Run repeatable regression models, exploratory data analysis (EDA), statistical hypothesis testing, and correlation studies to judge terminal reliability, pointing stability, throughput, and RF link availability over time. \n Find recurring failure modes, maintenance drivers, and operational anomalies in terminal hardware and software with clustering, data mining, basic machine learning workflows, and natural language processing (NLP). \n Help with data pipeline testing and software integration by writing and running automated test procedures, data quality checks, and verification scripts. \n Program & Schedule Analytics Partner with cost analysts, systems engineers, and project managers to examine internal project data such as staffing allocation, deliverable dates, milestone completion, and fielding schedules. \n Merge scattered, team-by-team spreadsheets into consistent, normalized data structures that support repeatable tracking. \n Find operational bottlenecks and drift across program milestones so leadership gets early, evidence-based decision support. \n Use predictive, diagnostic, and descriptive analysis of project records to anticipate schedule risk and tighten operational workflows. \n Databases, ETL & Pipelines Design and refine relational database schemas (SQL) that bring order to older, unformatted, multi-year historical data. \n Stand up small Extract, Transform, and Load (ETL) jobs that automatically pull in recurring data from test logs, project tracking files, and program repositories. \n Put strong data quality assurance (QA) procedures in place so that every reporting pipeline keeps its integrity, auditability, and governance. \n BI, Dashboards & Storytelling Create self-service reporting tools and interactive dashboards in Power Platform (Power BI). \n Swap dense tables for timelines, heatmaps, drill-down metrics, and clear charts designed for government stakeholders and senior decision-makers. \n Explain technical results to non-technical leaders through slide decks, short data stories, and clear written documentation. \n MINIMUM QUALIFICATIONS / EXPERIENCE Education: Bachelor\u2019s degree in Statistics, Mathematics, Computer Science, Data Science, Information Science, or another quantitative field. \n Experience: Between zero (0) and two (2) years in data analytics, data science, or database design, counting professional roles, internships, or substantial academic projects. \n Programming & Scripting: Shown proficiency wr"
+  },
+  {
+   "id": "holdout-09",
+   "company": "Glasswing Vision",
+   "title": "Solutions Engineer Associate, Irvine",
+   "description": "Who We Are \n Glasswing Vision helps schools, hospitals, and warehouses keep people safe with one cloud-managed system of cameras, door readers, environmental sensors, panic buttons, and visitor check-in, all tied together by on-device AI that respects privacy by design.&nbsp;\n Business is moving fast: more than 22,000 organizations run Glasswing today, our yearly bookings have passed $700 million, and we are backed by several well-known venture firms. We think machines that can see and react in the physical world will reshape how buildings are run, and we intend to lead that change.\n You can find our work in all sorts of places. A grocery chain uses our agentic AI to flag suspicious behavior at self-checkout before a loss happens. A distribution center gets an alert when someone steps into a forklift lane without a vest. A middle school locks every exterior door in seconds when staff press a single button. Over 1.5 million Glasswing devices are installed in 120+ countries today.&nbsp;\n About the Role\n Our SEA program exists to turn recent graduates into excellent Solutions Engineers quickly. We split Tech Sales and Solutions Engineering into short modules, each focused on one core skill that strong Solutions Engineers rely on.&nbsp; \n &nbsp; \n As an SEA, you will move through a demanding technical curriculum that mixes classroom learning with hands-on practice. Modules cover subjects such as Computer Networking, Low-Voltage Electrical Basics, Physical Security Systems, Intro to Cloud Technologies, earning the Glasswing Certified Installer (GCI) credential, Ride-Alongs with Field Teams, a full tour of the Glasswing Technology Stack, and more. Each module ends with weekly assignments and check-ins so you can put what you learned to work and, above all, thrive as a Solutions Engineer at Glasswing. \n Finishing the SEA Program \n By the end of the SEA program you will know Glasswing products inside and out and will have the networking fundamentals needed to bring Glasswing devices online in the Cloud. You will also have practiced the people skills that make you a trusted advisor, whether you are talking to a customer, an Account Executive, or a product manager.&nbsp; \n &nbsp; \n Program graduates can move into full Solutions Engineer roles, one of the most respected career paths in the tech industry. In that role you will connect what Engineering builds with what Technical Sales promises. \n What You'll Bring\n A Bachelor's degree from an accredited university in Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Mathematics, or another STEM field\n A Master\u2019s Degree is a plus\n Self-starting, driven, and highly motivated\n Entrepreneurial, upbeat attitude\n Willing to move to Irvine, California for the SEA Program and to be onsite five days a week\n US Employee Benefits \n Glasswing wants every employee and their family to be healthy and secure, so we offer a broad set of wellness perks, benefits, and resources. They include, among others:\n Medical plans you can tailor to your health and budget - we cover the full employee premium on one or more plans and 80% of family premiums on all of them\n Medical, vision and dental coverage nationwide\n Health Savings Account (HSA) with yearly company contributions and a Flexible Spending Account (FSA) with pre-tax savings\n More mental health resources\n Parental leave with pay &amp; family-building benefits\n Paid holidays, company-wide winter break, flexible PTO and personal sick days\n Learning and development stipend\n Family-Building Stipend&nbsp;\n Fitness and wellness benefits\n Lunch provided in the office every day\n Help with commuting costs\n Additional Information\n Applicants need existing U.S. work authorization; we are not able to sponsor or transfer an employment visa for this position right now.\n Pay Disclosure \n Glasswing wants to hire and keep great people and to pay each of them fairly for what they bring. When we set starting pay we look at several things, including where you will work, the skills and background you bring, market rates, and fairness relative to current teammates . Starting pay may fall above or below the estimate below for those reasons. Base pay is only part of total compensation at Glasswing; depending on the role, employees may also be eligible for sales commissions, discretionary bonuses, and equity granted as Restricted Stock Units (RSUs). \n Hourly Pay Estimate $34 &mdash; $41 USD Glasswing Is An Equal Opportunity Employer \n Glasswing gives everyone a fair chance at employment. Hiring decisions never take into account pregnancy, veteran status, marital status, age, disability, national origin, sexual orientation, gender identity or expression, gender, sex, religion, ethnicity, color, race, or any other legally protected basis.\n We handle your application under our Candidate Privacy Notice .&nbsp;"
+  },
+  {
+   "id": "holdout-10",
+   "company": "Driftwood Autonomy",
+   "title": "Forward Deployed Engineer New Grad",
+   "description": "Driftwood Autonomy builds the software that lets heavy machines work on their own. Since 2018 the company has grown from a two-person garage project into a team of several hundred that equips tractors, harvesters, haul trucks, port cranes, and defense ground vehicles with perception, planning, and fleet tooling. Our work falls into three product lines: development tools and simulation, a vehicle operating system, and full autonomy stacks. Equipment makers on four continents and several defense customers rely on Driftwood to put intelligent machines into the field. Driftwood is headquartered in Fresno, California, with offices in Reston, Virginia; Fort Collins, Colorado; Detroit, Michigan; Rotterdam; Hamburg; Tampere; Pune; and Brisbane.\n\nWe work in person, and full-time employees are expected to be at their Driftwood office five days a week. We also know that life does not always fit a schedule, and we trust people to plan their own days sensibly, whether that means taking an early call from home, heading out early for a school pickup, or working remotely now and then. Contractors are not covered by this in-office expectation\n\n\nABOUT THE ROLE\n\nDriftwood is changing how off-road and defense vehicles think. Forward Deployed Engineers here join small teams and carry high-stakes projects from first conversation to finished deployment. You'll be the technical link between Driftwood's software and the dusty, noisy, real-world sites where our customers operate.\n\nThe job needs both engineering depth and operational discipline. You'll be on site with customers rolling out and integrating Driftwood's products, and you'll take on a steady mix of robotics, systems, software, and infrastructure problems along the way. You'll make real technical and product calls and work hand in hand with customers and internal teams to crack hard problems and deliver results that matter.\n\n\n\n\nAT DRIFTWOOD AUTONOMY, YOU WILL:\n\n - Partner with customers on site to roll out and integrate Driftwood products and tools into their working environments\n\n - Contribute anywhere in our entire stack, building new products, features, and tooling for the workflows customers use to develop autonomy\n\n - Take on systems, robotics, infrastructure, and software engineering problems of every size\n\n - Learn from specialists in many fields and from engineers who have built companies before\n\n - Own technical and product decisions and carry projects from first prototype through deployment\n\n - Team up with product, engineering, and the customer to get to the heart of the problem and ship a solution that holds up\n\n - Build your own area of depth and get comfortable fast with unfamiliar tools and settings\n\n\nTHE PERSON WE WANT HAS:\n\n - A BS or MS (finished or in progress) in Electrical Engineering, Computer Engineering, Computer Science, or a related field, with graduation in December 2026 or Summer 2027\n\n - A record of starting things on their own and getting comfortable fast with new technical tools\n\n - Come up with practical, efficient answers to a broad range of engineering problems\n\n - Strong programming skills and proficiency in Python or C++ (or similar languages)\n\n - Shown initiative in a fast-moving environment\n\n - Strong communication skills and a real interest in solving technical problems side by side with customers\n\n - At least 1+ year of work experience of any kind, or an equivalent blend of schooling and work\n\n\nNICE TO HAVE:\n\n - Working knowledge of any of these layers: frontend, database ORM, API layer, cluster orchestration frameworks, or containerization (for example Kubernetes, Docker, SQLAlchemy, GraphQL, or React)\n\n - Time spent with simulation tools, physics modeling, or robotics middleware like ROS\n\n - Work on hardware, robotics, infrastructure, or large software systems\n\n - Background in agriculture, heavy equipment, defense, robotics, or a related industry\n\nNot sure you check every box? If this role excites you but your background does not line up with every item above, please apply anyway. You may be a great fit for this role or for another one on our team.\n\nDriftwood Autonomy provides equal employment opportunity and is a federal contractor or subcontractor. Where they apply, Driftwood and its contracting partners follow 41 CFR 60-1.4(a), 41 CFR 60-300.5(a) and 41 CFR 60-741.5(a), which are incorporated here by reference. Those rules bar discrimination against qualified protected veterans and qualified people with disabilities, and bar discrimination against anyone because of national origin, gender identity, sexual orientation, sex, religion, color or race. Covered contractors and subcontractors must also take affirmative action to hire and promote people regardless of disability, protected veteran status, national origin, gender identity, sexual orientation, sex, religion, color or race. Where applicable, Driftwood also follows Executive Order 13496 (29 CFR Part 471, Appendix A to Subpart A) on notifying employees of their rights under federal labor law.\n\nFOR US-BASED ROLES: Driftwood Autonomy wants every applicant, including disabled veterans and people with disabilities or medical conditions, to have an accessible application and interview process. You can ask for a reasonable accommodation at any point; asking will not affect your application, and you never need to explain your condition to us. To request one, write to placeholder@example.com and we will work it out together."
+  },
+  {
+   "id": "holdout-11",
+   "company": "Cedarvault Storage",
+   "title": "Systems Software Engineer New Grad",
+   "description": "Cedarvault Storage (publicly traded) began as a maker of fast flash arrays and has become a full data platform, finishing its last fiscal year with $2.1 billion in revenue and its strongest quarter ever. Our customers include cloud providers, AI research groups, chip and server makers, software vendors, and the wider AI economy that depends on keeping data close and safe.\n Engineers who like hard problems tend to stay here a long time. If you want your first job to put real software in front of demanding customers, read on.\n THE ROLE \n As a new graduate Systems Software Engineer, you will join a team that builds how data is stored, protected, and moved at Cedarvault. You will use what you learned in school on real problems that run from firmware-adjacent code near the drives up to large-scale cloud systems. You will ship features that customers count on every second for fast, dependable access to their data.\n WHAT YOU'LL DO \n Own pieces of the product: Carry assigned features through the software development lifecycle, from early design through implementation and testing.\n Make data go further: Research and build better ways to save space and bandwidth, such as smarter data deduplication and space reclamation, or faster replication across wide-area networks.\n Keep the system fast as it grows: Find and remove performance bottlenecks so our software keeps up with larger data sets and newer hardware.\n Work across teams: Pair with senior engineers and partner teams to land new features while keeping code quality high through extensive automated testing.\n We work mainly in the office, so plan to work from our Milpitas, CA office in line with Cedarvault's workplace policy, except during PTO, business travel, or other approved time away\n WHAT YOU BRING \n CS fundamentals: You understand algorithms, data structures, concurrency, and design principles well enough to use them on real engineering problems.\n C++ proficiency: You write clear, efficient, well-organized C++ without much hand-holding.\n A problem-solving habit: You spot hard problems early, take them on yourself, and care about results that are both correct and useful.\n Teamwork and communication: You can explain a complicated technical idea simply and work well with others in a shared, open office.\n #LI-ONSITE\n &nbsp;\n We believe in good faith that base pay for this job at hire will fall within the range shown below, as of the posting date. Your offer within the range will reflect your location, qualifications, experience, and skills. When a role is open in more than one location, the range covers the labor markets of all of them.&nbsp; \n Incentive pay, equity, or both may also apply to this role.&nbsp; \n This posting has no application deadline; we review applications on a rolling basis until the role is filled. \n Hiring range for annual base salary: $131,000 &mdash; $162,000 USD WHAT WE OFFER: \n Curiosity : We back people who ask hard questions, enjoy a challenge, and want to try what has not been tried.\n Growth : We give you room and support to grow as the company grows and to work on things that matter.\n Team : We help each other up and leave ego at the door.\n Because we want you to bring your whole self to work, we offer perks such as wellness programs, team events, and flexible time off. Visit https://careers.cedarvault.example/benefits for details.\n ACCESSIBLE HIRING: \n Applicants with disabilities can ask for an accommodation at any stage of hiring. If you are invited to interview, contact placeholder@example.com to arrange one.\n BUILDING AN INCLUSIVE TEAM: \n We want a workplace where everyone belongs and every voice is heard, and where differences are welcomed. That is why we invest in each person's growth, support Employee Resource Groups, and expect inclusive leadership from our managers.\n Cedarvault provides equal employment opportunity. Employment decisions never depend on disability, protected veteran status, age, sexual stereotypes, transgender status, gender expression, gender identity, gender, sexual orientation, sex (pregnancy, childbirth, and related medical conditions included), national origin, color, religion, race, or any other trait the law protects where you are being considered.\n Come build with us. \n Bring your best ideas. \n Built to last."
+  },
+  {
+   "id": "holdout-12",
+   "company": "Inkwell Data Marketing",
+   "title": "Campaign Data Programmer \u2013 Entry Level SQL Developer",
+   "description": "Inkwell Data Marketing\u2122 is a database marketing firm built on analytics and technology. We pair modern data tooling, careful modeling, and a deep feel for how customers respond to mail and email to run large addressable marketing programs for national brands. Our clients come from banking, insurance, utilities, and hospitality.\n \nWe have appeared on a national ranking of fast-growing private companies five times in the past nine years. Under the surface, Inkwell Data Marketing\u2122 still runs like a start-up. We measure ourselves by how well we invent, cut waste, and deliver for our clients\n \nInkwell\u2019s Campaign Technology Team is where client value actually gets produced.  The team\u2019s problem solving and fresh thinking turn into measurable returns for the brands we serve.\n \nThis entry level Campaign Data Programmer role sits in the Campaign Technology department, where the focus is learning core skills and applying them to processes that already exist.  New hires mostly learn on the job.  They will run, watch and QC the current Campaign, Reporting and ETL processes, adding value to the team while building an understanding of Inkwell\u2019s platform and how it helps clients reach their goals. \n \n \n**This position does not offer sponsorship**\n**Candidates must live within commuting distance of Reston, VA**\n\nPrimary Responsibilities \n        Watch scheduled process runs and confirm that each one finishes\n        Run & review QC reports for current processes\n        Read the wiki and other documentation to learn the purpose and steps of each process\n        Edit Wiki documentation so the whole team has better notes\n        Check ETL QC reports and raise any data quality problems\n        Kick off the scripts that refresh the DWH\n        QC the DWH to confirm each load ran correctly and completely\n        Kick off the scripts that produce client reports\n        QC & review each report and give feedback to internal customers & stakeholders\n        Help with small changes & improvements to reports\n        File every piece of work with careful notes and documentation for QC and reuse\n        Start the scheduled ETL data feeds and keep watch for failures\n Responsibility Details \n        Troubleshoot problems with automated production jobs\n        Automate existing production code\n        Help build ad-hoc reports\n        Learn every client input file for a campaign, which ones are critical to campaign processing, and how each field is used in the campaign and in results reporting\n        Build new ETL scripts & QC steps when a client adds a data feed\n        Track when each client file is due and alert the team when one is late\n        Move files and assets from SFTP sites and/or email into the right folders and let the right team members know\n        Be able to use SFTP, JIRA and find your way around the Wiki Core Duties Bachelor\u2019s degree in Computer Science\n Prior work experience is a plus\n Background in direct mail or direct marketing a plus\n Any certifications or technical training a plus\n Technical Skills \n Working knowledge of SQL\n Excel, Word and Outlook (Microsoft Office)\n Personal Skills \n Careful attention to detail\n Clear communicator\n Self-starter\n Good interpersonal skills; works well in a team Skills & Qualifications Needed\nWe offer a full benefits package built to support our employees\u2019 health and finances. It includes: \n Medical, Dental, and Vision Plans : Broad coverage for doctor visits, prescriptions, and more. \n Counseling & Support Line : Confidential help with personal and work challenges. \n Retirement Plan (401(k)) : Traditional or Roth options to plan for the future. \n Paid Time Off : Paid vacation and sick leave for a healthy work-life balance. \n Company Holidays : Ten paid company holidays each year. \n Inkwell Data Marketing \u2122 provides equal employment opportunity and considers all qualified applicants regardless of national origin, gender identity, sexual orientation, sex, religion, color, or race. \n Every offer of employment depends on a successful background check and drug screen. \n Privacy Policy - Inkwell Data Marketing\u2122 | Better Data, Better Response"
+  }
+ ],
+ "labels": [
+  {
+   "id": "holdout-01",
+   "company": "Ironfern Cloud",
+   "required": [
+    "Go",
+    "Java",
+    "C++",
+    "Rust",
+    "C#",
+    "Python",
+    "data structures",
+    "algorithms",
+    "concurrency",
+    "networking",
+    "HTTP",
+    "databases",
+    "SQL",
+    "relational data modeling",
+    "Git",
+    "command line",
+    "Linux",
+    "software testing",
+    "distributed systems",
+    "infrastructure",
+    "backend development"
+   ],
+   "preferred": [
+    "containers",
+    "Docker",
+    "Kubernetes",
+    "kubectl",
+    "Helm",
+    "AWS",
+    "Azure",
+    "GCP",
+    "cloud",
+    "REST APIs",
+    "API design",
+    "OpenAPI",
+    "SDKs",
+    "CI/CD",
+    "GitHub Actions",
+    "AI/ML infrastructure",
+    "GPU computing",
+    "TypeScript",
+    "open source",
+    "security",
+    "systems programming",
+    "CTF"
+   ],
+   "responsibility": [
+    "backend services",
+    "database schema design",
+    "unit testing",
+    "integration testing",
+    "end-to-end testing",
+    "debugging",
+    "workflow orchestration",
+    "automation",
+    "internal tooling",
+    "code review",
+    "technical documentation",
+    "agile",
+    "multi-tenant control plane",
+    "GPU infrastructure"
+   ],
+   "soft_skills": [
+    "written communication",
+    "self-driven",
+    "curiosity",
+    "fast learner",
+    "receptive to feedback",
+    "problem solving",
+    "collaboration with distributed teams"
+   ],
+   "degree_years": "Bachelor's in Computer Science, Software Engineering, or neighboring field, or equal ability shown through own work; new grad; US work authorization",
+   "aliases": {
+    "Go": [
+     "Go"
+    ],
+    "Docker": [
+     "docker"
+    ],
+    "REST APIs": [
+     "REST API endpoints",
+     "REST API design"
+    ],
+    "SDKs": [
+     "client SDKs"
+    ],
+    "CI/CD": [
+     "CI/CD pipeline"
+    ],
+    "relational data modeling": [
+     "modeling relational data"
+    ],
+    "AI/ML infrastructure": [
+     "AI/ML infrastructure"
+    ],
+    "end-to-end testing": [
+     "end-to-end coverage"
+    ],
+    "open source": [
+     "open-source patches",
+     "Open-source contributions"
+    ],
+    "database schema design": [
+     "database schemas"
+    ],
+    "GCP": [
+     "GCP"
+    ],
+    "command line": [
+     "the command line"
+    ],
+    "multi-tenant control plane": [
+     "control plane that lets many tenants share"
+    ]
+   }
+  },
+  {
+   "id": "holdout-02",
+   "company": "Skylark Sensing",
+   "required": [
+    "backend development",
+    "infrastructure",
+    "systems engineering",
+    "computer architecture",
+    "memory hierarchy",
+    "operating system internals",
+    "AI agents",
+    "AI coding tools",
+    "communication"
+   ],
+   "preferred": [
+    "ML inference optimization",
+    "model serving",
+    "cluster reliability",
+    "large-scale hardware operations",
+    "GPU programming",
+    "accelerator toolkits"
+   ],
+   "responsibility": [
+    "machine learning",
+    "open-weight models",
+    "model deployment",
+    "performance tuning",
+    "throughput optimization",
+    "latency optimization",
+    "inference",
+    "GPU kernels",
+    "hardware accelerators",
+    "low-level software",
+    "compute clusters",
+    "heterogeneous hardware",
+    "reliability",
+    "observability",
+    "monitoring",
+    "uptime",
+    "cost optimization",
+    "production systems",
+    "customer engagement"
+   ],
+   "soft_skills": [
+    "communication",
+    "customer-facing",
+    "ownership",
+    "end-to-end ownership",
+    "high achievement",
+    "enthusiasm"
+   ],
+   "degree_years": "Computer science degree from a highly selective undergraduate school; recent graduates with strong internships welcome",
+   "aliases": {
+    "operating system internals": [
+     "operating system internals"
+    ],
+    "ML inference optimization": [
+     "making machine learning models quicker and cheaper to serve"
+    ],
+    "GPU kernels": [
+     "Hand-write GPU kernels"
+    ],
+    "model serving": [
+     "serving path that hands back model outputs"
+    ],
+    "compute clusters": [
+     "compute clusters",
+     "many-machine hardware fleets"
+    ],
+    "AI coding tools": [
+     "AI agents and coding tools"
+    ],
+    "latency optimization": [
+     "callers wait less"
+    ]
+   }
+  },
+  {
+   "id": "holdout-03",
+   "company": "Thistledown Outfitters",
+   "required": [
+    "data analysis",
+    "analytical skills",
+    "Excel",
+    "Google Sheets",
+    "AI tools",
+    "explaining technical concepts to nontechnical stakeholders"
+   ],
+   "preferred": [
+    "SQL",
+    "Python",
+    "scripting"
+   ],
+   "responsibility": [
+    "BigQuery",
+    "Hex",
+    "data insights",
+    "prototyping",
+    "automation",
+    "workflow automation",
+    "internal tools",
+    "analytical tools",
+    "requirements gathering",
+    "technical specs",
+    "testing",
+    "validation",
+    "documentation",
+    "business rules",
+    "AI output validation",
+    "AI adoption",
+    "financial planning",
+    "e-commerce",
+    "inventory planning"
+   ],
+   "soft_skills": [
+    "business curiosity",
+    "growth mindset",
+    "handling ambiguity",
+    "ownership",
+    "cross-functional collaboration",
+    "communication",
+    "fast learner",
+    "drive"
+   ],
+   "degree_years": "Bachelor's degree (any field); 0-2 years of experience; recent graduates welcome",
+   "aliases": {
+    "AI tools": [
+     "AI tools"
+    ],
+    "requirements gathering": [
+     "Turn business questions into precise analytical requirements"
+    ],
+    "AI output validation": [
+     "Check AI-generated work with a critical eye"
+    ],
+    "scripting": [
+     "any other scripting language"
+    ],
+    "technical specs": [
+     "technical specs"
+    ]
+   }
+  },
+  {
+   "id": "holdout-04",
+   "company": "Marigold Annotation Co.",
+   "required": [
+    "English proficiency (C1/C2)"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "generative AI",
+    "LLMs",
+    "AI model evaluation",
+    "data labeling",
+    "data annotation",
+    "classification",
+    "content quality evaluation",
+    "ranking",
+    "data augmentation",
+    "image augmentation",
+    "training data",
+    "machine learning",
+    "overfitting",
+    "prompt creation",
+    "relevance evaluation",
+    "response generation",
+    "paraphrasing",
+    "rewriting",
+    "summarization",
+    "transcription",
+    "translation",
+    "data collection",
+    "fine-tuning",
+    "product feature QA"
+   ],
+   "soft_skills": [
+    "curiosity",
+    "writing",
+    "language and logic",
+    "self-directed scheduling"
+   ],
+   "degree_years": "Bachelor's degree or higher in a humanities discipline required; Master's or PhD strongly preferred",
+   "aliases": {
+    "LLMs": [
+     "large language models (LLMs)",
+     "LLMs",
+     "language model"
+    ],
+    "generative AI": [
+     "generative AI",
+     "Generative AI"
+    ],
+    "AI model evaluation": [
+     "Scoring how well AI models"
+    ],
+    "data labeling": [
+     "Tagging individual parts",
+     "Writing new tags"
+    ],
+    "classification": [
+     "Sorting items into a fixed list of categories"
+    ],
+    "data augmentation": [
+     "Creating more training examples"
+    ],
+    "prompt creation": [
+     "Drafting prompts"
+    ],
+    "transcription": [
+     "Typing up recordings and spoken audio as written text"
+    ],
+    "translation": [
+     "Rendering text or speech from one language into another"
+    ],
+    "English proficiency (C1/C2)": [
+     "Professional or native-level English (C1/C2)"
+    ]
+   }
+  },
+  {
+   "id": "holdout-05",
+   "company": "Tackwell Navigation Devices",
+   "required": [
+    "C",
+    "C++",
+    "C#",
+    "Java",
+    "assembly language",
+    "software development"
+   ],
+   "preferred": [
+    "product design",
+    "consumer electronics",
+    "internship experience"
+   ],
+   "responsibility": [
+    "web applications",
+    "software design",
+    "software maintenance",
+    "troubleshooting",
+    "issue reproduction",
+    "debugging",
+    "debuggers",
+    "emulators",
+    "simulators",
+    "logic analyzers",
+    "software testing",
+    "design standards",
+    "design documentation",
+    "on-call support"
+   ],
+   "soft_skills": [
+    "academic excellence"
+   ],
+   "degree_years": "Bachelor's in Computer Engineering, Computer Science, Software Engineering, Electrical Engineering, Physics, Math, Aerospace Engineering or related, or comparable schooling and work experience; GPA >= 3.0 required, >= 3.5 desired",
+   "aliases": {
+    "web applications": [
+     "Web Applications"
+    ],
+    "debugging": [
+     "Finds and fixes defects"
+    ],
+    "on-call support": [
+     "on call schedule"
+    ],
+    "software maintenance": [
+     "maintains software"
+    ]
+   }
+  },
+  {
+   "id": "holdout-06",
+   "company": "Ospreyline Talent",
+   "required": [
+    "Python",
+    "backend development",
+    "APIs",
+    "distributed systems",
+    "relational databases",
+    "NoSQL databases",
+    "software architecture",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Infrastructure as Code",
+    "JavaScript",
+    "TypeScript",
+    "frontend-backend integration",
+    "debugging",
+    "problem solving",
+    "Git",
+    "DevOps",
+    "full stack",
+    "security clearance"
+   ],
+   "preferred": [
+    "React",
+    "Next.js",
+    "Refine",
+    "Vite",
+    "EKS",
+    "ECS",
+    "CloudWatch",
+    "S3",
+    "EC2",
+    "RDS",
+    "CI/CD",
+    "GitHub Actions",
+    "uncrewed aircraft systems",
+    "aviation",
+    "defense",
+    "government software"
+   ],
+   "responsibility": [
+    "backend services",
+    "cloud applications",
+    "Fargate",
+    "GraphQL",
+    "frontend",
+    "scalability",
+    "security",
+    "reliability",
+    "performance optimization",
+    "cloud cost optimization",
+    "containerization",
+    "serverless",
+    "production troubleshooting",
+    "software quality",
+    "test automation",
+    "deployment automation"
+   ],
+   "soft_skills": [
+    "works independently",
+    "cross-functional collaboration",
+    "customer collaboration"
+   ],
+   "degree_years": "Bachelor's in Computer Science or another technical field, or equivalent on-the-job experience; 4+ years as backend, full-stack, DevOps or similar engineer; U.S. Person; active Secret / TS/SCI clearance; no visa sponsorship",
+   "aliases": {
+    "AWS": [
+     "AWS",
+     "AWS services"
+    ],
+    "Infrastructure as Code": [
+     "Infrastructure-as-Code"
+    ],
+    "NoSQL databases": [
+     "NoSQL databases"
+    ],
+    "relational databases": [
+     "relational"
+    ],
+    "CI/CD": [
+     "CI/CD tooling"
+    ],
+    "security clearance": [
+     "U.S. Secret Clearance",
+     "TS/SCI clearance"
+    ],
+    "full stack": [
+     "full-stack",
+     "Full Stack",
+     "backend and frontend work"
+    ],
+    "Git": [
+     "Git-based workflow"
+    ],
+    "containerization": [
+     "containerized"
+    ]
+   }
+  },
+  {
+   "id": "holdout-07",
+   "company": "Mapleheart Health Software",
+   "required": [
+    "data engineering",
+    "data pipelines",
+    "Python",
+    "SQL",
+    "Spark",
+    "Airflow",
+    "Kafka",
+    "distributed data processing",
+    "Databricks",
+    "Snowflake",
+    "Delta Lake",
+    "lakehouse",
+    "cloud data platforms",
+    "data modeling",
+    "data warehousing",
+    "data governance",
+    "ML data workflows",
+    "training datasets",
+    "feature engineering",
+    "data quality",
+    "monitoring",
+    "testing",
+    "CI/CD",
+    "software engineering"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "machine learning",
+    "AI/ML",
+    "feature extraction",
+    "training data generation",
+    "model monitoring",
+    "analytics",
+    "feature store",
+    "real-time features",
+    "pipeline reliability",
+    "data architecture",
+    "data quality checks",
+    "schema validation",
+    "testing frameworks",
+    "query optimization",
+    "performance optimization",
+    "scalability",
+    "MLOps",
+    "data versioning",
+    "data lineage",
+    "reproducibility",
+    "model training",
+    "inference",
+    "agile",
+    "healthcare data"
+   ],
+   "soft_skills": [
+    "problem solving",
+    "attention to detail",
+    "collaboration",
+    "communication",
+    "continuous learning"
+   ],
+   "degree_years": "3+ years professionally in Software Engineering, Data Engineering or closely related; 2+ years building production data pipelines; no degree stated",
+   "aliases": {
+    "data pipelines": [
+     "data pipelines",
+     "production data pipelines",
+     "data processing pipelines"
+    ],
+    "lakehouse": [
+     "data lakehouse",
+     "lakehouse technology"
+    ],
+    "Spark": [
+     "Spark",
+     "Spark workloads"
+    ],
+    "query optimization": [
+     "SQL queries"
+    ],
+    "AI/ML": [
+     "AI/ML"
+    ],
+    "inference": [
+     "production inference"
+    ],
+    "distributed data processing": [
+     "distributed data platforms"
+    ]
+   }
+  },
+  {
+   "id": "holdout-08",
+   "company": "Basalt Orbital Systems",
+   "required": [
+    "Python",
+    "SQL",
+    "Power Platform",
+    "data visualization",
+    "data analytics",
+    "data science",
+    "database design",
+    "programming",
+    "scripting"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "data ingestion",
+    "data cleaning",
+    "data validation",
+    "exploratory data analysis",
+    "regression",
+    "correlation analysis",
+    "statistical hypothesis testing",
+    "statistical modeling",
+    "data mining",
+    "clustering",
+    "NLP",
+    "machine learning",
+    "anomaly detection",
+    "data pipeline testing",
+    "verification scripts",
+    "data quality checks",
+    "automated testing",
+    "software integration",
+    "predictive modeling",
+    "forecasting",
+    "relational database schema design",
+    "data normalization",
+    "ETL",
+    "data pipelines",
+    "data quality assurance",
+    "data governance",
+    "Power BI",
+    "business intelligence",
+    "dashboards",
+    "data storytelling",
+    "technical documentation",
+    "presentations",
+    "SATCOM",
+    "RF link analysis",
+    "spreadsheets"
+   ],
+   "soft_skills": [
+    "attention to detail",
+    "high aptitude",
+    "communication with non-technical stakeholders",
+    "written communication"
+   ],
+   "degree_years": "Bachelor's in Statistics, Mathematics, Computer Science, Data Science, Information Science or other quantitative field; 0-2 years (professional, internship or academic project) in data analytics, data science, or database design; most roles need a federal security clearance",
+   "aliases": {
+    "exploratory data analysis": [
+     "exploratory data analysis (EDA)"
+    ],
+    "NLP": [
+     "natural language processing (NLP)"
+    ],
+    "ETL": [
+     "Extract, Transform, and Load (ETL)",
+     "ETL"
+    ],
+    "Power BI": [
+     "Power Platform (Power BI)"
+    ],
+    "business intelligence": [
+     "business intelligence (BI)"
+    ],
+    "SATCOM": [
+     "SATCOM"
+    ],
+    "regression": [
+     "regression models"
+    ],
+    "predictive modeling": [
+     "predictive models",
+     "predictive, diagnostic, and descriptive analysis"
+    ],
+    "data quality assurance": [
+     "data quality assurance (QA)"
+    ],
+    "relational database schema design": [
+     "relational database schemas (SQL)"
+    ],
+    "dashboards": [
+     "interactive dashboards"
+    ]
+   }
+  },
+  {
+   "id": "holdout-09",
+   "company": "Glasswing Vision",
+   "required": [],
+   "preferred": [],
+   "responsibility": [
+    "solutions engineering",
+    "technical sales",
+    "computer networking",
+    "electrical basics",
+    "physical security systems",
+    "cloud technologies",
+    "customer advising"
+   ],
+   "soft_skills": [
+    "self-motivated",
+    "self-starter",
+    "entrepreneurial",
+    "positive attitude",
+    "customer communication"
+   ],
+   "degree_years": "Bachelor's in Electrical Engineering, Computer Engineering, Mechanical Engineering, Physics, Mathematics, or STEM field; Master's a plus; recent graduate; no visa sponsorship",
+   "aliases": {
+    "computer networking": [
+     "Computer Networking",
+     "networking fundamentals"
+    ],
+    "cloud technologies": [
+     "Intro to Cloud Technologies",
+     "the Cloud"
+    ],
+    "solutions engineering": [
+     "Solutions Engineering",
+     "Solutions Engineer"
+    ],
+    "technical sales": [
+     "Tech Sales",
+     "Technical Sales"
+    ]
+   }
+  },
+  {
+   "id": "holdout-10",
+   "company": "Driftwood Autonomy",
+   "required": [
+    "C++",
+    "Python",
+    "programming",
+    "engineering problem solving"
+   ],
+   "preferred": [
+    "frontend",
+    "API layer",
+    "ORM",
+    "containerization",
+    "cluster orchestration",
+    "React",
+    "GraphQL",
+    "SQLAlchemy",
+    "Docker",
+    "Kubernetes",
+    "simulation",
+    "physical modeling",
+    "robotics middleware",
+    "ROS",
+    "complex software systems",
+    "infrastructure",
+    "robotics",
+    "hardware",
+    "defense",
+    "agriculture"
+   ],
+   "responsibility": [
+    "software engineering",
+    "software deployment",
+    "systems integration",
+    "full stack",
+    "autonomy",
+    "developer tools",
+    "systems engineering",
+    "product development"
+   ],
+   "soft_skills": [
+    "self-starter",
+    "fast learner",
+    "initiative",
+    "communication",
+    "customer-facing",
+    "ownership",
+    "collaboration"
+   ],
+   "degree_years": "BS/MS (finished or in progress) in Electrical Engineering, Computer Engineering, Computer Science or related, graduating Dec 2026 or Summer 2027; 1+ year of work experience of any kind or equivalent",
+   "aliases": {
+    "ORM": [
+     "database ORM"
+    ],
+    "full stack": [
+     "entire stack"
+    ],
+    "ROS": [
+     "ROS"
+    ],
+    "cluster orchestration": [
+     "cluster orchestration frameworks"
+    ],
+    "software deployment": [
+     "roll out and integrate"
+    ]
+   }
+  },
+  {
+   "id": "holdout-11",
+   "company": "Cedarvault Storage",
+   "required": [
+    "C++",
+    "data structures",
+    "algorithms",
+    "concurrency",
+    "software design principles",
+    "problem solving"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "software development lifecycle",
+    "software design",
+    "testing",
+    "data storage",
+    "data protection",
+    "data deduplication",
+    "space reclamation",
+    "replication",
+    "wide-area networks",
+    "performance optimization",
+    "scalability",
+    "automated testing",
+    "code quality",
+    "cloud systems",
+    "low-level software"
+   ],
+   "soft_skills": [
+    "communication",
+    "collaboration",
+    "self-motivated",
+    "proactive"
+   ],
+   "degree_years": "New grad; no degree or years explicitly stated",
+   "aliases": {
+    "software design principles": [
+     "design principles"
+    ],
+    "software development lifecycle": [
+     "software development lifecycle"
+    ],
+    "wide-area networks": [
+     "wide-area networks"
+    ],
+    "space reclamation": [
+     "space reclamation"
+    ],
+    "cloud systems": [
+     "large-scale cloud systems"
+    ]
+   }
+  },
+  {
+   "id": "holdout-12",
+   "company": "Inkwell Data Marketing",
+   "required": [
+    "SQL",
+    "Microsoft Outlook",
+    "Microsoft Word",
+    "Microsoft Excel"
+   ],
+   "preferred": [
+    "direct marketing",
+    "certifications"
+   ],
+   "responsibility": [
+    "ETL",
+    "data quality",
+    "quality control",
+    "data warehouse",
+    "reporting",
+    "ad-hoc reports",
+    "scripting",
+    "automation",
+    "troubleshooting",
+    "process monitoring",
+    "documentation",
+    "wiki",
+    "data feeds",
+    "campaign processing",
+    "SFTP",
+    "file transfers",
+    "JIRA"
+   ],
+   "soft_skills": [
+    "attention to detail",
+    "communication",
+    "self-motivated",
+    "interpersonal skills",
+    "teamwork"
+   ],
+   "degree_years": "Bachelor's in Computer Science; entry level; prior work experience a plus; no sponsorship; must live within commuting distance of Reston, VA",
+   "aliases": {
+    "data warehouse": [
+     "DWH"
+    ],
+    "quality control": [
+     "QC"
+    ],
+    "Microsoft Excel": [
+     "Excel"
+    ],
+    "Microsoft Word": [
+     "Word"
+    ],
+    "Microsoft Outlook": [
+     "Outlook"
+    ],
+    "ETL": [
+     "ETL",
+     "ETL data feeds",
+     "ETL scripts"
+    ],
+    "wiki": [
+     "Wiki",
+     "wiki"
+    ],
+    "JIRA": [
+     "JIRA"
+    ]
+   }
+  }
+ ]
+}

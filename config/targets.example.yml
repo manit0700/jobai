@@ -1,0 +1,14 @@
+# Example company job boards for `jobai run` to crawl. These are a few public boards, one or more per supported ATS, picked to show the
+# format; they are not a recommendation. Replace them with the companies you want: copy this file to config/targets.yml (or
+# $JOBAI_HOME/targets.yml) and edit it there.
+#
+# `ats` is the hiring system (greenhouse, lever or ashby) and `token` is the board's slug in its public careers URL, for example
+# boards.greenhouse.io/<token>, jobs.lever.co/<token> or jobs.ashbyhq.com/<token>. A wrong or retired slug simply returns no jobs.
+companies:
+  - {name: Discord,   ats: greenhouse, token: discord}
+  - {name: Gusto,     ats: greenhouse, token: gusto}
+  - {name: Elastic,   ats: greenhouse, token: elastic}
+  - {name: Metabase,  ats: lever,      token: metabase}
+  - {name: JumpCloud, ats: lever,      token: jumpcloud}
+  - {name: PostHog,   ats: ashby,      token: posthog}
+  - {name: Deepgram,  ats: ashby,      token: deepgram}

@@ -1,0 +1,43 @@
+<!-- FICTIONAL fixture: two invented postings (Acme & Sons, Globex) and an ad tile in the shape of LinkedIn guest-search result cards. Ids, tracking values and companies are made up. -->
+<li>
+  <div class="base-card relative w-full hover:no-underline focus:no-underline base-card--link base-search-card base-search-card--link job-search-card"
+       data-entity-urn="urn:li:jobPosting:3912345678" data-impression-id="seeMoreJobPostings-search-result-card" data-reference-id="abc==" data-tracking-id="xyz==" data-column="1" data-row="1">
+    <a class="base-card__full-link absolute top-0 right-0 bottom-0 left-0 p-0 z-[2]" data-tracking-control-name="public_jobs_jserp-result_search-card"
+       href="https://www.linkedin.com/jobs/view/software-engineer-new-grad-at-acme-3912345678?position=1&amp;pageNum=0&amp;refId=abc%3D%3D&amp;trackingId=xyz%3D%3D&amp;trk=public_jobs_jserp-result_search-card">
+      <span class="sr-only">Software Engineer, New Grad</span>
+    </a>
+    <div class="base-search-card__info">
+      <h3 class="base-search-card__title">
+        Software Engineer, New Grad
+      </h3>
+      <h4 class="base-search-card__subtitle">
+        <a class="hidden-nested-link" data-tracking-control-name="public_jobs_jserp-result_job-search-card-subtitle" href="https://www.linkedin.com/company/acme-inc?trk=public_jobs_jserp-result_job-search-card-subtitle">
+          Acme &amp; Sons
+        </a>
+      </h4>
+      <div class="base-search-card__metadata">
+        <span class="job-search-card__location">
+          Austin, TX
+        </span>
+        <div class="job-search-card__benefits"><span class="job-search-card__easy-apply-label">Easy Apply</span></div>
+        <time class="job-search-card__listdate--new" datetime="2026-11-12">
+          2 days ago
+        </time>
+      </div>
+    </div>
+  </div>
+</li>
+<li>
+  <div class="base-card base-search-card job-search-card" data-entity-urn="urn:li:jobPosting:3912345999">
+    <a class="base-card__full-link" href="https://www.linkedin.com/jobs/view/backend-engineer-at-globex-3912345999?position=2&amp;pageNum=0"><span class="sr-only">Backend Engineer</span></a>
+    <div class="base-search-card__info">
+      <h3 class="base-search-card__title">Backend Engineer</h3>
+      <h4 class="base-search-card__subtitle"><a class="hidden-nested-link" href="https://www.linkedin.com/company/globex">Globex</a></h4>
+      <div class="base-search-card__metadata">
+        <span class="job-search-card__location">Dallas, TX</span>
+        <time class="job-search-card__listdate" datetime="2026-11-10">4 days ago</time>
+      </div>
+    </div>
+  </div>
+</li>
+<li><div class="base-card"><!-- a promoted tile without job data: must be ignored --><h3>Ad</h3></div></li>

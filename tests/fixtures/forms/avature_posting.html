@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Software Engineer I at Lakeview Analytics</title></head><body id="job">
+<!-- FICTIONAL fixture: an invented employer's own careers-site posting (Lakeview Analytics) whose "Apply Now" leads to an Avature login.
+     It carries the shapes the engine must see past: three <form>s (site search, share, a job-alert sign-up in a closed dialog), nav buttons,
+     a cookie banner. No real company, job, address or id appears here. -->
+<input id="no-default-searchresults-scroll" name="no-default-searchresults-scroll" type="hidden" value="True" style="display:none">
+<header id="un-header">
+ <nav class="navigation" aria-label="Main">
+  <ul class="menu">
+   <li class="menu-item"><a class="menu-item-link" href="https://careers.lakeview-analytics.test/search-jobs">Search Jobs</a></li>
+   <li class="menu-item"><button class="menu-item-link menu-item-label-link" aria-expanded="false">Job Categories</button>
+    <div class="submenu-wrap js-accordion-body" style="display:none"><div class="submenu-header">Search and apply</div>
+     <ul class="submenu"><li><a href="https://careers.lakeview-analytics.test/category/software-engineering">Software Engineering</a></li><li><a href="https://careers.lakeview-analytics.test/category/data">Data</a></li></ul></div></li>
+   <li class="menu-item"><button class="menu-item-link menu-item-label-link" aria-expanded="false">Locations</button>
+    <ul class="submenu js-accordion-body" style="display:none"><li><a href="https://careers.lakeview-analytics.test/location/springfield">Springfield, TX</a></li></ul></li>
+   <li id="nav-job-alert"><button class="open-ja-dialog-btn" data-fancybox="" data-src="#ja-dialog">Job Alerts</button></li>
+  </ul>
+ </nav>
+</header>
+<main id="content">
+ <form id="search-form-0a1b2c3d4e" class="search-form expandable" action="/search-jobs" novalidate="novalidate" role="search">
+  <button type="button" class="search-toggle expandable-toggle" style="display:none">Job Search</button>
+  <div class="search-form-fields">
+   <div class="keyword-wrapper"><label for="search-keyword-0a1b2c3d4e">Search Jobs</label>
+    <input type="text" id="search-keyword-0a1b2c3d4e" class="search-keyword" placeholder="e.g., job title, category or skills" autocomplete="off" name="k" value="" maxlength="150">
+    <div class="auto-complete-keyword-popup" tabindex="-1" id="search-keyword-0a1b2c3d4e-auto-complete-popup" style="display:none"></div></div>
+   <div class="location-wrapper"><label for="search-location-0a1b2c3d4e">Location</label>
+    <input type="text" id="search-location-0a1b2c3d4e" class="search-location" placeholder="e.g., country, state, city or ZIP" autocomplete="off" name="l" value="" maxlength="150" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" role="combobox">
+    <input type="button" id="search-location-pin-0a1b2c3d4e" class="location-pin" value="Use Location " aria-hidden="true" style="display:none"></div>
+   <input id="search-org-ids-0a1b2c3d4e" name="orgIds" type="hidden" value="1000" style="display:none">
+   <button id="search-submit-0a1b2c3d4e">Search Jobs</button>
+  </div>
+ </form>
+ <section class="job-description">
+  <div class="job-description__header">
+   <h1 class="job-title">Software Engineer I</h1>
+   <p class="job-meta"><span class="job-location">Springfield, TX</span> <span class="job-category">Software Engineering</span></p>
+   <a class="button job-apply top" data-selector-name="job-apply-link" data-apply-url="https://lakeview.avature.net/en_US/careers/JobApplication?pipelineId=1000" href="https://lakeview.avature.net/en_US/careers/JobApplication?pipelineId=1000&amp;cid=direct" rel="nofollow">Apply Now</a>
+   <button class="share-link" data-fancybox="social-share" data-src="#social-share"><span>Share Job</span></button>
+   <button class="js-save-job-btn" aria-label="Save Job" role="button" aria-pressed="false"><span class="save-job">Save Job</span><span class="remove-job" style="display:none">Saved Job</span></button>
+  </div>
+  <div class="ats-description">
+   <p>Lakeview Analytics is an invented company that makes reporting tools for regional libraries. This posting exists only as a test fixture.</p>
+   <p><strong>Responsibilities</strong></p>
+   <ul><li>Build and ship small features with a mentor.</li><li>Write tests and take part in code review.</li><li>Fix bugs reported by customers.</li></ul>
+   <p><strong>Qualifications</strong></p>
+   <ul><li>A recent degree in computer science or a related field.</li><li>Coursework or projects in Python, Java or JavaScript.</li></ul>
+  </div>
+  <div class="job-description__footer">
+   <a class="button job-apply bottom" data-selector-name="job-apply-link" data-apply-url="https://lakeview.avature.net/en_US/careers/JobApplication?pipelineId=1000" href="https://lakeview.avature.net/en_US/careers/JobApplication?pipelineId=1000&amp;cid=direct" rel="nofollow">Apply Now</a>
+   <button class="js-save-job-btn" aria-label="Save Job" role="button" aria-pressed="false"><span class="save-job">Save Job</span><span class="remove-job" style="display:none">Saved</span></button>
+   <button class="share-link" data-fancybox="social-share" data-src="#social-share"><span>Share Job</span></button>
+  </div>
+ </section>
+ <form id="social-share" action="/subscribe/share" tabindex="-1" novalidate="novalidate" style="display:none">
+  <p>Share this job</p><div class="input grow"><input type="text" name="joburl" id="joburl"></div><div class="copy shrink"><button type="button" class="button secondary small">Copy</button></div>
+ </form>
+ <section class="section8"><h2>Stay in the loop</h2><p>Get an email when new roles like this one open.</p>
+  <button class="section8__btn open-ja-dialog-btn" data-fancybox="" data-src="#ja-dialog">Sign Up</button></section>
+ <div id="ja-dialog" class="job-alert-dialog" style="display:none">
+  <form id="form-5e6f7a8b9c" class="data-form" action="/form/submit" novalidate="novalidate">
+   <p class="form-field required"><label for="form-field-1a2b3c4d5e">Email Address<span class="ico-required-indicator" aria-hidden="true">*</span></label><input id="form-field-1a2b3c4d5e" maxlength="255" name="EmailAddress" required="" type="email" autocomplete="email"></p>
+   <fieldset class="form-field required"><legend>Interested In</legend>
+    <p><label for="form-field-6f7a8b9c0d-category">Job Category</label><select autocomplete="off" class="keyword-category" id="form-field-6f7a8b9c0d-category" name="Category" required=""><option value="">Select a Job Category</option><option value="1">Data</option><option value="2">Software Engineering</option></select></p>
+    <p><label for="form-field-6f7a8b9c0d-location">Location</label><select autocomplete="off" class="keyword-location" id="form-field-6f7a8b9c0d-location" name="Location" required=""><option value="">Select Location</option><option value="1">Springfield, TX</option></select></p>
+    <button class="keyword-add" disabled="disabled" type="button" aria-label="Add Job Alert">Add</button></fieldset>
+   <p class="form-field confirm-email" aria-hidden="true"><label for="form-field-2">Confirm Email</label><input aria-hidden="true" autocomplete="off" id="form-field-2" name="EmailConfirm" tabindex="-1" type="text" value=""></p>
+   <input id="form-type-5e6f7a8b9c" name="FormType" type="hidden" value="JobAlert" style="display:none">
+   <div><div class="grecaptcha-badge" data-style="inline"><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" aria-label="Captcha" style="display:none"></textarea></div></div>
+   <button type="submit" class="g-recaptcha" data-badge="inline">Sign Up</button>
+  </form>
+ </div>
+</main>
+<footer class="footer"><p>Lakeview Analytics (a fictional company) is an equal opportunity employer.</p>
+ <ul><li><a href="https://careers.lakeview-analytics.test/privacy/">Privacy</a></li><li><a href="https://careers.lakeview-analytics.test/accessibility/">Accessibility</a></li></ul></footer>
+<div id="igdpr-alert" role="alert"><p id="igdpr-content">We use cookies to support navigation and to improve this site. To manage your preferences, select "Manage Settings" or choose "Accept".</p><button id="igdpr-button">Accept</button><button class="igdpr-button">Manage Settings</button></div>
+</body></html>

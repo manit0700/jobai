@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Sprint Hand-off</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14171c;--mute:#5d6673;--line:#e3e6ea;--acc:#2563eb;--ok:#16a34a;--warn:#d97706;--bad:#dc2626;--chip:#eef1f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--card:#171a20;--ink:#e8eaed;--mute:#98a1ad;--line:#262a32;--acc:#60a5fa;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#20242c}}
+:root[data-theme=dark]{--bg:#0f1115;--card:#171a20;--ink:#e8eaed;--mute:#98a1ad;--line:#262a32;--acc:#60a5fa;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#20242c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:980px;margin:0 auto;padding:16px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-size:20px;margin:0}h2{font-size:13px;margin:18px 0 8px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+nav a{margin-right:14px;color:var(--mute);text-decoration:none;font-weight:600}nav a.on{color:var(--ink);border-bottom:2px solid var(--acc);padding-bottom:3px}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+a{color:var(--acc)}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.mute{color:var(--mute)}.small{font-size:12px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:12px}
+.item{padding:10px 0;border-top:1px solid var(--line)}.item:first-of-type{border-top:0}.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+ol{margin:6px 0 0;padding-left:20px}.note{border-left:3px solid var(--warn);padding:8px 12px;background:var(--card);border-radius:0 8px 8px 0;margin-bottom:10px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Job Sprint</h1><div class="mute small" id="sub">Hand-off</div></div>
+  <nav><a href="/">Dashboard</a><a href="/agents">Agents</a><a href="/control">Control</a><a class="on" href="/handoff">Hand-off</a></nav>
+  <button id="theme" title="Toggle theme">◐</button>
+</header>
+<div class="note">These applications had Submit pressed and the agent never saw a confirmation, so each may already exist at the employer. <b>Nothing here submits or retries anything.</b> Look first; apply by hand only if it is really not there.</div>
+<div class="card"><b>How to check each one</b><ol id="steps"></ol></div>
+<div id="groups"></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const h=(t,a,...c)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(a||{})){if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v)}for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e};
+const api=async(p,o)=>{const r=await fetch(p,o);if(r.status===401){location='/login';return}return r.json()};
+const post=p=>api(p,{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
+const state=s=>String(s||'').replace(/_/g,' ').toLowerCase();
+async function openApp(id){const p=await api('/api/jobs/'+id+'/handoff');if(!p)return;if(p.warning&&!confirm(p.warning+'\n\nOpen the application page anyway? Do NOT submit again until you have looked for a confirmation.'))return;window.open(p.url,'_blank','noopener');load()}
+async function verify(id,btn){btn.disabled=true;btn.textContent='Searching...';const r=await post('/api/jobs/'+id+'/verify-submission');alert('Gmail search result: '+((r&&r.state)||'no change').replace(/_/g,' ').toLowerCase());load()}
+async function submitted(id){if(!confirm('You saw proof it was submitted (a receipt, or the portal says so)? This marks it Applied on your word.'))return;await post('/api/jobs/'+id+'/verification-complete');load()}
+async function notSub(id){if(!confirm('You checked your inbox and the portal and it is NOT there? It stays in your manual queue to apply by hand. Nothing is sent.'))return;await post('/api/jobs/'+id+'/not-submitted');load()}
+function render(d){
+ $('#sub').textContent=d.total?`${d.total} to check · ${d.checked_not_submitted} already checked and not submitted`:`Nothing to check · ${d.checked_not_submitted} checked and not submitted`;
+ $('#steps').replaceChildren(...d.steps.map(s=>h('li',{},s)));
+ $('#groups').replaceChildren(...(d.groups.length?d.groups.map(g=>h('div',{class:'card'},h('h2',{style:'margin-top:0'},`${g.portal} · ${g.count}`),
+  ...g.items.map(i=>{const vb=h('button',{onclick:e=>verify(i.id,e.target)},'Search Gmail again');
+   return h('div',{class:'item'},h('b',{},i.company),' · '+i.title,
+    h('div',{class:'chips',style:'margin:4px 0'},h('span',{class:'chip'},state(i.state)),h('span',{class:'chip'},i.days==null?'age unknown':i.days+' d ago'),h('span',{class:'chip'},i.gmail_checks+' Gmail checks')),
+    h('div',{class:'small'},i.what_happened),
+    h('div',{class:'acts'},h('a',{href:i.gmail_link,target:'_blank',rel:'noopener'},h('button',{},'Search my inbox')),h('button',{class:'primary',onclick:()=>openApp(i.id)},'Open the application'),vb,
+     h('button',{onclick:()=>submitted(i.id)},'It was submitted'),h('button',{onclick:()=>notSub(i.id)},'It was not submitted')))}))):[h('div',{class:'card mute'},'Nothing is waiting. Every application where Submit was pressed has an answer.')]));
+}
+async function load(){const d=await api('/api/handoff-queue');if(d)render(d)}
+$('#theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=(r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches))?'light':'dark'};
+load();setInterval(load,30000);
+</script>
+</body>
+</html>

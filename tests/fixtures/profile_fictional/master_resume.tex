@@ -1,0 +1,225 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.55in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+    leftmargin=14pt,
+    itemsep=2pt,
+    topsep=2pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2} \\
+        \textit{#3} & \textit{#4}
+    \end{tabularx}
+}
+
+\newcommand{\resumeProject}[2]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2}
+    \end{tabularx}
+}
+
+\begin{document}
+% FICTIONAL resume template for the test applicant (tests/fixtures/profile_fictional). Every name, school, project and number is invented.
+
+\begin{center}
+    {\LARGE \textbf{Alex Example}} \\[3pt]
+
+    Riverton, IL
+    \quad $|$ \quad
+    (555) 010-0100
+    \quad $|$ \quad
+    \href{mailto:alex.example.resume@example.com}
+    {alex.example.resume@example.com}
+    \\[2pt]
+
+    \href{https://www.linkedin.com/in/alex-example}{LinkedIn}
+    \quad $|$ \quad
+    \href{https://github.com/alex-example}{GitHub}
+    \quad $|$ \quad
+    \href{https://alex.example.com}{Portfolio}
+\end{center}
+
+% ====================
+% SUMMARY
+% ====================
+
+\section{Summary}
+
+Computer Science senior at Example State University who ships tested,
+deployed software end to end. Built a group travel planner with cooperating
+LLM agents, a restaurant shift-scheduling app, and a wearable fall-detection
+capstone, working in Python, TypeScript, React, FastAPI, and PostgreSQL, with
+automated tests and CI on every project.
+
+% ====================
+% EDUCATION
+% ====================
+
+\section{Education}
+
+\resumeSubheading
+{Example State University}
+{Expected May 2027}
+{Bachelor of Science in Computer Science}
+{}
+
+% ====================
+% TECHNICAL SKILLS
+% ====================
+
+\section{Technical Skills}
+
+\textbf{Languages:}
+Python, TypeScript, JavaScript, SQL, Java, C++, Bash, C
+
+\textbf{Backend / APIs:}
+FastAPI, Express, Node.js, Flask, REST APIs, Pydantic, Celery, OAuth
+
+\textbf{AI / Generative AI:}
+LLMs, LangChain, Retrieval-Augmented Generation (RAG), Embeddings,
+FAISS, Vector Search, pgvector, Function Calling, Multi-Agent Systems
+
+\textbf{Databases:}
+PostgreSQL, Redis, SQLite, MySQL, Prisma ORM, SQLAlchemy
+
+\textbf{Frontend / Mobile:}
+Next.js, React, Tailwind CSS, Vite, HTML, CSS, Streamlit
+
+\textbf{Machine Learning / Data:}
+PyTorch, scikit-learn, Pandas, NumPy, CNNs, LSTMs, TensorFlow,
+Keras, OpenCV, Transfer Learning, EfficientNet-B0, Model Evaluation
+
+\textbf{Software Engineering:}
+Data Structures, Algorithms, OOP, Testing, pytest, Vitest, Playwright,
+Debugging, API Design, Code Review
+
+\textbf{Tools \& Infrastructure:}
+Docker, Git, GitHub, GitHub Actions (CI), Unix/Linux, Docker Compose,
+Vercel, Azure, Kubernetes, Postman, Jupyter Notebook, VS Code
+
+% ====================
+% PROJECTS
+% ====================
+
+\section{Projects}
+
+\resumeProject
+{TripWeaver -- LLM Agents for Travel Itineraries}
+{2026}
+
+\begin{itemize}
+
+    \item Built a FastAPI and React trip planner with 140+ API endpoints
+    for itineraries, budgets, and shared trip boards.
+
+    \item Built two cooperating LLM agents: one drafts day plans, the
+    other checks budget, opening hours, and walking distance between stops.
+
+    \item Added safety checks: schema-validated tool calls, prompt-injection
+    filters, per-user rate limits, and an audit log of every agent step.
+
+\end{itemize}
+
+\resumeProject
+{Syllabot -- Course Syllabus Q\&A Assistant}
+{Jan 2026}
+
+\begin{itemize}
+
+    \item Built a Flask assistant with LangChain and FAISS that answers
+    questions about course syllabi and cites the page it used.
+
+    \item Built a 150-question evaluation set and raised answer accuracy
+    from 71\% to 88\% by tuning chunk size and reranking.
+
+    \item Packaged the app and a Redis answer cache with Docker Compose so
+    classmates could run it with one command.
+
+\end{itemize}
+
+\resumeProject
+{ShiftSwap -- Restaurant Shift Scheduling App}
+{2026}
+
+\begin{itemize}
+
+    \item Built a React, TypeScript, and Express app where restaurant
+    staff trade shifts and managers approve swaps.
+
+    \item Moved the data from SQLite to PostgreSQL with Prisma ORM, then
+    fixed pooled-connection and environment bugs on deploy.
+
+    \item Added availability conflict checks, time-zone handling, and input
+    validation, covered by Vitest unit tests.
+
+\end{itemize}
+
+% ====================
+% EXPERIENCE
+% ====================
+
+\section{Experience}
+
+\resumeSubheading
+{Example State University}
+{Jan 2026 -- Present}
+{Computer Lab Assistant}
+{}
+
+\begin{itemize}
+
+    \item Wrote Python scripts that read nightly lab-machine health reports
+    and flag failed updates before morning classes.
+
+    \item Keep a MySQL inventory of 120 lab workstations current as
+    machines are swapped, repaired, or retired.
+
+    \item Work with other lab staff to reconcile inventory mismatches and
+    keep the help-desk guides up to date.
+
+\end{itemize}
+
+\resumeSubheading
+{Example State University}
+{Aug 2024 -- Dec 2025}
+{Peer Tutor, Learning Center}
+{}
+
+\begin{itemize}
+
+    \item Tutored 25+ students a week in introductory programming and
+    coordinated with course staff on common problems.
+
+    \item Wrote session notes so course staff had clear information when
+    follow-up was needed.
+
+    \item Worked with other tutors and departments to solve scheduling
+    problems that sometimes required quick decisions.
+
+\end{itemize}
+
+\end{document}

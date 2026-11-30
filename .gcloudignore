@@ -1,0 +1,11 @@
+# Allowlist: Cloud Build receives only what the Dockerfile copies (Dockerfile, requirements.txt, src/, config/).
+# Everything else (secrets/, backups/, .dashboard_*, PDFs, data, tests) stays on this machine.
+# deploy/gcp/setup.sh refuses to build when this file is missing or does not start with /*.
+/*
+!/Dockerfile
+!/requirements.txt
+!/src/
+!/config/
+__pycache__/
+*.pyc
+.DS_Store

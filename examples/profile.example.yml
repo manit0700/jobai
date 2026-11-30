@@ -1,0 +1,180 @@
+# profile.example.yml: a FICTIONAL applicant. Copy to $JOBAI_HOME/profile.yml (default ~/.jobai/profile.yml) and replace every value with yours.
+# `jobai init` writes a draft of this file for you; edit it freely afterwards.
+#
+# Rules JobAI follows with this file:
+#   * Only what you write here is used. Nothing is guessed, and nothing falls back to anyone else's values.
+#   * A field that is missing, empty, `decline_to_answer`, `ask_each_time`, or listed under ask_each_time is treated as unknown:
+#     any application question that needs it is HELD for you to answer. That is always safe.
+#   * Quote "Yes" and "No" (YAML reads a bare yes/no as true/false; both are accepted). A yes/no field holding anything else is unknown.
+#   * Work authorization and self-identification are never filled from your resume and never defaulted.
+schema_version: 1
+status: draft                # onboard writes "draft"; JobAI uses the file either way
+
+identity:
+  name: Alex Example         # full name as it appears on applications and your resume
+  first_name: Alex
+  last_name: Example
+  legal_name: Alex Q. Example   # only answers "full legal name" questions
+  middle_name: Quinn
+  middle_initial: Q
+  email: alex@example.com    # informational: forms use applicant_email from config.toml
+  phone: (555) 010-0100
+  phone_digits: "5550100100" # optional; derived from phone when empty
+  phone_country_code: "+1"    # the dial code a "Phone country code" dropdown is answered with; blank = that question is held
+  location: Springfield, IL  # answers "location" / "where are you based"
+  linkedin: https://www.linkedin.com/in/alex-example
+  github: https://github.com/alex-example
+  website: https://alex.example.com
+  leetcode: ""               # empty: such a question is left for you
+
+address:                     # structured address for city / state / ZIP / county questions
+  city: Springfield
+  state: IL
+  state_name: Illinois
+  country: United States
+  zip: "62701"
+  county: Sangamon
+  home_area_patterns:        # regex fragments: "Do you live in <X>?" is answered Yes when X matches one, otherwise No. Empty list = held.
+    - illinois
+    - \bil\b
+    - springfield
+    - united states
+
+skills: [Python, SQL, React]  # from the resume import (onboard). Match scoring counts these (case-insensitive) as yours; empty = no skill boost.
+                              # The resume itself uses bank.yml skill_groups.
+
+education:                   # a list; the FIRST mapping is your primary degree. Plain text lines (from the resume import) are kept but not parsed.
+  - school: Example State University
+    school_short: Example State
+    school_aliases: [Example State University, Example State]     # other spellings forms may use in a dropdown
+    school_patterns: [example state]                               # regex: "Are you a student at X?" is Yes only when X matches
+    degree: Bachelor of Science in Computer Science
+    degree_aliases: [Bachelor, Bachelor's, B.S., BS]
+    major: Computer Science
+    major_aliases: [Computer Science, Computer]
+    grad_date: May 2028
+    grad_year: "2028"
+    start: [2024, 8]         # [year, month]
+    end: [2028, 5]
+    gpa: "3.5"
+    linkedin_school_id: ""   # optional: the numeric LinkedIn school id for the alumni search link
+
+confirmed_fields: [name, email, phone]   # onboard records which resume fields you confirmed
+
+current_role:                # your current job (answers "current employer/title" and employment start month/year)
+  company: Example Coffee Co.
+  title: Barista
+  start: [2025, 6]
+
+preferences:
+  # job search (onboard)
+  titles: [Software Engineer]
+  locations: [Remote, Chicago, IL]
+  remote: any                # any / remote / hybrid / onsite
+  seniority: [entry]
+  salary_floor: null
+  excluded_companies: []
+  excluded_hosts: []
+  # application answers
+  years_experience: "0"      # whole years of professional experience
+  preferred_language: Python
+  willing_to_relocate: "Yes"
+  open_to_remote: "Yes"
+  is_18_or_older: "Yes"
+  previously_employed_here: "No"   # used for "have you worked for us before"
+  start_date: June 2028      # "Month YYYY": the earliest you can start
+  salary_expectation: Negotiable   # leave empty to have every salary question held
+  how_heard: LinkedIn
+  has_offers: "No"
+  finra: "No"
+  graduating_class: 2028     # optional: postings aimed at an earlier graduating class ("Class of 2026", "2025 new grads") are skipped,
+                             # unless they also name this year or the next. Leave it out for no graduating-class filter.
+
+standing_answers:            # answers you give once for a whole class of question; remove a line to have that question held
+  relocation_assistance_needed: "No"
+  willing_to_commute_or_work_onsite: "Yes"
+  onsite_five_days: "Yes"
+  essential_functions: "Yes"      # "can you perform the essential functions, with or without accommodation"
+  relative_employee: "No"
+  knows_nobody_at: []            # companies where you know no current employee ("Do you know anyone working at X?" = No); others are held for you
+  non_compete: "No"
+  open_to_work_location: "Yes"
+  legal_name_complete: "Yes"
+  travel: any                # "any" lets JobAI accept work-related travel questions; anything else holds them
+  entry_level: "Yes"         # confirms "this role is for new graduates" acknowledgements
+
+employment_history:          # your employers and roles, as regex fragments on lowercase text. An "Have you worked at X?" question naming one
+  patterns:                  # is held for you; current_role company and title are added automatically. With none, every such question is held.
+    - example coffee
+    - barista
+  jobs:                      # optional: a job's own details, used only for a work-experience entry whose title AND company match exactly
+    - title: Barista            # (LinkedIn's Easy Apply asks a City for each job and does not always copy it from your profile)
+      company: Example Coffee
+      city: Springfield
+
+reply_drafts:                # recruiter-reply drafts (you edit and send them yourself). Each line is optional and left out when empty.
+  time_zone: Central Time    # "I'm available [add 2-3 time windows] Central Time"
+  interview_context: For context, I'm finishing my B.S. in Computer Science at Example State University in May 2028.
+
+signature:
+  name: Alex Example
+  short: Alex                # used in short notes ("Thanks, Alex")
+  contact_line: alex@example.com | linkedin.com/in/alex-example | github.com/alex-example
+
+intro:                       # how you describe yourself in drafts; each is optional (a draft simply leaves the sentence out)
+  standing: a Computer Science junior at Example State University graduating in May 2028
+  standing_source: owner profile (education)
+  outreach: a CS junior at Example State (graduating May 2028)
+  outreach_short: a CS junior at Example State (May 2028)
+  outreach_long: a Computer Science junior at Example State University (graduating May 2028)
+  outreach_subject: Example State May 2028 grad
+  followup: a Computer Science student at Example State graduating in May 2028
+  followup_short: an Example State CS student (May 2028)
+  cover_letter: a Computer Science student at Example State University, graduating in May 2028,
+
+resume:
+  file: resumes/alex.pdf     # onboard: the imported resume
+  template_email: alex@example.com   # the email written in master_resume.tex; replaced by your configured applicant email
+  file_stem: Alex_Example    # resume file names: <file_stem>_<Company>_<Title>.pdf
+
+# WORK AUTHORIZATION. Blank = JobAI holds every question that needs it and asks you. Never guessed, never defaulted.
+# Each value is "Yes" / "No", a short text where noted, decline_to_answer, or blank. Add a dotted path to ask_each_time to be asked every time.
+work_authorization:
+  work_country:              # the country you apply to work in, e.g. United States
+  authorized_to_work:        # legally authorized to work in work_country today?
+  requires_sponsorship_now:  # need employer visa sponsorship to start?
+  requires_sponsorship_future:   # need sponsorship later (for example H-1B)?
+  visa_status:               # your status in your own words; answers free-text visa / citizenship status questions
+  us_citizen:                # U.S. citizen or permanent resident?
+  us_person:                 # "U.S. person" under export-control rules?
+  clearance:                 # hold an active security clearance?
+  citizenship_country:       # country of citizenship, exactly as a form would list it
+  has_ead:                   # hold an Employment Authorization Document?
+  cpt_opt_authorized:        # CPT or OPT approved now? (planned is not approved)
+  opt_eligible_to_apply:     # eligible to apply for OPT?
+  cpt_opt_applied:           # applied for CPT / OPT / EAD?
+  authorized_at_future_start:    # authorized on your planned start date?
+  visa_status_options: []    # regexes, in order, for picking your status from a dropdown (e.g. ["f-?1", "student"])
+  visa_status_alts: []       # extra words to type into a status combobox
+  hints: {}                  # optional suggestions shown next to held questions: current_authorization, country_seeking, auth_without_sponsorship
+  employment_facts: {}       # optional free-text notes per fact (see eligibility.py); blank = unknown
+  immigration_facts: {}      # optional detailed facts for the immigration engine: key -> {value, status: verified, source, verified_at}
+                             # keys: see profile.IMMIGRATION_FACT_KEYS. Any key not given is unknown, and the engine holds what depends on it.
+
+# VOLUNTARY SELF-IDENTIFICATION. Blank = held. Today the engine answers these only with choices you approve per job.
+self_id:
+  gender:
+  race_ethnicity:
+  hispanic_latino:
+  veteran:
+  disability:
+  transgender:
+
+ask_each_time: []            # dotted paths to always ask about, e.g. [work_authorization.visa_status, self_id.gender]
+
+kb_sources:                  # optional: local files the knowledge-base build reads (run on your own machine)
+  sources:
+    - {name: master_md, path: ~/Documents/resume/master_resume.md, status: current}
+  pdf_globs: []              # e.g. [{dir: ~/Documents/resume, pattern: "*.pdf", exclude: Cover_Letter, status: historical, prefix: "resume_pdf:"}]
+  project_dirs: []
+  github_user: alex-example  # public repositories are read from the GitHub API; leave empty to skip

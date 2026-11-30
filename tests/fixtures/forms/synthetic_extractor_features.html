@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Synthetic form: extractor feature coverage</title>
+<style>.req::after{content:" *"} .plain::after{content:""}</style></head><body>
+<!-- Hand-written synthetic page. It exercises, one per field, the label and required-marking rules the extractor relies on. -->
+<form action="/apply" method="post">
+ <div role="search"><input type="text" name="q" placeholder="Search jobs"></div>
+ <input type="text" name="keyword_filter" placeholder="Search keywords">
+ <label for="a1" class="req">Full name</label><input id="a1" name="full_name">
+ <label for="a2" class="plain">Nickname</label><input id="a2" name="nick">
+ <span id="lbl_city">Current city</span><input aria-labelledby="lbl_city" name="city">
+ <input type="text" name="job_alert_email">
+ <fieldset><legend>Referral source</legend><input type="text" name="ref_src"></fieldset>
+ <input type="text" name="portfolio_link" placeholder="Portfolio link">
+ <input type="text" name="mystery_field_name">
+ <fieldset><legend>Preferred contact method</legend>
+  <label><input type="radio" name="contact" value="email"> Email</label>
+  <label><input type="radio" name="contact" value="phone"> Phone</label></fieldset>
+ <fieldset><legend>Willing to relocate? *</legend>
+  <label><input type="radio" name="reloc" value="y" required> Yes</label>
+  <label><input type="radio" name="reloc" value="n"> No</label></fieldset>
+ <label for="a3">Phone</label><input id="a3" name="phone" required>
+ <div id="host"><template shadowrootmode="open"><label for="s1">Shadow field label</label><input id="s1" name="shadow_field"></template></div>
+ <button type="submit">Submit application</button>
+</form></body></html>

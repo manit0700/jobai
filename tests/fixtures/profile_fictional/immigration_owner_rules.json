@@ -1,0 +1,335 @@
+{
+ "version": 2,
+ "about": "FICTIONAL test applicant's standing answers (tests only). Standing answers the applicant approved for CLASSES of question. A rule applies only when the question's exact meaning is inside its scope AND the verified profile facts it names still hold AND were verified recently. Anything else is held for the owner. 'always_hold' classes are never answered automatically; the owner's preference is shown on the review card. Not legal advice.",
+ "max_fact_age_days": 90,
+ "always_hold": [
+  {
+   "id": "OWNER_CURRENT_SPONSORSHIP_PREFERENCE_NO_HOLD",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: current sponsorship preference no hold.",
+   "kinds": [
+    "sponsorship_now"
+   ],
+   "preferred_answer": "No",
+   "why": "Fictional test policy."
+  }
+ ],
+ "rules": [
+  {
+   "id": "OWNER_CURRENT_AUTHORIZATION_OFFCAMPUS_NO",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: current authorization offcampus no.",
+   "kinds": [
+    "current_authorization"
+   ],
+   "answer": "No",
+   "requires_facts": {
+    "immigration_status": "F-1",
+    "cpt_status": "none",
+    "opt_status": "none",
+    "stem_opt_status": "none",
+    "ead_held": false,
+    "current_offcampus_employment_authorization": "none established"
+   },
+   "scope": {
+    "must_say": "authori[sz]ed",
+    "us_only": true,
+    "never_with": [
+     "eligib",
+     "right to",
+     "immediate",
+     "campus",
+     "\\bintern(ship)?s?\\b",
+     "part[- ]time",
+     "seasonal",
+     "\\bcpt\\b",
+     "\\bopt\\b",
+     "start date",
+     "future",
+     "after graduat",
+     "unrestricted",
+     "any employer",
+     "without restriction"
+    ]
+   }
+  },
+  {
+   "id": "OWNER_CURRENT_CPT_OPT_NOT_AUTHORIZED",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: current cpt opt not authorized.",
+   "kinds": [
+    "cpt_status",
+    "opt_status",
+    "stem_opt_status",
+    "cpt_opt_status"
+   ],
+   "answer": "No",
+   "requires_facts": {
+    "cpt_status": "none",
+    "opt_status": "none",
+    "stem_opt_status": "none"
+   },
+   "scope": {
+    "never_with": [
+     "eligib",
+     "will you",
+     "future",
+     "after graduat",
+     "plan",
+     "intend",
+     "expect",
+     "when",
+     "apply",
+     "applied"
+    ]
+   }
+  },
+  {
+   "id": "OWNER_NO_CPT_OPT_APPLICATION_FILED",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: no cpt opt application filed.",
+   "kinds": [
+    "applied_cpt_opt"
+   ],
+   "answer": "No",
+   "requires_facts": {
+    "cpt_opt_applications_filed": "none",
+    "cpt_application_status": "not submitted",
+    "opt_application_status": "not submitted"
+   },
+   "scope": {
+    "never_with": [
+     "will you",
+     "future",
+     "after graduat",
+     "plan",
+     "intend",
+     "expect",
+     "\\bead\\b",
+     "i-?765",
+     "employment authori[sz]ation document"
+    ]
+   }
+  },
+  {
+   "id": "OWNER_AUTHORIZED_WITHOUT_SPONSORSHIP_NO",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: authorized without sponsorship no.",
+   "kinds": [
+    "authorization_without_sponsorship"
+   ],
+   "answer": "No",
+   "requires_facts": {
+    "immigration_status": "F-1",
+    "cpt_status": "none",
+    "opt_status": "none",
+    "stem_opt_status": "none",
+    "ead_held": false,
+    "current_offcampus_employment_authorization": "none established",
+    "sponsorship_needed_future": true
+   },
+   "scope": {
+    "must_say": "authori[sz]ed.{0,80}without.{0,30}sponsor",
+    "us_only": true,
+    "never_with": [
+     "future",
+     "will you",
+     "would you",
+     "at any (point|time)",
+     "later",
+     "after graduat",
+     "start date",
+     "time of hire",
+     "upon hire",
+     "first day",
+     "campus",
+     "\\bintern(ship)?s?\\b",
+     "part[- ]time",
+     "seasonal",
+     "\\bcpt\\b",
+     "\\bopt\\b",
+     "stem",
+     "green card",
+     "permanent",
+     "citizen",
+     "relocat",
+     "\\bnot\\b",
+     "\\bor\\b.{0,40}(require|need|will)"
+    ]
+   }
+  },
+  {
+   "id": "OWNER_SPONSORSHIP_NOW_OR_FUTURE_YES",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: sponsorship now or future yes.",
+   "also_approved": [
+    {
+     "approved_on": "2026-11-22",
+     "quote": "Will you now or in the future require sponsorship for employment visa status? Answer: YES."
+    },
+    {
+     "approved_on": "2026-11-22",
+     "quote": "Will you require employer sponsorship to obtain or maintain work authorization? Answer: YES."
+    }
+   ],
+   "kinds": [
+    "sponsorship_now_or_future",
+    "sponsorship_future"
+   ],
+   "answer": "Yes",
+   "requires_facts": {
+    "immigration_status": "F-1",
+    "sponsorship_needed_future": true,
+    "sponsorship_type_future": "employer H-1B sponsorship"
+   },
+   "scope": {
+    "must_say": "sponsor|visa|immigration",
+    "never_with": [
+     "immediate",
+     "start date",
+     "upon hire",
+     "time of hire",
+     "\\bnot\\b",
+     "\\bno sponsorship",
+     "without",
+     "green card",
+     "permanent resid",
+     "\\bperm\\b",
+     "immigrant",
+     "citizen",
+     "currently hold",
+     "do you hold",
+     "already (have|hold)",
+     "h-?1b (status|holder)",
+     "transfer",
+     "cap[- ]exempt"
+    ]
+   }
+  },
+  {
+   "id": "OWNER_RELOCATION_TO_POSITION_YES",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: relocation to position yes.",
+   "earlier": "2026-11-21: Are you willing to relocate? YES. I am willing to relocate to the location of the position.",
+   "kinds": [
+    "relocation"
+   ],
+   "answer": "Yes",
+   "requires_facts": {
+    "willing_to_relocate": true,
+    "relocation_scope": "anywhere in the United States"
+   },
+   "scope": {
+    "ignore": [
+     ",?\\s*\\b(if|when|where) (it is |it's |this is |that is )?(required|needed|necessary)\\b",
+     ",?\\s*\\bif (the |this )?(role|position|job) (requires|required|needs) (it|that)\\b",
+     ",?\\s*\\bshould (it|the (role|position|job)) (be required|require it)\\b",
+     ",?\\s*\\bas (required|needed)\\b",
+     "\\bwithin the (u\\.?s\\.?a?\\.?|united states)\\b"
+    ],
+    "any_us_place": true,
+    "must_say": "(willing|open|able|ready|prepared|comfortable|happy|agreeable|would you|can you|could you|will you)\\b.{0,30}relocat|relocat.{0,30}(willing|open)",
+    "us_only": true,
+    "never_with": [
+     "international",
+     "abroad",
+     "overseas",
+     "outside (of )?(the )?(u\\.?s|united states|country)",
+     "another country",
+     "relocation (assistance|package|bonus|costs?|expenses?|reimburs)",
+     "reimburs",
+     "repay",
+     "clawback",
+     "at (your|own) (own )?expense",
+     "your own cost",
+     "\\bcosts?\\b",
+     "\\bexpenses?\\b",
+     "start date",
+     "immediately",
+     "asap",
+     "within",
+     "by (the )?(end|date)",
+     "\\d+ (days?|weeks?|months?)",
+     "permanent",
+     "sign",
+     "agree",
+     "agreement",
+     "lump",
+     "stipend",
+     "commut",
+     "hybrid",
+     "remote",
+     "interna",
+     "\\bby\\b",
+     "\\bor\\b.{0,20}(work|move|travel)",
+     "requir",
+     "\\bneeds?\\b",
+     "assist",
+     "\\bhelp",
+     "packag",
+     "logistic",
+     "provid",
+     "offer",
+     "\\bcovered\\b",
+     "\\bpaid\\b"
+    ]
+   }
+  },
+  {
+   "id": "OWNER_NO_CURRENT_EAD_NO",
+   "approved_by": "fictional test applicant",
+   "approved_on": "2026-01-01",
+   "quote": "Fictional approval for tests: no current ead no.",
+   "kinds": [
+    "ead_held"
+   ],
+   "answer": "No",
+   "requires_facts": {
+    "ead_held": false,
+    "immigration_status": "F-1",
+    "cpt_status": "none",
+    "opt_status": "none",
+    "stem_opt_status": "none",
+    "current_offcampus_employment_authorization": "none established"
+   },
+   "scope": {
+    "must_say": "\\bead\\b|employment authori[sz]ation (document|card)|\\bi-?766\\b",
+    "never_with": [
+     "will you",
+     "future",
+     "by (the )?(start|time|date)",
+     "start date",
+     "after graduat",
+     "expect",
+     "plan",
+     "intend",
+     "soon",
+     "eligib",
+     "appl",
+     "pending",
+     "receipt",
+     "\\bever\\b",
+     "previous",
+     "past",
+     "prior",
+     "expired",
+     "expire",
+     "citizen",
+     "green card",
+     "permanent",
+     "\\bor\\b.{0,30}(authori|visa|permit|status)",
+     "not (have|hold|possess)",
+     "don't",
+     "do not"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "version": 2,
+ "about": "Standing answers the applicant approved for CLASSES of question. This bundled copy is EMPTY on purpose: every immigration and work-authorization question is held for you until you add your own rules to immigration_owner_rules.json in your profile folder. A rule applies only when the question's exact meaning is inside its scope AND the verified profile facts it names still hold AND were verified recently. 'always_hold' classes are never answered automatically. Not legal advice.",
+ "max_fact_age_days": 90,
+ "always_hold": [],
+ "rules": []
+}

@@ -1,0 +1,21 @@
+title: Software Engineer, New Grad
+About Northwind
+Northwind builds logistics software used by thousands of warehouses. We offer equity, health benefits and a hybrid schedule.
+
+What you'll do:
+- Build and ship features across our Python services and React web app
+- Write unit and integration tests and review teammates' pull requests
+- Debug production issues and help improve our CI/CD pipeline
+
+What you'll need:
+- Bachelor's degree in Computer Science or a related field
+- Solid knowledge of data structures, algorithms and object-oriented design
+- Proficiency in Python or Java, and experience with SQL databases such as PostgreSQL
+- Experience with Git and agile development
+
+Nice to have:
+- Experience with Docker or Kubernetes
+- Familiarity with AWS is a plus
+
+Benefits:
+- Free lunch, a Go team offsite, 401k match

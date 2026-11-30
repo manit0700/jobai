@@ -1,0 +1,5 @@
+{
+ "version": 1,
+ "about": "File names, sizes and SHA-256 hashes of the approved applicant evidence files. Contains no facts. This bundled copy is empty: build your own with `python -m jobai.evidence_store manifest` and keep it in your profile folder.",
+ "files": {}
+}

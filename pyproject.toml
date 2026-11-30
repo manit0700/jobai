@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobai"
+version = "0.1.0"
+description = "Self-hosted job-application agent: one installation per person, local first, optional deploy to your own cloud."
+readme = { text = "JobAI: a self-hosted job-application agent. See README.md.", content-type = "text/plain" }
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+# Same constraints as requirements.txt (the cloud image installs from that file), plus cryptography for the local credential store.
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart>=0.0.9",
+    "httpx>=0.27",
+    "pyyaml>=6",
+    "openpyxl>=3.1",
+    "playwright==1.61.0",
+    "google-cloud-firestore>=2.19",
+    "google-cloud-storage>=2.18",
+    "google-cloud-secret-manager>=2.20",
+    "google-api-python-client>=2.140",
+    "google-auth>=2.34",
+    "cryptography>=42",
+    "tzdata>=2024.1",            # IANA time zones for zoneinfo: Windows (and slim containers) ship no system time-zone database
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "google-auth-oauthlib>=1.2",
+]
+gmail = [
+    "google-auth-oauthlib>=1.2",
+]
+
+[project.scripts]
+jobai = "jobai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["jobai*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"jobai.dashboard" = ["*.html"]
+"jobai.data" = ["*.json", "*.tex"]

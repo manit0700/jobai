@@ -1,0 +1,3 @@
+pytest>=8
+google-auth-oauthlib>=1.2
+cryptography>=42          # local credential store (credstore.EncryptedFileStore)

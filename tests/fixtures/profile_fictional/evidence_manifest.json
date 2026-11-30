@@ -1,0 +1,30 @@
+{
+ "version": 1,
+ "about": "FICTIONAL test manifest: names only, invented hashes. Contains no facts.",
+ "files": {
+  "bullet_bank.json": {
+   "sha256": "39e9cfc6b69c6e5eff24a724bc28392358ec1f049e1662329f26ddec99358963",
+   "size": 0
+  },
+  "github_repos.json": {
+   "sha256": "7c040ae107e114e1ba68e1c2a7ceffd00fd71fe90becea809a2d8a93ef030278",
+   "size": 0
+  },
+  "kb_facts.json": {
+   "sha256": "c8b69f38b197294be17d5d62e5cbb9b0733105b8c899fdf1ff63937c420738b4",
+   "size": 0
+  },
+  "kb_reconciliation.json": {
+   "sha256": "cbaf98e62365efcb150a70031947ac0504139c6025a21e5bc0025214a88e502b",
+   "size": 0
+  },
+  "profile_ledger.json": {
+   "sha256": "8e4e82c3e4fa547bbc8efa8de9087d6dba76a06036dc14a8fae05e71fe85cd6b",
+   "size": 0
+  },
+  "resume_facts.json": {
+   "sha256": "da808f22be5e086b94f318cccdde6d59afcd0350b5c5ea07cf35d193f5eaa898",
+   "size": 0
+  }
+ }
+}

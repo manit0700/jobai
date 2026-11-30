@@ -1,0 +1,111 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.55in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% No ff/fi/fl ligatures anywhere (header included): an ATS reads a ligature glyph as one odd character and "Springfield" stops matching.
+% Under tectonic (XeTeX) a zero kern is put between f and a following f, i or l, so the text stays plain letters and you can type it normally.
+\ifdefined\XeTeXinterchartokenstate
+  \XeTeXinterchartokenstate=1
+  \newXeTeXintercharclass\NoLigF
+  \newXeTeXintercharclass\NoLigNext
+  \XeTeXcharclass`f=\NoLigF
+  \XeTeXcharclass`i=\NoLigNext
+  \XeTeXcharclass`l=\NoLigNext
+  \XeTeXinterchartoks\NoLigF\NoLigF={\kern0pt}
+  \XeTeXinterchartoks\NoLigF\NoLigNext={\kern0pt}
+\fi
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+    leftmargin=14pt,
+    itemsep=2pt,
+    topsep=2pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2} \\
+        \textit{#3} & \textit{#4}
+    \end{tabularx}
+}
+
+\newcommand{\resumeProject}[2]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2}
+    \end{tabularx}
+}
+
+\begin{document}
+
+% resume_template.example.tex: a FICTIONAL template. Copy it to your profile folder as master_resume.tex and replace the header with yours.
+% JobAI keeps everything above the SUMMARY banner and the EDUCATION block, and writes Summary, Technical Skills, Projects and Experience
+% itself from bank.yml. Keep the four "% ====" banners below exactly as they are: the tailoring code finds the sections by them.
+% The email written here is replaced by your configured applicant email when it matches resume.template_email in profile.yml.
+
+\begin{center}
+    {\LARGE \textbf{Alex Example}} \\[3pt]
+
+    Springfield, IL
+    \quad $|$ \quad
+    (555) 010-0100
+    \quad $|$ \quad
+    \href{mailto:alex@example.com}
+    {alex@example.com}
+    \\[2pt]
+
+    \href{https://www.linkedin.com/in/alex-example}{LinkedIn}
+    \quad $|$ \quad
+    \href{https://github.com/alex-example}{GitHub}
+    \quad $|$ \quad
+    \href{https://alex.example.com}{Portfolio}
+\end{center}
+
+% ====================
+% SUMMARY
+% ====================
+
+\section{Summary}
+
+(written by JobAI from bank.yml summaries)
+
+% ====================
+% EDUCATION
+% ====================
+
+\section{Education}
+
+\resumeSubheading
+{Example State University}
+{Expected May 2028}
+{Bachelor of Science in Computer Science}
+{}
+
+% ====================
+% TECHNICAL SKILLS
+% ====================
+
+\section{Technical Skills}
+
+(written by JobAI from bank.yml skill\_groups)
+
+\end{document}

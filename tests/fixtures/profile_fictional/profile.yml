@@ -1,0 +1,510 @@
+# FICTIONAL test applicant. Every name, school, employer, number, date and URL here is invented; none belongs to a real person.
+# The default test session loads a temporary copy of this folder through JOBAI_PROFILE_DIR (tests/conftest.py). Every field the code reads is
+# filled, so the answer, eligibility and immigration paths are exercised. The work-authorization story is an invented but coherent one: an F-1
+# student who has applied for nothing yet, will graduate in May 2027 and plans OPT, then employer H-1B sponsorship.
+schema_version: 1
+status: confirmed
+identity:
+  name: Alex Example
+  first_name: Alex
+  last_name: Example
+  legal_name: Alex Quinn Example
+  middle_name: Quinn
+  middle_initial: Q
+  email: ''
+  phone: (555) 010-0100
+  phone_digits: '5550100100'
+  phone_country_code: '+1'
+  location: Riverton, IL
+  linkedin: https://www.linkedin.com/in/alex-example
+  github: https://github.com/alex-example
+  website: https://alex.example.com
+  leetcode: https://leetcode.com/alex-example
+address:
+  city: Riverton
+  state: IL
+  state_name: Illinois
+  country: United States
+  zip: '60999'
+  county: Lakeview
+  home_area_patterns:
+  - illinois
+  - \bil\b
+  - riverton
+  - chicago
+  - united states
+  - \bu\.?s\.?a?\b
+  - north america
+skills:
+- python
+- typescript
+- javascript
+- sql
+- java
+- 'c++'
+- bash
+- c
+- fastapi
+- express
+- node.js
+- node
+- flask
+- rest
+- api
+- apis
+- pydantic
+- microservices
+- llm
+- llms
+- langchain
+- rag
+- retrieval
+- embeddings
+- faiss
+- vector
+- agents
+- multi-agent
+- openai
+- prompt engineering
+- generative ai
+- postgresql
+- postgres
+- redis
+- sqlite
+- mysql
+- prisma
+- next.js
+- react
+- vite
+- html
+- css
+- streamlit
+- pytorch
+- scikit-learn
+- pandas
+- numpy
+- cnn
+- tensorflow
+- keras
+- opencv
+- docker
+- git
+- github
+- 'ci/cd'
+- linux
+- unix
+- vercel
+- azure
+- kubernetes
+- data structures
+- algorithms
+- oop
+- testing
+- debugging
+- agile
+education:
+- school: Example State University
+  school_short: Example State
+  school_aliases:
+  - Example State University
+  - Example State
+  - ESU
+  school_patterns:
+  - example state
+  - \besu\b
+  degree: Bachelor of Science in Computer Science
+  degree_aliases:
+  - Bachelor
+  - Bachelor's
+  - B.S.
+  - BS
+  major: Computer Science
+  major_aliases:
+  - Computer Science
+  - Computer
+  grad_date: May 2027
+  grad_year: '2027'
+  start:
+  - 2023
+  - 8
+  end:
+  - 2027
+  - 5
+  gpa: '3.6'
+  linkedin_school_id: '99999'
+- school: Riverton Community College
+  degree: Associate
+  start:
+  - 2021
+  - 8
+  end:
+  - 2023
+  - 5
+current_role:
+  company: Example State University
+  title: Computer Lab Assistant
+  start:
+  - 2026
+  - 1
+preferences:
+  titles:
+  - Software Engineer
+  locations:
+  - Remote
+  - Chicago, IL
+  remote: any
+  seniority:
+  - entry
+  salary_floor: null
+  excluded_companies: []
+  excluded_hosts: []
+  years_experience: '0'
+  preferred_language: Python
+  willing_to_relocate: 'Yes'
+  open_to_remote: 'Yes'
+  is_18_or_older: 'Yes'
+  previously_employed_here: 'No'
+  start_date: May 2027
+  salary_expectation: Negotiable
+  how_heard: LinkedIn
+  has_offers: 'No'
+  finra: 'No'
+  graduating_class: 2027
+standing_answers:
+  relocation_assistance_needed: 'No'
+  willing_to_commute_or_work_onsite: 'Yes'
+  onsite_five_days: 'Yes'
+  essential_functions: 'Yes'
+  relative_employee: 'No'
+  knows_nobody_at:              # companies where you have said you know no current employee; any other company is held for you
+  - Halbrook
+  non_compete: 'No'
+  open_to_work_location: 'Yes'
+  legal_name_complete: 'Yes'
+  travel: any
+  entry_level: 'Yes'
+employment_history:
+  patterns:
+  - example state
+  - \besu\b
+  - peer tutor
+  - lab assistant
+  jobs:
+  - title: Computer Lab Assistant
+    company: Example State University
+    city: Lakeview
+reply_drafts:
+  time_zone: Central Time
+  interview_context: For context, I'm finishing my B.S. in Computer Science at Example State University in May 2027 and would need visa sponsorship (F-1, OPT then H-1B) after graduation.
+signature:
+  name: Alex Example
+  short: Alex
+  contact_line: alex@example.com | linkedin.com/in/alex-example | github.com/alex-example
+intro:
+  standing: a Computer Science senior at Example State University graduating in May 2027
+  standing_source: owner profile (education ledger)
+  outreach: a CS senior at Example State (graduating May 2027)
+  outreach_short: a CS senior at Example State (May 2027)
+  outreach_long: a Computer Science senior at Example State University (graduating May 2027)
+  outreach_subject: Example State May 2027 grad
+  followup: a Computer Science student at Example State graduating in May 2027
+  followup_short: an Example State CS student (May 2027)
+  cover_letter: a Computer Science student at Example State University, graduating in May 2027,
+resume:
+  template_email: alex.example.resume@example.com
+  file_stem: Alex_Example
+work_authorization:
+  work_country: United States
+  authorized_to_work: 'No'
+  requires_sponsorship_now: 'No'
+  requires_sponsorship_future: 'Yes'
+  visa_status: Citizen of Niger; in the U.S. on an F-1 student visa (no CPT or OPT approved; sponsorship required beyond student work authorization)
+  us_citizen: 'No'
+  us_person: 'No'
+  clearance: 'No'
+  citizenship_country: Niger
+  has_ead: 'No'
+  cpt_opt_authorized: 'No'
+  opt_eligible_to_apply: 'Yes'
+  cpt_opt_applied: 'No'
+  authorized_at_future_start: 'Yes'
+  visa_status_options:
+  - f-?1
+  - student
+  - visa
+  - non-?(u\.?s\.? )?citizen
+  - foreign
+  - other
+  visa_status_alts:
+  - F-1
+  - student
+  - Non-U.S. citizen
+  - Other
+  hints:
+    current_authorization: 'Suggested: No if this means authorization today (F-1 only, no CPT or OPT approved). If it means authorization on the start date, that depends on OPT being approved, which has
+      not been applied for, so it cannot be claimed as Yes.'
+    country_seeking: Citizenship Niger is confirmed. The United States is the likely answer for where you would work if hired, but it needs your review against the role's location and start date. The next
+      question usually asks whether you are legally authorized there.
+    auth_without_sponsorship: 'Suggested: No, you would need sponsorship.'
+  employment_facts:
+    citizenship: Niger
+    us_immigration_status: F-1 student
+    ead: Not held; can apply for one
+    cpt: Not applied for or authorized; can apply for the spring semester once the university approves
+    opt: Not applied for or authorized; approval has to be requested during a semester
+    opt_plan: Intends to apply next semester
+    opt_eligible_to_apply: 'Yes'
+    cpt_opt_applications_filed: None yet
+    sponsorship_needed_now: No (no employer sponsorship needed today)
+    authorization_for_a_start_after_graduation: Yes, expected via OPT (not yet approved)
+    current_unrestricted_us_work_authorization: 'No'
+    future_sponsorship: Yes, for employment beyond applicable student work authorization
+    owner_verified_on: '2026-11-16'
+  immigration_facts:
+    citizenship_countries:
+      value:
+      - Niger
+      status: verified
+      source: owner statement 2026-11-16 (fictional test applicant)
+      docs: []
+      verified_at: '2026-11-16'
+    immigration_status:
+      value: F-1
+      status: verified
+      source: 'owner statement 2026-11-19: F-1 international student'
+      docs: []
+      verified_at: '2026-11-19'
+    permanent_resident:
+      value: false
+      status: derived
+      source: 'derived: verified F-1 nonimmigrant status; no green card stated'
+      docs: []
+      verified_at: null
+    cpt_status:
+      value: none
+      status: verified
+      source: 'owner statement 2026-11-19: CPT not approved'
+      docs: []
+      verified_at: '2026-11-19'
+    cpt_application_status:
+      value: not submitted
+      status: verified
+      source: 'owner statement 2026-11-19: CPT application not submitted'
+      docs: []
+      verified_at: '2026-11-19'
+    cpt_start:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+    cpt_end:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+    opt_status:
+      value: none
+      status: verified
+      source: 'owner statement 2026-11-19: OPT not approved'
+      docs: []
+      verified_at: '2026-11-19'
+    opt_application_status:
+      value: not submitted
+      status: verified
+      source: 'owner statement 2026-11-19: OPT application not submitted'
+      docs: []
+      verified_at: '2026-11-19'
+    current_offcampus_employment_authorization:
+      value: none established
+      status: verified
+      source: 'owner statement 2026-11-19: no current ordinary off-campus employment authorization established'
+      docs: []
+      verified_at: '2026-11-19'
+    employment_authorization_plan:
+      value: intends to apply for employment authorization during the final semester
+      status: owner_intent
+      source: 'owner statement 2026-11-19: a plan only. Not an application, not an approval, and no approval date is assumed'
+      docs: []
+      verified_at: null
+    opt_ead_start:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+    opt_ead_end:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+    ead_held:
+      value: false
+      status: verified
+      source: 'owner statement 2026-11-19: confirmed: no Employment Authorization Document (EAD) is currently held under any immigration category. A future OPT plan is not an EAD'
+      docs: []
+      verified_at: '2026-11-19'
+    stem_opt_status:
+      value: none
+      status: derived
+      source: 'derived: no approved post-completion OPT, so no STEM OPT extension'
+      docs: []
+      verified_at: null
+    stem_opt_ead_start:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+    stem_opt_ead_end:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+    stem_opt_eligible:
+      value: null
+      status: unknown
+      source: 'not verified: depends on degree designation, an approved OPT period and an E-Verify employer'
+      docs: []
+      verified_at: null
+    opt_eligible_to_apply:
+      value: true
+      status: verified
+      source: 'owner statement 2026-11-16: can apply for OPT (nothing approved)'
+      docs: []
+      verified_at: '2026-11-16'
+    cpt_opt_applications_filed:
+      value: none
+      status: verified
+      source: 'owner statement 2026-11-19: no CPT or OPT application submitted'
+      docs: []
+      verified_at: '2026-11-19'
+    expected_graduation:
+      value: 2027-05
+      status: verified
+      source: owner profile (education ledger)
+      docs: []
+      verified_at: null
+    sponsorship_needed_now:
+      value: false
+      status: verified
+      source: 'owner statement 2026-11-16: no employer sponsorship needed today'
+      docs: []
+      verified_at: '2026-11-16'
+    sponsorship_needed_future:
+      value: true
+      status: verified
+      source: 'owner statement 2026-11-19: will require employer sponsorship (H-1B), now or in the future'
+      docs: []
+      verified_at: '2026-11-19'
+    sponsorship_type_future:
+      value: employer H-1B sponsorship
+      status: verified
+      source: 'owner statement 2026-11-19: the sponsorship needed is for an H-1B. It is a future need: the owner does NOT hold H-1B status'
+      docs: []
+      verified_at: '2026-11-19'
+    sponsorship_plan:
+      value: OPT after graduation, then employer H-1B sponsorship
+      status: owner_intent
+      source: owner's stated intent; planned only, nothing approved, the pathway is not documented
+      docs: []
+      verified_at: null
+    willing_to_relocate:
+      value: true
+      status: verified
+      source: 'owner statement 2026-11-20: willing to relocate anywhere in the United States'
+      docs: []
+      verified_at: '2026-11-20'
+    relocation_scope:
+      value: anywhere in the United States
+      status: verified
+      source: 'owner statement 2026-11-20: covers relocating anywhere in the United States, including when the role requires it. NOT approved: employer relocation cost terms or assistance, international
+        relocation, a particular start date, or any other condition'
+      docs: []
+      verified_at: '2026-11-20'
+    preferred_locations:
+      value: null
+      status: unknown
+      source: ''
+      docs: []
+      verified_at: null
+  immigration_version: 5
+  immigration_history:
+  - version: 1
+    at: '2026-11-16T00:00:00+00:00'
+    by: seed
+    changes:
+    - seeded from the fictional test profile
+    docs: []
+  - version: 2
+    at: '2026-11-19T18:00:00+00:00'
+    by: owner
+    docs: []
+    source: owner statement 2026-11-19
+    changes:
+    - 're-verified: F-1 international student; CPT and OPT applications not submitted; CPT and OPT not approved; no ordinary off-campus employment authorization established'
+    - 'recorded as a plan only (never as approval): intends to apply for employment authorization during the final semester'
+  - version: 3
+    at: '2026-11-19T20:00:00+00:00'
+    by: owner
+    docs: []
+    source: owner statement 2026-11-19
+    changes:
+    - 'standing answer: will require employer H-1B sponsorship now or in the future (a future need; H-1B status is NOT held)'
+    - 'standing answer: willing to relocate to the location of the position (no cost terms, international relocation, start date or other conditions)'
+  - version: 4
+    at: '2026-11-19T21:00:00+00:00'
+    by: owner
+    docs: []
+    source: owner statement 2026-11-19
+    changes:
+    - 'confirmed: no EAD currently held under any immigration category (verified 2026-11-19); standing answer No to current EAD possession'
+    - 'unchanged: F-1; CPT and OPT not applied for and not held; the OPT plan for the final semester is an intention, not authorization'
+  - version: 5
+    at: '2026-11-20T23:30:00+00:00'
+    by: owner
+    docs: []
+    source: owner statement 2026-11-20
+    changes:
+    - 'standing answer widened: willing to relocate anywhere in the United States (was: the position''s location); cost, assistance, international and date terms still held'
+    - 'standing answer: ''authorized to work in the United States for any employer without sponsorship'' = No'
+    - 'standing answer: ''will you require employer sponsorship to obtain or maintain work authorization'' = Yes'
+    - 'preference recorded, never automatic: ''do you currently require visa sponsorship'' = No, always held for review'
+    - 're-confirmed unchanged: F-1 student; no current EAD; no approved CPT or OPT; future H-1B sponsorship required'
+self_id:
+  gender: Female
+  race_ethnicity: null
+  hispanic_latino: 'No'
+  veteran: 'No'
+  disability: 'No'
+  transgender: 'No'
+ask_each_time: []
+kb_sources:
+  sources:
+  - name: master_md
+    path: ~/Documents/alex-example/master_resume.md
+    status: current
+  - name: master_tex
+    path: ~/Documents/alex-example/master_resume.tex
+    status: current
+  - name: transcript_2025
+    path: ~/Documents/alex-example/transcript.pdf
+    status: historical
+  pdf_globs:
+  - dir: ~/Documents/alex-example/resumes
+    pattern: '*.pdf'
+    exclude: Cover_Letter
+    status: historical
+    prefix: 'resume_pdf:'
+  project_dirs:
+  - ~/Documents/alex-example/projects/tripweaver
+  - ~/Documents/alex-example/projects/gaitguard
+  github_user: alex-example
+  master_md_label: ~/Documents/alex-example/master_resume.md (newest master)
+  transcript_label: Example State unofficial transcript
+  reconcile_notes:
+    graduation: the owner-verified profile says May 2027 and wins over every dated document
+    gpa: the transcript ends Dec 2025; the owner stated 3.6 later. Different dates, so the stated figure is used and flagged as undocumented

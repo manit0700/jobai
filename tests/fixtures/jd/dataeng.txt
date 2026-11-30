@@ -1,0 +1,19 @@
+title: Data Engineer, Entry Level
+About the role
+Our data team powers analytics for a retail marketplace.
+
+Responsibilities:
+- Build and maintain ETL data pipelines that move data from services into our warehouse
+- Write SQL and Python to clean, validate and transform data
+- Schedule and monitor workflows with Airflow
+- Partner with analysts to build dashboards and reporting
+
+Requirements:
+- Strong SQL and Python
+- Experience with relational databases such as PostgreSQL or MySQL
+- Knowledge of data modeling and data warehousing concepts
+- Experience with Git
+
+Nice to have:
+- Experience with Spark, Snowflake or dbt
+- Experience with AWS

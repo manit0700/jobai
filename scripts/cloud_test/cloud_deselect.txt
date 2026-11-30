@@ -1,0 +1,2 @@
+tests/test_hold_routing.py::test_reprocess_fills_and_qa_checks_held_jobs_but_never_submits
+tests/test_pipeline.py::test_cap_held_and_pause_budget

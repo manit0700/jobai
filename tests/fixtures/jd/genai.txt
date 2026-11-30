@@ -1,0 +1,19 @@
+title: Generative AI Engineer, New Grad
+About
+We build AI assistants for enterprise customers.
+
+What you will do:
+- Build LLM-powered applications using retrieval-augmented generation (RAG) and vector search
+- Develop multi-agent workflows with LangChain and function calling
+- Design prompts and evaluate model outputs for quality
+- Build FastAPI services that expose these features and integrate third-party APIs
+
+What you need:
+- Experience with Python and large language models
+- Familiarity with embeddings and vector databases such as FAISS or Pinecone
+- Experience building REST APIs
+
+Bonus:
+- Experience with LangGraph
+- Knowledge of Kubernetes
+- Experience deploying on AWS

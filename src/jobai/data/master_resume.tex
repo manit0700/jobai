@@ -1,0 +1,99 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.55in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+    leftmargin=14pt,
+    itemsep=2pt,
+    topsep=2pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2} \\
+        \textit{#3} & \textit{#4}
+    \end{tabularx}
+}
+
+\newcommand{\resumeProject}[2]{
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & \textbf{#2}
+    \end{tabularx}
+}
+
+\begin{document}
+
+% master_resume.tex (bundled): a FICTIONAL template, used only until you put your own master_resume.tex in your profile folder
+% (copy examples/resume_template.example.tex there and replace the header with yours).
+% JobAI keeps everything above the SUMMARY banner and the EDUCATION block, and writes Summary, Technical Skills, Projects and Experience
+% itself from bank.yml. Keep the four "% ====" banners below exactly as they are: the tailoring code finds the sections by them.
+% The email written here is replaced by your configured applicant email when it matches resume.template_email in profile.yml.
+
+\begin{center}
+    {\LARGE \textbf{Alex Example}} \\[3pt]
+
+    Springfield, IL
+    \quad $|$ \quad
+    (555) 010-0100
+    \quad $|$ \quad
+    \href{mailto:alex@example.com}
+    {alex@example.com}
+    \\[2pt]
+
+    \href{https://www.linkedin.com/in/alex-example}{LinkedIn}
+    \quad $|$ \quad
+    \href{https://github.com/alex-example}{GitHub}
+    \quad $|$ \quad
+    \href{https://alex.example.com}{Portfolio}
+\end{center}
+
+% ====================
+% SUMMARY
+% ====================
+
+\section{Summary}
+
+(written by JobAI from bank.yml summaries)
+
+% ====================
+% EDUCATION
+% ====================
+
+\section{Education}
+
+\resumeSubheading
+{Example State University}
+{Expected May 2028}
+{Bachelor of Science in Computer Science}
+{}
+
+% ====================
+% TECHNICAL SKILLS
+% ====================
+
+\section{Technical Skills}
+
+(written by JobAI from bank.yml skill\_groups)
+
+\end{document}

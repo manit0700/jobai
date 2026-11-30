@@ -1,0 +1,623 @@
+# FICTIONAL content bank for the test applicant in profile.yml (Alex Example). Every project, employer, number and claim is invented.
+# Same shape as a real bank.yml (see examples/bank.example.yml): the tests exercise every section the code reads.
+schema_version: 1
+summaries:
+  SWE: Computer Science senior at Example State University who ships tested, deployed software end to end. Built a travel-planning platform with 140+ API endpoints, a restaurant
+    shift-scheduling app, and a fall-detection capstone, working in Python, TypeScript, Java, React, FastAPI, and PostgreSQL.
+  Backend: Computer Science senior at Example State University who writes backend services in Python and Node.js with FastAPI, Express, and Flask. Designed REST endpoints, background jobs,
+    and PostgreSQL schemas, including a move from SQLite to PostgreSQL with Prisma and a Redis cache.
+  Full Stack: Computer Science senior at Example State University who builds web apps from schema to screen with React, Next.js, TypeScript, Express, and FastAPI. Shipped a shift-swap app
+    for restaurant staff and a shared household budget app, both with automated tests and CI.
+  AI: 'Computer Science senior at Example State University who builds LLM features people can check: cooperating agents, retrieval with cited sources, and schema-validated tool calls in
+    Python, FastAPI, LangChain, and FAISS. Measures answer quality with small evaluation sets before shipping.'
+  ML: Computer Science senior at Example State University who trains and evaluates deep learning models in PyTorch, TensorFlow, and scikit-learn. Built a wearable fall-detection model
+    (93.1% accuracy, participant-disjoint test set) and image classifiers for road signs and parking spaces.
+  Data: Computer Science senior at Example State University who cleans, validates, and moves data with Python, SQL, and pandas. Works with PostgreSQL, MySQL, SQLite, and Redis, and
+    moved a production app's data from SQLite to PostgreSQL.
+skill_groups:
+- name: Languages
+  items:
+  - Python
+  - TypeScript
+  - JavaScript
+  - SQL
+  - Java
+  - C++
+  - Bash
+  - C
+- name: Backend / APIs
+  items:
+  - FastAPI
+  - Express
+  - Node.js
+  - Flask
+  - REST APIs
+  - Pydantic
+  - Celery
+  - OAuth
+- name: AI / Generative AI
+  items:
+  - LLMs
+  - LangChain
+  - Retrieval-Augmented Generation (RAG)
+  - Embeddings
+  - FAISS
+  - Vector Search
+  - pgvector
+  - Function Calling
+  - Multi-Agent Systems
+  - OpenAI API
+  - Prompt Engineering
+- name: Databases
+  items:
+  - PostgreSQL
+  - Redis
+  - SQLite
+  - MySQL
+  - Prisma ORM
+  - SQLAlchemy
+- name: Frontend / Mobile
+  items:
+  - Next.js
+  - React
+  - Tailwind CSS
+  - Vite
+  - HTML
+  - CSS
+  - Streamlit
+- name: Machine Learning / Data
+  items:
+  - PyTorch
+  - scikit-learn
+  - Pandas
+  - NumPy
+  - CNNs
+  - LSTMs
+  - TensorFlow
+  - Keras
+  - OpenCV
+  - Transfer Learning
+  - EfficientNet-B0
+  - Model Evaluation
+  - Data Visualization
+- name: Software Engineering
+  items:
+  - Data Structures
+  - Algorithms
+  - OOP
+  - Testing
+  - pytest
+  - Vitest
+  - Playwright
+  - Debugging
+  - API Design
+  - Code Review
+- name: Tools & Infrastructure
+  items:
+  - Docker
+  - Git
+  - GitHub
+  - GitHub Actions (CI)
+  - Unix/Linux
+  - Docker Compose
+  - Vercel
+  - Azure
+  - Kubernetes
+  - Postman
+  - Jupyter Notebook
+  - VS Code
+aliases:
+  PostgreSQL:
+  - Postgres
+  - PostgreSQL
+  Node.js:
+  - Node
+  - Node.js
+  - NodeJS
+  REST APIs:
+  - REST
+  - RESTful
+  - REST APIs
+  - RESTful APIs
+  LLMs:
+  - LLM
+  - LLMs
+  - Large Language Models
+  scikit-learn:
+  - sklearn
+  - scikit-learn
+  Unix/Linux:
+  - Linux
+  - Unix
+  - Unix/Linux
+  Docker Compose:
+  - Docker Compose
+  GitHub Actions (CI):
+  - GitHub Actions
+  - CI/CD
+  - CI
+  OOP:
+  - Object-Oriented Programming
+  - OOP
+  CNNs:
+  - CNN
+  - CNNs
+projects:
+  tripweaver:
+    title_ai: TripWeaver -- LLM Agents for Travel Itineraries
+    title: TripWeaver -- Group Travel Itinerary Planner
+    date: '2026'
+    bullets:
+    - text: Built a FastAPI and React trip planner with 140+ API endpoints for itineraries, budgets, and shared trip boards.
+      tags: fastapi react api agents microservices backend scale
+    - text: Built two cooperating LLM agents; one drafts day plans, the other checks budget, opening hours, and distance.
+      tags: agents llm multi-agent openai automation
+    - text: Designed a drag-and-drop itinerary editor in React with live map previews and an undo history.
+      tags: react frontend ui developer tools ux
+    - text: Logged each agent step, tool call, and token count so a bad itinerary could be replayed and compared.
+      tags: evaluation observability tracing debugging testing llm
+    - text: Wrote REST endpoints for accounts, saved places, and trip sharing, with role-based access and request logging.
+      tags: backend rest api services analytics logging
+    - text: Wrote 650+ pytest tests and a GitHub Actions workflow that starts PostgreSQL with pgvector for every pull request.
+      tags: pytest testing ci cd github actions postgresql quality automation
+    - text: 'Added safety checks: schema-validated tool calls, prompt-injection filters, per-user rate limits, and an audit log.'
+      tags: security governance agents llm authorization audit safety
+  shiftswap:
+    title: ShiftSwap -- Restaurant Shift Scheduling App
+    date: '2026'
+    bullets:
+    - text: Built a React, TypeScript, and Express app where restaurant staff trade shifts and managers approve swaps.
+      tags: react typescript express full stack production
+    - text: Moved the data from SQLite to PostgreSQL with Prisma ORM, then fixed pooled-connection and env bugs on deploy.
+      tags: postgresql sql database prisma backend deploy production
+    - text: Sent swap requests and approvals as web push notifications and email digests through a Redis job queue.
+      tags: redis api integration notifications queue node.js
+    - text: Computed weekly hours per employee from shift records and flagged overtime before a swap was approved.
+      tags: backend data processing workflow automation
+    - text: Designed a 9-table PostgreSQL schema in Prisma with Express routes for shifts, swaps, availability, and teams.
+      tags: postgresql prisma schema database design express api backend
+    - text: Added availability conflict checks, time-zone handling, and input validation, covered by Vitest unit tests.
+      tags: testing vitest reliability safety validation typescript
+  syllabot:
+    title: Syllabot -- Course Syllabus Q&A Assistant
+    date: Jan 2026
+    bullets:
+    - text: Built a Flask assistant with LangChain and FAISS that answers questions about course syllabi with page citations.
+      tags: flask langchain llm faiss rag python
+    - text: Chunked 40 syllabi, embedded the chunks with a small open embedding model, and stored them in a FAISS index.
+      tags: faiss embeddings retrieval rag vector search llm
+    - text: Built a 150-question evaluation set and raised answer accuracy from 71% to 88% by tuning chunk size and reranking.
+      tags: evaluation rag llm testing retrieval
+    - text: Packaged the app and a Redis answer cache with Docker Compose so classmates could run it with one command.
+      tags: docker devops deployment debugging redis
+  parkspot:
+    title: ParkSpot -- Parking Space Detection (Computer Vision)
+    date: Apr 2026
+    bullets:
+    - text: Fine-tuned a MobileNetV2 model in TensorFlow and Keras on 6,200 labelled parking-space crops from campus lots.
+      tags: tensorflow keras machine learning computer vision
+    - text: Used OpenCV to crop and augment frames for night, rain, and glare, then measured precision and recall per lot.
+      tags: data preprocessing evaluation machine learning opencv
+    - text: Exported per-lot occupancy counts to JSON and CSV files that a campus map page reads every minute.
+      tags: data json csv python application
+  gaitguard:
+    title: GaitGuard -- Wearable Fall Detection (Capstone)
+    date: '2026'
+    bullets:
+    - text: Trained a 1D-CNN and LSTM ensemble in PyTorch on wrist accelerometer data, reaching 93.1% fall-detection accuracy.
+      tags: pytorch machine learning deep learning time series sensor lstm cnn model training python
+    - text: Split data by participant so nobody appeared in both train and test; the CNN kept 90.6% on unseen people.
+      tags: evaluation validation data leakage cross validation machine learning rigor
+    - text: Added simulated jitter and sensor drift in training, raising recall on a new wristband from 64.0% to 85.5%.
+      tags: fine-tuning data augmentation simulation machine learning accuracy
+    - text: Built a Streamlit dashboard that replays sensor sessions and marks each predicted fall with its confidence.
+      tags: streamlit dashboard data visualization python integration
+  budgetnest:
+    title: BudgetNest -- Shared Household Budget App (Course Project)
+    date: '2026'
+    bullets:
+    - text: Built a Next.js and TypeScript app where roommates split bills and track shared budgets, deployed on Vercel.
+      tags: nextjs next.js typescript react full stack vercel agents llm web
+    - text: Added LLM receipt parsing that turns a photo into line items, with a review screen before anything is saved.
+      tags: agents llm workflow validation approval human in the loop
+    - text: Retried failed LLM calls with backoff and a second provider, and capped usage per household with rate limits.
+      tags: api integration llm openai resilience rate limiting backend
+    - text: Wrote 140 automated Node tests and set up lint, typecheck, and Playwright end-to-end jobs in CI.
+      tags: testing ci cd playwright quality automation typescript
+  signsight:
+    title: SignSight -- Road Sign Classifier
+    date: '2026'
+    bullets:
+    - text: Trained a small custom CNN and a fine-tuned EfficientNet-B0 on 43 classes of road-sign images and compared them.
+      tags: cnn deep learning machine learning
+    - text: EfficientNet-B0 reached 0.957 test accuracy (macro F1 about 0.94) versus 0.921 for the custom CNN.
+      tags: evaluation metrics accuracy model
+    - text: Served the model in a Streamlit page that labels an uploaded photo and shows its top three guesses.
+      tags: streamlit python deployment application
+track_projects:
+  AI:
+  - tripweaver
+  - budgetnest
+  - syllabot
+  ML:
+  - gaitguard
+  - parkspot
+  - syllabot
+  Data:
+  - shiftswap
+  - parkspot
+  - syllabot
+  Backend:
+  - shiftswap
+  - tripweaver
+  - syllabot
+  Full Stack:
+  - shiftswap
+  - budgetnest
+  - tripweaver
+  SWE:
+  - tripweaver
+  - shiftswap
+  - budgetnest
+experience:
+- org: Example State University
+  dates: Jan 2026 -- Present
+  role: Computer Lab Assistant
+  bullets:
+  - Wrote Python scripts that read nightly lab-machine health reports and flag failed updates before morning classes.
+  - Keep a MySQL inventory of 120 lab workstations current as machines are swapped, repaired, or retired.
+  - Work with other lab staff to reconcile inventory mismatches and keep the help-desk guides up to date.
+- org: Example State University
+  dates: Aug 2024 -- Dec 2025
+  role: Peer Tutor, Learning Center
+  bullets:
+  - Tutored 25+ students a week in introductory programming, coordinating with course staff on common problems.
+  - Wrote clear session notes so course staff had accurate information for follow-up.
+  - Worked with other tutors and departments to solve scheduling problems and make quick decisions.
+skill_since:
+  python: '2023-09-01'
+  c++: '2023-09-01'
+  java: '2024-02-10'
+  javascript: '2024-02-10'
+  typescript: '2025-06-01'
+  sql: '2025-01-20'
+  mysql: '2025-01-20'
+  postgresql: '2026-03-01'
+  react: '2025-06-01'
+  fastapi: '2026-03-01'
+  flask: '2025-01-20'
+  docker: '2025-09-15'
+  git: '2024-02-10'
+  github: '2024-02-10'
+  node.js: '2026-03-01'
+  express: '2026-03-01'
+  html: '2024-02-10'
+  css: '2024-02-10'
+  bash: '2024-02-10'
+  langchain: '2026-01-10'
+  tensorflow: '2026-02-01'
+  pytorch: '2026-02-01'
+  pandas: '2025-09-15'
+  numpy: '2025-09-15'
+  next.js: '2026-08-20'
+  linux: '2024-02-10'
+llm_facts: 'Alex Example. B.S. Computer Science, Example State University, graduating May 2027. Seeking an entry-level software engineering role.
+
+  Experience: Computer Lab Assistant at Example State (Jan 2026 to present): Python scripts that check lab-machine health reports; MySQL workstation inventory. Peer Tutor at Example State (Aug 2024 to Dec 2025):
+  tutored 25+ students a week, wrote session notes.
+
+  Projects:
+
+  - TripWeaver: group travel itinerary planner in FastAPI and React, 140+ API endpoints, two cooperating LLM agents, 650+ pytest tests, GitHub Actions CI, guardrails on tool calls, pgvector.
+
+  - ShiftSwap: React, TypeScript, Express, Prisma, PostgreSQL app where restaurant staff trade shifts; moved from SQLite to PostgreSQL; Redis job queue for notifications.
+
+  - Syllabot: Flask, LangChain, FAISS assistant that answers syllabus questions with page citations; 150-question evaluation set; Docker Compose.
+
+  - GaitGuard wearable fall-detection model (capstone): PyTorch 1D-CNN and LSTM ensemble, 93.1% accuracy, participant-disjoint evaluation.
+
+  - BudgetNest: Next.js and TypeScript shared household budget app with LLM receipt parsing, deployed on Vercel.
+
+  Coursework at Example State (BS in Computer Science, started Aug 2023, graduating May 2027). Core: Intro and Intermediate Programming (CS 101, 102), Object-Oriented Programming (CS 201), Computer
+  Organization (CS 210), Discrete Structures (CS 215), Algorithms and Data Structures (CS 301), Databases (CS 330), Operating Systems (CS 320), Software Engineering (CS 310), Artificial Intelligence (CS 408),
+  Capstone I and II (CS 491, 492). Electives with real projects: Machine Learning (CS 409), Computer Vision (CS 410). Capstone: GaitGuard fall-detection model, team of four, owns the ML pipeline.
+
+  Skills Alex really has: {skills}.
+
+  Alex does NOT have professional full-time work experience or an internship.'
+capability:
+  can_do:
+  - - Software engineering
+    - Backend, full-stack and frontend; REST APIs, databases, testing, Docker, CI. Entry-level, new-grad and associate roles.
+  - - AI and machine learning
+    - LLM apps, RAG, multi-agent systems, PyTorch and TensorFlow models, basic computer vision.
+  - - Data
+    - SQL, pandas, pipelines and analytics at entry level.
+  - - Where
+    - Any US city; open to relocate and to remote. Full-time from May 2027 (OPT, then H-1B).
+  cannot_do:
+  - - Engineering outside computer science
+    - 'Mechanical, electrical, aerospace, thermal, GNC, chemical, civil, biomedical: they require those degrees.'
+  - - Export-controlled and defense work
+    - Needs a US citizen or US person, or a clearance. An F-1 student does not qualify.
+  - - Senior or experienced roles
+    - II and III levels, senior, staff, or 3+ years of experience.
+  - - Graduate-degree roles
+    - Master's or PhD required.
+  - - Deep specialties not yet done
+    - Firmware, embedded, FPGA, kernels, CUDA, compilers, signal processing, quant research.
+  - - Licensed or hands-on trades
+    - PE, CPA, clinical, lab, field and manufacturing work.
+  - - Employers that refuse sponsorship
+    - Needs OPT and then H-1B, so "no sponsorship" postings are out.
+fit:
+  silent_sponsorship_note: posting is silent on sponsorship; F-1 to OPT to H-1B path assumed
+prep:
+  design:
+    Full Stack:
+    - 'Design a shift-scheduling dashboard: pages, API, auth, and state management.'
+    - Where would you put validation, on the client, the server, or both, and why?
+  gap_close_default:
+  - related backend, database and Python work
+  - a short hands-on project
+  senior_design:
+  - 'Capstone: GaitGuard wearable fall-detection model, in a team of four.'
+  - Alex owns the ML pipeline.
+  gap_close:
+    go:
+    - Java, C++ and Python from coursework and projects
+    - building a small REST service in it first
+    golang:
+    - Java, C++ and Python from coursework and projects
+    - building a small REST service in it first
+    rust:
+    - C and C++ from coursework
+    - working through the official book and rewriting one small C exercise
+    c#:
+    - Java and OOP coursework (CS 201)
+    - porting a small Java service to it
+    .net:
+    - Java and OOP coursework (CS 201)
+    - porting a small Java service to it
+    kotlin:
+    - Java
+    - converting a small Java program to it
+    scala:
+    - Java and Python
+    - reading the language tour and rewriting a pandas-style transform in it
+    ruby:
+    - Python and JavaScript
+    - building a small app in it
+    php:
+    - Python and Express backends
+    - building a small CRUD API in it
+    aws:
+    - Azure, Docker and Vercel deployments
+    - following the free-tier docs to deploy a small FastAPI service
+    gcp:
+    - Azure, Docker and Vercel deployments
+    - following the free-tier docs to deploy a small FastAPI service
+    lambda:
+    - FastAPI and Express services and Vercel deployments
+    - deploying one small function end to end
+    dynamodb:
+    - PostgreSQL, MySQL and SQLite
+    - modelling one table from a PostgreSQL schema I already know
+    mongodb:
+    - PostgreSQL, MySQL and SQLite
+    - modelling one collection from a schema I already know
+    elasticsearch:
+    - FAISS vector search in Syllabot and SQL queries
+    - indexing a small dataset and comparing queries
+    spark:
+    - pandas and PostgreSQL data pipelines and validation scripts
+    - running a small PySpark job on a dataset I already cleaned in pandas
+    hadoop:
+    - pandas and PostgreSQL data pipelines
+    - reading the architecture overview and relating it to what I know
+    kafka:
+    - REST APIs, a Redis job queue, and backend services with FastAPI and Express
+    - building a small producer and consumer pair
+    airflow:
+    - Python data validation scripts and GitHub Actions workflows
+    - writing one small DAG around a script I already have
+    dbt:
+    - SQL and PostgreSQL data work
+    - converting a few SQL scripts into models
+    snowflake:
+    - SQL with PostgreSQL and MySQL
+    - using the trial tutorials against a dataset I already know
+    terraform:
+    - Docker Compose and GitHub Actions configuration
+    - describing one small environment as code
+    jenkins:
+    - GitHub Actions CI with 650+ pytest tests in TripWeaver
+    - recreating one pipeline in it
+    spring:
+    - Java and OOP coursework plus FastAPI and Express REST services
+    - building one small REST service in it
+    django:
+    - Flask and FastAPI backends
+    - building one small app in it
+    graphql:
+    - designing REST APIs in FastAPI and Express
+    - writing one schema and resolver over an API I already have
+    angular:
+    - React and TypeScript
+    - building a small component set in it
+    vue:
+    - React and TypeScript
+    - building a small component set in it
+    mlops:
+    - GitHub Actions CI, Docker, and model evaluation in my ML projects
+    - deploying one trained model behind an API with tracked metrics
+    swiftui:
+    - no shipped mobile app; shipped front-end is React and TypeScript
+    - building one small screen
+    android:
+    - no shipped mobile app; shipped front-end is React and TypeScript
+    - building one small screen
+    ios:
+    - no shipped mobile app; shipped front-end is React and TypeScript
+    - building one small screen
+  topics:
+  - - \b(api|apis|rest|restful|fastapi|flask|express)\b
+    - REST API design
+    - Status codes, validation (Pydantic), pagination, idempotency; tie to TripWeaver's 140+ endpoints.
+  - - \b(sql|postgres(ql)?|mysql|database|sqlite)\b
+    - SQL and relational design
+    - Joins, GROUP BY, indexes, transactions, normalization; ShiftSwap's 9-table Prisma schema.
+  - - \bpython\b
+    - Python fundamentals
+    - Dict/set/list complexity, generators, decorators, type hints, exceptions, common stdlib.
+  - - \b(java|oop|object-oriented)\b
+    - Object-oriented design
+    - Inheritance vs composition, interfaces, polymorphism (CS 201), SOLID basics.
+  - - \b(llm|llms|rag|langchain|embeddings?|vector|openai|generative ai|agents?)\b
+    - LLM apps and RAG
+    - Chunking, embeddings, FAISS retrieval, prompt injection, evaluation sets; Syllabot's citations.
+  - - \b(machine learning|tensorflow|keras|pytorch|cnn|scikit-learn|deep learning|model)\b
+    - ML evaluation basics
+    - Train/val/test splits, leakage, accuracy vs F1, overfitting; participant-disjoint splits in the capstone.
+  - - \b(react|typescript|javascript|frontend|front-end|next\.js|html|css)\b
+    - React and TypeScript
+    - Hooks, state vs props, effects, typing API responses, rendering performance.
+  - - \b(docker|kubernetes|container|devops|ci/cd|github actions)\b
+    - Containers and CI
+    - Images vs containers, Docker Compose, env config, what a GitHub Actions run does.
+  - - \b(test|testing|pytest|qa|quality)\b
+    - Testing
+    - Unit vs integration tests, fixtures, mocking external APIs; TripWeaver's 650+ pytest tests.
+  - - \b(azure|aws|gcp|cloud|vercel|deploy\w*)\b
+    - Deployment basics
+    - Env vars and secrets, connection pooling, build vs runtime config (ShiftSwap deploy fixes).
+  - - \b(microservices?|distributed|scal\w+|backend)\b
+    - System design lite
+    - Caching, queues, rate limiting, stateless services, where a single database stops being enough.
+  - - \b(data pipelines?|etl|pandas|numpy|analytics|data)\b
+    - Data cleaning and pipelines
+    - pandas groupby/merge, validation rules, handling missing data; lab-machine health report checks.
+  extra_topics:
+    Data structures and algorithms: Hash maps, two pointers, BFS/DFS, heaps, sorting, Big-O; talk through tradeoffs out loud (CS 301).
+    Concurrency and async basics: Threads vs processes (CS 320), async/await in FastAPI, race conditions, what blocks an event loop.
+  deep_dive:
+    tripweaver:
+    - 'Walk me through TripWeaver''s tool-call guardrails: what is validated, what is filtered, and what is logged?'
+    - How did you keep 140+ endpoints testable? What do the 650+ pytest tests cover?
+    shiftswap:
+    - How did you move ShiftSwap's data from SQLite to PostgreSQL with Prisma, and what broke on deploy?
+    - How does ShiftSwap catch availability conflicts and time-zone mistakes before a swap is approved?
+    syllabot:
+    - How does Syllabot pick the passages it cites, and how did the evaluation set change your chunking?
+    - How did you index syllabi with FAISS and why those embeddings?
+    parkspot:
+    - How did you fine-tune and evaluate the parking-space classifier, and how do predictions become occupancy counts?
+    gaitguard:
+    - Why did you split the fall-detection data by participant, and what leakage did that remove?
+    - How did simulated jitter and sensor drift move recall on a new wristband from 64.0% to 85.5%?
+    budgetnest:
+    - How does the receipt review screen in BudgetNest stop a bad LLM parse from being saved?
+    - How did the provider fallback handle rate limits?
+    signsight:
+    - Why did the fine-tuned EfficientNet-B0 beat the custom CNN on road-sign classification?
+  derived:
+  - Give course staff accurate information for follow-up.
+  - Course staff had accurate information for follow-up.
+  - Move the data layer to PostgreSQL and make the deploy work.
+  - The scheduling app ran on PostgreSQL with conflict checks covered by Vitest unit tests.
+  - Add guardrails and automated tests around the agents.
+  - The workstation inventory matched the hardware and the help-desk guides stayed current.
+  stories:
+  - prompt: Tell me about a time you handled a conflict or a stressful situation with other people.
+    story: Peer Tutor, Example State Learning Center
+    situation:
+    - experience:1:0
+    task:
+    - derived:0
+    action:
+    - experience:1:1
+    - experience:1:2
+    result:
+    - derived:1
+  - prompt: Tell me about a project where you owned a major piece of the work.
+    story: 'Capstone: GaitGuard fall-detection model'
+    situation:
+    - senior_design:0
+    task:
+    - senior_design:1
+    action:
+    - project:gaitguard:0
+    - project:gaitguard:1
+    result:
+    - project:gaitguard:2
+  - prompt: Tell me about a time you debugged a hard problem in production.
+    story: ShiftSwap deploy fixes
+    situation:
+    - project:shiftswap:0
+    task:
+    - derived:2
+    action:
+    - project:shiftswap:1
+    - project:shiftswap:5
+    result:
+    - derived:3
+  - prompt: Tell me about a time you made sure your work was reliable and well tested.
+    story: TripWeaver tests and guardrails
+    situation:
+    - project:tripweaver:0
+    task:
+    - derived:4
+    action:
+    - project:tripweaver:6
+    result:
+    - project:tripweaver:5
+  - prompt: Tell me about a time you worked with a team to fix errors or inconsistencies.
+    story: Computer Lab Assistant, Example State
+    situation:
+    - experience:0:0
+    task:
+    - experience:0:1
+    action:
+    - experience:0:2
+    result:
+    - derived:5
+messages:
+  outreach_hooks:
+    AI: LLM agents and cited retrieval with FastAPI and LangChain
+    ML: PyTorch sensor models that reached 93.1% fall-detection accuracy
+    Backend: FastAPI, Express and PostgreSQL services with a deployed demo
+    Data: PostgreSQL data migrations and validation scripts
+    Full Stack: React, Next.js and TypeScript apps with deployed demos
+    SWE: a 140+ endpoint travel planner and a restaurant shift-scheduling app
+  followup_project_lines:
+    tripweaver:
+    - TripWeaver
+    - a group travel planner in FastAPI and React with 140+ API endpoints and two LLM agents
+    shiftswap:
+    - ShiftSwap
+    - a React, TypeScript, Express, and PostgreSQL app where restaurant staff trade shifts
+    syllabot:
+    - Syllabot
+    - a Flask and LangChain assistant that answers syllabus questions with FAISS retrieval
+    parkspot:
+    - ParkSpot
+    - a TensorFlow parking-space classifier trained on 6,200 labelled camera crops
+    gaitguard:
+    - GaitGuard
+    - a PyTorch fall-detection model for wearable sensors that reached 93.1% accuracy
+    budgetnest:
+    - BudgetNest
+    - a Next.js and TypeScript shared household budget app deployed on Vercel
+    signsight:
+    - SignSight
+    - a road-sign classifier whose fine-tuned EfficientNet-B0 reached 0.957 test accuracy
+  cover_letter_project_lines:
+    tripweaver: TripWeaver, a group travel planner in FastAPI and React with over 140 API endpoints and more than 650 pytest tests
+    shiftswap: ShiftSwap, a React, TypeScript, Express and PostgreSQL app where restaurant staff trade shifts, with a Redis job queue
+    syllabot: Syllabot, a Flask and LangChain assistant that answers syllabus questions with cited passages, packaged with Docker Compose
+    gaitguard: my capstone project, a PyTorch fall-detection model that reached 93.1% accuracy on participant-disjoint evaluation
+    budgetnest: BudgetNest, a Next.js and TypeScript shared household budget app deployed on Vercel
+    parkspot: a parking-space computer-vision project built in Python
+  cover_letter_default_projects:
+  - tripweaver
+  - shiftswap

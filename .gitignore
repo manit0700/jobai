@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+answers.yml
+secrets/
+/data/
+*.sqlite
+client_secret*.json
+token*.json
+.dashboard_password*
+.dashboard_link*
+deploy/.verified/
+backups/
+.pytest_cache/
+exports/
+*.pdf
+
+# applicant evidence is private: it lives in a private bucket, never in git or the image (see evidence_store.py)
+/ref/
+
+# local installation state and secrets (JOBAI_HOME is outside the repo; these guard a home or data folder created inside it)
+.env.*
+!.env.example
+*.enc
+*.key
+gmail_token.json
+session_secret
+.jobai/
+
+# the maintainer's private release denylist (scripts/release/make_denylist.py writes it to ~/.jobai; never commit it)
+release_denylist.txt

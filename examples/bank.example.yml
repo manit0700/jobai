@@ -1,0 +1,93 @@
+# bank.example.yml: a FICTIONAL content bank. Copy to the folder that holds your profile.yml as bank.yml and write your own.
+# Everything a resume, cover letter, follow-up or outreach draft says about you comes from here. JobAI only SELECTS and ORDERS these lines;
+# it never writes new claims. Write only things that are true and that you are happy to see on an application.
+schema_version: 1
+
+summaries:                   # one per track; the resume uses the track the job matches (SWE, Backend, Full Stack, AI, ML, Data)
+  SWE: Computer Science student at Example State University who builds web applications and small backend services in Python and React.
+  Backend: Computer Science student at Example State University who builds REST APIs in Python and stores data in PostgreSQL.
+
+skill_groups:                # Languages stays first on the resume; the others are ordered by how much the job mentions them
+  - name: Languages
+    items: [Python, JavaScript, SQL]
+  - name: Backend / APIs
+    items: [FastAPI, REST APIs]
+  - name: Frontend / Mobile
+    items: [React, HTML, CSS]
+  - name: Databases
+    items: [PostgreSQL, SQLite]
+  - name: Software Engineering
+    items: [Git, pytest, Debugging]
+
+aliases:                     # how a job posting may spell a skill; the resume uses the posting's spelling
+  PostgreSQL: [Postgres, PostgreSQL]
+  REST APIs: [REST, RESTful, REST APIs]
+
+projects:                    # key -> title, date, bullets (each <= 115 characters) with tags that help match a posting
+  bookswap:
+    title: BookSwap -- Campus Textbook Exchange
+    date: "2026"
+    bullets:
+      - {text: "Built a React and FastAPI web app that lets students list and trade used textbooks.", tags: "react fastapi full stack web"}
+      - {text: "Designed a PostgreSQL schema for listings, users and trades with indexed search.", tags: "postgresql sql database schema"}
+      - {text: "Wrote pytest tests for the API and ran them in GitHub Actions on every push.", tags: "pytest testing ci github actions"}
+  weather:
+    title: Weather Alerts CLI
+    date: "2025"
+    bullets:
+      - {text: "Wrote a Python command-line tool that reads a public weather API and sends alerts.", tags: "python api cli automation"}
+      - {text: "Cached responses in SQLite to stay within the API's rate limit.", tags: "sqlite caching rate limiting"}
+
+track_projects:              # which projects each track shows, in order
+  SWE: [bookswap, weather]
+  Backend: [bookswap, weather]
+
+experience:
+  - org: Example Coffee Co.
+    dates: Jun 2025 -- Present
+    role: Barista
+    bullets:
+      - Handled orders and payments for 200+ customers per shift.
+      - Trained two new team members on opening and closing checklists.
+
+skill_since:                 # earliest date you can show for each skill (repo, course); "how many years of X" is computed from it
+  python: "2024-09-01"
+  sql: "2025-01-15"
+  react: "2025-09-01"
+
+llm_facts: |                 # the prose facts the optional LLM may draw on; {skills} is replaced with your skill list
+  Alex Example. B.S. Computer Science, Example State University, graduating May 2028. Seeking an entry-level software engineering role.
+  Projects: BookSwap (React, FastAPI, PostgreSQL); Weather Alerts CLI (Python, SQLite).
+  Skills Alex really has: {skills}.
+
+capability:                  # shown on the dashboard: what you can and cannot do, in your own words
+  can_do:
+    - [Software engineering, "Backend and full-stack web work at entry level."]
+  cannot_do:
+    - [Senior roles, "3+ years of professional experience."]
+
+fit:
+  silent_sponsorship_note: posting is silent on sponsorship
+
+prep:                        # interview prep sheets (all optional)
+  design: {}                 # track -> system-design questions that replace the generic ones, e.g. {"Full Stack": ["Design ...", "..."]}
+  gap_close_default: []      # [closest real experience, how you would ramp up] for a skill you lack with no gap_close line; empty = no claim
+  senior_design: []
+  gap_close:                 # skill you lack -> [closest real experience, how you would ramp up]
+    go: [Python and JavaScript from coursework and projects, building a small REST service in it first]
+  topics: []                 # [regex, topic, what to review]; empty = generic topics
+  extra_topics: {}
+  deep_dive:                 # project key -> questions an interviewer may ask about it
+    bookswap: ["How did you design the trades table, and how do you stop a book being traded twice?"]
+  derived: []                # short restatements of bank lines used in behavioral stories
+  stories: []                # [{prompt, story, situation: [refs], task, action, result}], refs like project:bookswap:0 or experience:0:1
+
+messages:
+  outreach_hooks:            # one phrase per track for recruiter notes: "I've built <hook>."
+    SWE: a React and FastAPI textbook-exchange app
+  followup_project_lines:    # project key -> [name, one true phrase]
+    bookswap: [BookSwap, a React and FastAPI app for trading used textbooks]
+    weather: [Weather Alerts CLI, a Python tool that turns a public weather API into alerts]
+  cover_letter_project_lines:    # key (matched against the resume's project names) -> one true sentence
+    bookswap: BookSwap, a React and FastAPI app for trading used textbooks on campus
+  cover_letter_default_projects: [bookswap]

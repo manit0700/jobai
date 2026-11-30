@@ -1,0 +1,21 @@
+title: Backend Engineer I
+About the team
+We run the payments platform behind a marketplace. Our mission is to make money movement simple.
+
+Responsibilities:
+- Design, build and maintain REST APIs and backend services in Python (FastAPI)
+- Model data in PostgreSQL and write efficient SQL queries
+- Integrate third-party APIs and payment providers
+- Add monitoring, logging and alerting for the services you own
+- Write automated tests and maintain our GitHub Actions CI pipeline
+
+Requirements:
+- BS in Computer Science or equivalent practical experience
+- Strong experience with Python and relational databases
+- Understanding of authentication and authorization (OAuth)
+- Experience with Docker
+
+Preferred qualifications:
+- Experience with Kafka or RabbitMQ
+- Exposure to GraphQL
+- Knowledge of distributed systems and high-availability design

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JobAI</title>
+<style>
+/* ---- design tokens: one place for colour, type, space, radius, shadow, motion, breakpoints (see also the component rules below) ---- */
+:root{
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --fs-0:.8125rem; --fs-1:.9375rem; --fs-2:1.0625rem; --fs-3:1.375rem; --fs-4:1.75rem; --lh:1.5;
+  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem; --s-5:1.5rem; --s-6:2rem; --r-1:6px; --r-2:10px; --r-3:14px; --bw:1px;
+  --dur:140ms; --ease:cubic-bezier(.2,.7,.2,1); --bp-md:760px; --bp-lg:1100px;
+  --bg:#f6f7f9; --surface:#fff; --surface-2:#f0f2f5; --text:#14181f; --muted:#4b5565; --line:#d9dee6; --brand:#2f4bd8; --brand-text:#fff; --focus:#1a37c4;
+  --ok-bg:#e2f5e8; --ok:#0d5d2b; --warn-bg:#fff1d6; --warn:#7a4a00; --bad-bg:#fde4e4; --bad:#9b1c1c; --info-bg:#e4ecff; --info:#1d3ea8; --idle-bg:#e8eaee; --idle:#3b4350;
+  --shadow:0 1px 2px rgba(15,23,42,.06),0 4px 14px rgba(15,23,42,.06);
+}
+@media (prefers-color-scheme:dark){:root[data-theme=auto]{--bg:#0e1117;--surface:#161b24;--surface-2:#1d2430;--text:#e8ecf3;--muted:#a7b0bf;--line:#2c3544;--brand:#8da2ff;--brand-text:#0b1020;--focus:#b9c5ff;
+  --ok-bg:#12331f;--ok:#7ad9a0;--warn-bg:#3a2c0b;--warn:#f2c46b;--bad-bg:#3d1717;--bad:#ff9d9d;--info-bg:#18264d;--info:#aebfff;--idle-bg:#252c38;--idle:#c3cad6;--shadow:0 1px 2px rgba(0,0,0,.4)}}
+:root[data-theme=dark]{--bg:#0e1117;--surface:#161b24;--surface-2:#1d2430;--text:#e8ecf3;--muted:#a7b0bf;--line:#2c3544;--brand:#8da2ff;--brand-text:#0b1020;--focus:#b9c5ff;
+  --ok-bg:#12331f;--ok:#7ad9a0;--warn-bg:#3a2c0b;--warn:#f2c46b;--bad-bg:#3d1717;--bad:#ff9d9d;--info-bg:#18264d;--info:#aebfff;--idle-bg:#252c38;--idle:#c3cad6;--shadow:0 1px 2px rgba(0,0,0,.4)}
+*{box-sizing:border-box} html{font-family:var(--font);font-size:16px} body{margin:0;background:var(--bg);color:var(--text);line-height:var(--lh);font-size:var(--fs-1)}
+h1{font-size:var(--fs-4);margin:0 0 var(--s-2)} h2{font-size:var(--fs-3);margin:0 0 var(--s-3)} h3{font-size:var(--fs-2);margin:0 0 var(--s-2)} p{margin:0 0 var(--s-3)}
+a{color:var(--brand)} :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:var(--r-1)}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:var(--brand-text);padding:var(--s-2) var(--s-4);z-index:20} .skip:focus{left:var(--s-3);top:var(--s-3)}
+/* ---- layout ---- */
+.shell{display:grid;grid-template-columns:230px 1fr;min-height:100vh} header.top{grid-column:1/-1;display:flex;align-items:center;gap:var(--s-4);padding:var(--s-3) var(--s-5);background:var(--surface);border-bottom:var(--bw) solid var(--line);position:sticky;top:0;z-index:10}
+.brand{font-weight:700;font-size:var(--fs-2);letter-spacing:.2px} .spacer{flex:1}
+nav.side{padding:var(--s-4);border-right:var(--bw) solid var(--line);background:var(--surface)} nav.side a{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2);padding:var(--s-2) var(--s-3);min-height:44px;border-radius:var(--r-1);color:var(--text);text-decoration:none}
+nav.side a:hover{background:var(--surface-2)} nav.side a[aria-current=page]{background:var(--info-bg);color:var(--info);font-weight:600}
+main{padding:var(--s-5);max-width:1200px;width:100%;min-width:0} .shell>*{min-width:0} .card{min-width:0} main:focus{outline:none} .grid{display:grid;gap:var(--s-4);grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+@media (max-width:760px){.shell{grid-template-columns:1fr} nav.side{display:flex;overflow-x:auto;border-right:0;border-bottom:var(--bw) solid var(--line);padding:var(--s-2)} nav.side a{white-space:nowrap} main{padding:var(--s-4)} header.top{padding:var(--s-3) var(--s-4);flex-wrap:wrap}}
+/* ---- components ---- */
+.card{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--r-3);padding:var(--s-4);box-shadow:var(--shadow)} .card .big{font-size:var(--fs-4);font-weight:700;line-height:1.1} .cap{font-size:var(--fs-0);color:var(--muted)}
+.btn{font:inherit;min-height:44px;padding:var(--s-2) var(--s-4);border-radius:var(--r-2);border:var(--bw) solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;transition:background var(--dur) var(--ease)} .btn:hover{background:var(--surface-2)}
+.btn.primary{background:var(--brand);color:var(--brand-text);border-color:var(--brand);font-weight:600} .btn.primary:hover{filter:brightness(1.06)} .btn.danger{border-color:var(--bad);color:var(--bad)} .btn[disabled]{opacity:.55;cursor:not-allowed}
+.badge{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;padding:2px 10px;border-radius:999px;font-size:var(--fs-0);font-weight:600;background:var(--idle-bg);color:var(--idle)}
+.badge.ok{background:var(--ok-bg);color:var(--ok)} .badge.warn{background:var(--warn-bg);color:var(--warn)} .badge.bad{background:var(--bad-bg);color:var(--bad)} .badge.info{background:var(--info-bg);color:var(--info)}
+.tbl{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--fs-0)} .tbl td,.tbl th{overflow-wrap:normal;word-break:normal;min-width:70px} .tbl th{text-align:left;color:var(--muted);font-weight:600;padding:var(--s-2);border-bottom:var(--bw) solid var(--line)} .tbl td{padding:var(--s-2);border-bottom:var(--bw) solid var(--line);vertical-align:top} .scroll{overflow-x:auto}
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-4);padding:var(--s-4);border-radius:var(--r-3);border:var(--bw) solid var(--line);background:var(--surface)} .status .dot{width:14px;height:14px;border-radius:50%}
+.status[data-s=ACTIVE]{border-left:6px solid var(--ok)} .status[data-s=PAUSED]{border-left:6px solid var(--idle)} .status[data-s=DEGRADED]{border-left:6px solid var(--bad)} .status[data-s=ACTION_REQUIRED]{border-left:6px solid var(--warn)}
+.empty,.error,.loading{padding:var(--s-5);border:var(--bw) dashed var(--line);border-radius:var(--r-2);color:var(--muted);text-align:center} .error{color:var(--bad);border-color:var(--bad)}
+.kanban{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:var(--s-3);overflow-x:auto} .kanban .col{background:var(--surface-2);border-radius:var(--r-2);padding:var(--s-3)} .kanban .item{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--r-1);padding:var(--s-2);margin-top:var(--s-2);font-size:var(--fs-0)}
+.row{display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center} .stack>*+*{margin-top:var(--s-4)} label{display:block;font-weight:600;margin-bottom:var(--s-1)} input[type=text],input[type=number],select{font:inherit;min-height:44px;padding:var(--s-2) var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-1);background:var(--surface);color:var(--text);max-width:100%}
+dialog{border:var(--bw) solid var(--line);border-radius:var(--r-3);background:var(--surface);color:var(--text);max-width:520px;box-shadow:var(--shadow)} dialog::backdrop{background:rgba(0,0,0,.45)}
+#toast{position:fixed;right:var(--s-4);bottom:var(--s-4);max-width:420px;z-index:30} #toast .card{border-left:6px solid var(--info)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.unavail{padding:var(--s-3) var(--s-4);border:var(--bw) dashed var(--warn);border-radius:var(--r-2);color:var(--text)} ul.why{margin:0;padding-left:1.1em} .unavail,ul.plain code{overflow-wrap:anywhere} ul.why li+li{margin-top:var(--s-1)}
+.src{font-size:var(--fs-0);color:var(--muted)} ul.plain{list-style:none;margin:0;padding:0} ul.plain li{padding:var(--s-2) 0;border-bottom:var(--bw) solid var(--line)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="top" role="banner">
+  <span class="brand">JobAI</span>
+  <div id="chip" aria-live="polite"></div>
+  <span class="spacer"></span>
+  <button class="btn" id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+</header>
+<nav class="side" aria-label="Main" id="nav"></nav>
+<main id="main" tabindex="-1"><div class="loading" role="status">Loading</div></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dlg-t"><form method="dialog"><h3 id="dlg-t"></h3><p id="dlg-b"></p><div class="row"><button class="btn primary" value="ok" id="dlg-ok">Confirm</button><button class="btn" value="cancel">Cancel</button></div></form></dialog>
+<script>
+"use strict";
+const PAGES=[["overview","Overview"],["action","Action Required"],["opportunities","Job Opportunities"],["pipeline","Application Pipeline"],["resume","Resume Studio"],["learning","AI Learning Center"],
+ ["applications","Applications & Approvals"],["exclusions","Exclusions"],["limits","Limits & Run Lease"],["mail","Gmail & Replies"],
+ ["accounts","Accounts & Credentials"],["answers","Immigration Answers"],["recruiters","Recruiters"],["notifications","Notifications"],["activity","Agent Activity"],["settings","Settings"]];
+const $=s=>document.querySelector(s);
+function h(tag,attrs,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(k==="class")e.className=v;else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);else if(v!==false&&v!=null)e.setAttribute(k,v===true?"":v)}
+  for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
+async function api(path,opt){try{const r=await fetch(path,{credentials:"same-origin",headers:{"Content-Type":"application/json"},...opt});if(r.status===401){location.href="/login";return{error:"signed out"}}
+  const j=await r.json().catch(()=>({}));return r.ok?j:{error:typeof j.detail==="string"?j.detail:("HTTP "+r.status),status:r.status}}catch(e){return{error:"could not reach JobAI",status:0}}}
+const post=(p,b)=>api(p,{method:"POST",body:JSON.stringify(b||{})});
+function toast(msg){const t=$("#toast");t.replaceChildren(h("div",{class:"card"},msg));clearTimeout(toast.t);toast.t=setTimeout(()=>t.replaceChildren(),7000)}
+function confirmDlg(title,body){return new Promise(res=>{const d=$("#dlg");$("#dlg-t").textContent=title;$("#dlg-b").textContent=body;d.addEventListener("close",()=>res(d.returnValue==="ok"),{once:true});d.showModal()})}
+const badge=(t,k)=>h("span",{class:"badge "+(k||"")},t);
+const srcNote=(t)=>h("p",{class:"src"},"Source: ",t);
+const state=(k)=>badge({real:"real data",pending:"pending",unavailable:"unavailable",demo:"demo"}[k],{real:"ok",pending:"warn",unavailable:"bad",demo:"info"}[k]);
+function table(cols,rows,empty){if(!rows||!rows.length)return h("div",{class:"empty"},empty||"Nothing here yet.");
+  return h("div",{class:"scroll"},h("table",{class:"tbl"},h("thead",{},h("tr",{},cols.map(c=>h("th",{scope:"col"},c[0])))),h("tbody",{},rows.map(r=>h("tr",{},cols.map(c=>h("td",{},c[1](r))))))))}
+function card(title,value,cap,src){return h("div",{class:"card"},h("div",{class:"cap"},title),h("div",{class:"big"},value),h("div",{class:"cap"},cap||""),src?h("div",{class:"src"},"Source: ",src):null)}
+let HEALTH=null;
+const LABEL={ACTIVE:["ok","Active"],PAUSED:["","Paused"],DEGRADED:["bad","Degraded"],ACTION_REQUIRED:["warn","Action required"]};
+async function refreshStatus(){const s=await api("/api/status");HEALTH=s;const c=$("#chip");if(s.error){c.replaceChildren(badge("Status unavailable","bad"));return s}
+  const[k,t]=LABEL[s.status]||["",s.status];c.replaceChildren(badge(t,k),h("span",{class:"src"}," verified "+(s.verified_at||"").replace("T"," ").slice(0,19)+" UTC"));return s}
+function statusPanel(){const s=HEALTH||{};const paused=s.status==="PAUSED";const lab=LABEL[s.status]||["","Unknown"];
+  return h("section",{class:"status","data-s":s.status||"","aria-labelledby":"st-h"},h("div",{},h("h2",{id:"st-h"},"Automation: ",lab[1]),
+    h("ul",{class:"plain"},(s.reasons||[]).map(r=>h("li",{},r.text," ",h("span",{class:"src"},"(",r.source,")"))))),
+    h("div",{class:"spacer"}),
+    h("button",{class:"btn "+(paused?"primary":"danger"),id:"toggle",type:"button",onclick:toggle},paused?"Resume automation":"Pause automation"))}
+async function toggle(){const paused=(HEALTH||{}).status==="PAUSED";
+  const ok=await confirmDlg(paused?"Resume automation?":"Pause automation?",paused?"New applications may start again within the daily cap of "+(HEALTH.daily_cap)+", the approval rules and the budget. Anything waiting for you stays waiting.":"No new submission will start. Attempts already in progress finish; nothing is cancelled and nothing is lost.");
+  if(!ok)return;const r=await post("/api/pause",{paused:!paused});if(r.error){toast("Could not change the state: "+r.error);return}
+  const s=await refreshStatus();if(r.refused)toast("Not changed: "+r.refused);else toast("Confirmed from the backend: automation is now "+(LABEL[s.status]||["",s.status])[1]+".");render()}
+// ---- pages (each shows where its numbers come from, and whether they are real, pending or unavailable) ----
+const P={};
+P.overview=async()=>{const[sum,ctl,an]=await Promise.all([api("/api/summary"),api("/api/control"),api("/api/analytics/summary")]);const f=sum.funnel||{},fl=sum.flags||{},af=(!an.error&&an.funnel)||null;
+  return h("div",{class:"stack"},statusPanel(),h("h1",{},"Overview"),
+   h("div",{class:"grid"},card("Jobs discovered",sum.error?"—":(sum.status_counts?Object.values(sum.status_counts).reduce((a,b)=>a+b,0):"—"),"all stored postings","/api/summary → status_counts"),
+    af&&af.submitted!=null?card("Submitted",af.submitted,"applications that exist by record, receipt or not","/api/analytics/summary → funnel.submitted"):card("Submitted",f.applied??"—","applications that exist by record, receipt or not","/api/summary → funnel.applied"),
+    card("Confirmed by receipt",af&&af.confirmed!=null?af.confirmed:"unavailable",af&&af.confirmed!=null?"a confirmation email or page was recorded":"needs /api/analytics/summary"+(an.status===404?" (not in this version)":""),"/api/analytics/summary → funnel.confirmed"),card("Interviews",f.interviews??"—","phone screens, interviews, offers","/api/summary → funnel.interviews"),
+    card("Applied today / daily limit",(fl.applied_today??"—")+" / "+(fl.daily_cap??"—"),"the cap is set in the deployment","/api/summary → flags"),
+    card("Pending actions",(HEALTH.actions||[]).length,"waiting for you","/api/status → actions"),card("Budget used","$"+((sum.budget||{}).spent??"—"),"of $"+((sum.budget||{}).cap??"—"),"/api/summary → budget")),
+   h("div",{class:"card"},h("h3",{},"Scheduled work"),table([["Job",x=>x.job],["When",x=>x.when],["What it does",x=>x.does],["Runs now",x=>badge(x.runs_now?"yes":"paused",x.runs_now?"ok":"")]],HEALTH.scheduled||[],"No schedule information."),srcNote("/api/status → scheduled (",HEALTH.scheduled_source||"","")),
+   h("div",{class:"card"},h("h3",{},"System health"),ctl.error?h("div",{class:"error"},"Health data unavailable: "+ctl.error):h("ul",{class:"plain"},
+     h("li",{},"Posting sources: ",Object.entries((ctl.sources||{}).by_status||{}).map(([k,v])=>k+" "+v).join(", ")||"none recorded"),h("li",{},"Alerts: ",Object.entries((ctl.alerts||{}).by_severity||{}).map(([k,v])=>k+" "+v).join(", ")||"none"),
+     h("li",{},"Last recorded activity: ",HEALTH.last_activity_at?HEALTH.last_activity_at.replace("T"," ").slice(0,19)+" UTC":"none")),srcNote("/api/control → sources, alerts; /api/status")))};
+P.action=async()=>{const[ans,acc]=await Promise.all([api("/api/answers"),api("/api/accounts")]);
+  return h("div",{class:"stack"},h("h1",{},"Action Required"),h("div",{class:"card"},h("h3",{},"Waiting for you"),table([["What",a=>a.text],["Where",a=>h("a",{href:"#"+a.page},a.page)],["Source",a=>a.source]],HEALTH.actions,"Nothing is waiting for you."),srcNote("/api/status → actions")),
+   h("div",{class:"card"},h("h3",{},"Immigration questions to confirm"),table([["Company",q=>q.company],["Question",q=>q.wording],["State",q=>badge(q.state==="CANNOT_DETERMINE"?"cannot determine":"needs your confirmation","warn")],["Suggested",q=>q.proposed_answer??"none"]],(ans.queue||[]),"No immigration questions are waiting."),srcNote("/api/answers → queue")),
+   h("div",{class:"card"},h("h3",{},"Employer accounts needing you"),table([["Employer",a=>a.employer],["Needs",a=>a.needs_owner_action||a.state]],(acc.needs_action||[]),"No account needs you."),srcNote("/api/accounts → needs_action")))};
+P.opportunities=async()=>{const j=await api("/api/jobs?status=Not applied");if(j.error)return h("div",{class:"error"},"Jobs unavailable: "+j.error);const rows=(j||[]).slice().sort((a,b)=>(b.match||0)-(a.match||0)).slice(0,60);
+  return h("div",{class:"stack"},h("h1",{},"Job Opportunities"),h("p",{},"Ranked by the stored match score. The score is JobAI's own estimate, not an employer ATS score."),
+   h("div",{class:"card"},table([["Match",r=>r.match??"—"],["Company",r=>r.company],["Title",r=>h("a",{href:r.url||r.apply_url||"#",rel:"noopener"},r.title)],["ATS",r=>r.ats],["Sponsorship",r=>r.sponsorship||"unknown"],["Track",r=>r.track||"—"]],rows,"No open opportunities stored."),srcNote("/api/jobs?status=Not applied")))};
+P.pipeline=async()=>{const j=await api("/api/jobs");if(j.error)return h("div",{class:"error"},"Pipeline unavailable: "+j.error);const by={};for(const r of j){if(r.status==="Skipped"||r.status==="Not applied")continue;(by[r.status]=by[r.status]||[]).push(r)}
+  const mode=(sessionStorage.getItem("pv")||"table");const tog=h("button",{class:"btn",type:"button",onclick:()=>{try{sessionStorage.setItem("pv",mode==="table"?"kanban":"table")}catch(e){}render()}},"Show "+(mode==="table"?"kanban":"table"));
+  const body=mode==="table"?table([["Status",r=>badge(r.status)],["Company",r=>r.company],["Title",r=>r.title],["ATS",r=>r.ats],["Applied",r=>(r.applied_at||"").slice(0,10)||"—"],["Note",r=>(r.last_reason||"").slice(0,80)]],j.filter(r=>r.status!=="Skipped"&&r.status!=="Not applied"),"No applications yet."):
+   h("div",{class:"kanban"},Object.entries(by).map(([k,v])=>h("div",{class:"col"},h("h3",{},k," ",badge(String(v.length))),v.slice(0,25).map(r=>h("div",{class:"item"},h("strong",{},r.company),h("div",{},r.title))))));
+  return h("div",{class:"stack"},h("div",{class:"row"},h("h1",{},"Application Pipeline"),h("span",{class:"spacer"}),tog),h("div",{class:"card"},body,srcNote("/api/jobs")))};
+P.resume=async()=>{const c=await api("/api/control");const v=(c.resumes||{}).by_version||{};
+  return h("div",{class:"stack"},h("h1",{},"Resume Studio"),h("div",{class:"card"},h("h3",{},"Resume versions in use"),c.error?h("div",{class:"error"},c.error):table([["Version",k=>k[0]],["Applications",k=>k[1]]],Object.entries(v),"No resumes recorded."),srcNote("/api/control → resumes")),
+   h("div",{class:"card"},h("h3",{},"Tailoring, preview and comparison"),h("p",{},state("pending")," The resume engine is being upgraded separately, so tailoring, preview, ATS readability checks and version comparison are not shown here yet. Every claim in a resume is checked against the verified fact bank before an application can proceed.")))};
+P.learning=async()=>{const c=await api("/api/control");const L=c.learning||{};if(c.error)return h("div",{class:"error"},c.error);
+  return h("div",{class:"stack"},h("h1",{},"AI Learning Center"),L.ran?h("div",{class:"card"},h("h3",{},"Funnel (last learning run ",L.at,")"),table([["Measure",r=>r[0].replaceAll("_"," ")],["Count",r=>r[1].k+" of "+r[1].n],["Rate",r=>r[1].rate==null?"—":Math.round(r[1].rate*100)+"%"],["Enough data",r=>r[1].enough?"yes":"not yet"]],Object.entries(L.rates||{})),
+     h("p",{class:"cap"},"Response and interview rates use only confirmed submissions older than 21 days. A missing reply is not a rejection, and a rejection is not proof of resume wording."),srcNote("/api/control → learning")):h("div",{class:"empty"},state("pending")," The learning analysis has not run yet. It runs with the daily job."),
+   h("div",{class:"card"},h("h3",{},"Recommended improvements"),table([["Proposal",p=>p.title],["Area",p=>p.area],["Affected",p=>p.affected],["Activation",p=>p.activation]],L.proposals||[],"No proposals."),h("p",{class:"cap"},"Proposals are never applied automatically. Operational ones need local tests and your approval to release; anything touching eligibility or applicant facts needs your review.")))};
+P.accounts=async()=>{const a=await api("/api/accounts");if(a.error)return h("div",{class:"error"},"Accounts unavailable: "+a.error);const pol=a.policy;
+  const allow=h("input",{type:"checkbox",id:"al",checked:pol.allow_account_creation||null});
+  return h("div",{class:"stack"},h("h1",{},"Accounts & Credentials"),h("div",{class:"card"},h("h3",{},"Employer accounts"),table([["Employer",r=>r.employer],["ATS",r=>r.ats],["State",r=>badge(r.state.replaceAll("_"," ").toLowerCase(),r.needs_owner_action?"warn":"")],["Last login",r=>(r.last_login_at||"—").slice(0,16)],["Needs you",r=>r.needs_owner_action||"—"]],a.accounts,"No employer accounts yet."),srcNote("/api/accounts")),
+   h("div",{class:"card stack"},h("h3",{},"Account-creation policy"),h("p",{},"Account creation is off until you turn it on. When on, JobAI uses only ",h("strong",{},a.application_email),", a generated password stored encrypted, and never accepts terms or solves a CAPTCHA without you."),
+     h("div",{class:"row"},h("label",{for:"al"},allow," Allow account creation"),h("button",{class:"btn primary",type:"button",onclick:async()=>{const ok=await confirmDlg("Change the account-creation policy?",allow.checked?"JobAI may create employer accounts with your application email within the limits you set (all sites, 3 per day).":"JobAI will not create accounts.");if(!ok){render();return}
+       const r=await post("/api/accounts/policy",{allow_account_creation:allow.checked,allowed_ats:["*"],allowed_employers:["*"],max_per_day:3});toast(r.error?"Not saved: "+r.error:"Policy saved.");render()}},"Save policy")),
+     h("p",{class:"cap"},"Passwords are never entered or shown here. To save one, run this in your own terminal: ",h("code",{},a.credential_setup))))};
+P.answers=async()=>{const a=await api("/api/answers");if(a.error)return h("div",{class:"error"},"Answers unavailable: "+a.error);const s=a.summary;
+  return h("div",{class:"stack"},h("h1",{},"Immigration Answers"),h("p",{},a.disclaimer),
+   h("div",{class:"grid"},card("Engine mode",s.mode,s.mode==="shadow"?"records decisions; answers unchanged":"holds anything not approved","/api/answers → summary.mode"),card("Waiting for confirmation",s.review_queue,"questions","/api/answers → queue"),card("Past answers flagged",(s.audit_flags.HIGH||0)+" high","for your review; nothing was changed","/api/answers → audit"),card("Guidance",s.guidance.recheck_due?"recheck due":"current","official pages, 90-day limit","/api/answers → summary.guidance")),
+   h("div",{class:"card"},h("h3",{},"Questions waiting"),table([["Company",q=>q.company],["Question",q=>q.wording],["Suggested",q=>q.proposed_answer??"none"],["Why",q=>(q.reasons||[]).join("; ")],["",q=>q.proposed_answer?h("button",{class:"btn",type:"button",onclick:async()=>{if(!await confirmDlg("Approve this answer for this exact wording?","\""+q.wording+"\" will be answered "+q.proposed_answer+" automatically, only while the verified facts and guidance it relies on stay unchanged."))return;const r=await post("/api/answers/policy",{wording:q.wording,answer:q.proposed_answer});toast(r.error?"Not saved: "+r.error:"Approved for this exact wording.");render()}},"Approve"):null]],a.queue,"No questions waiting.")),
+   h("div",{class:"card"},h("h3",{},"Past applications to review"),table([["Severity",f=>badge(f.severity,f.severity==="HIGH"?"bad":"warn")],["Company",f=>f.company],["Question",f=>f.wording],["Recorded",f=>f.recorded_answer],["Why",f=>f.why]],a.audit,"No flags."),h("p",{class:"cap"},"Read-only. Submitted applications are never changed and no employer is contacted.")))};
+P.recruiters=async()=>{const r=await api("/api/recruiters");if(r.error)return h("div",{class:"error"},"Recruiters unavailable: "+r.error);const an=r.analytics;
+  const act=(o,a,lab)=>h("button",{class:"btn",type:"button",onclick:async()=>{const x=await post("/api/recruiters/drafts/"+o.id+"/"+a,{});toast(x.error?x.error:"Recorded.");render()}},lab);
+  return h("div",{class:"stack"},h("h1",{},"Recruiters"),h("p",{},"JobAI prepares drafts only. It never sends anything: you approve a draft, send it yourself, and record that here."),
+   h("div",{class:"grid"},card("Relevant contacts",an.relevant_contacts,"","/api/recruiters → analytics"),card("Verified business emails",an.verified_business_emails,"published by a source","/api/recruiters → analytics"),card("Sent by you",an.messages_sent_by_owner,"","/api/recruiters → analytics"),card("Responses",an.recruiter_responses,"an association, not proof of cause","/api/recruiters → analytics")),
+   h("div",{class:"card"},h("h3",{},"Contacts"),table([["Name",c=>c.name||"—"],["Role",c=>c.role||"—"],["Email",c=>c.email||"none published"],["Confidence",c=>badge(c.confidence,c.confidence==="verified"?"ok":"warn")],["Relevance",c=>c.relevance]],r.contacts,"No contacts found yet.")),
+   h("div",{class:"card"},h("h3",{},"Drafts"),table([["To",o=>o.to],["Subject",o=>o.subject],["Status",o=>badge(o.status.replaceAll("_"," "))],["",o=>h("div",{class:"row"},o.status==="drafted"?act(o,"approve","Approve"):null,o.status==="approved"?act(o,"sent","I sent it"):null,o.status==="sent_by_owner"?act(o,"reply","Reply received"):null)]],r.drafts,"No drafts.")))};
+P.notifications=async()=>{const r=await api("/api/notifications");if(r.error)return h("div",{class:"error"},"Notifications unavailable: "+r.error);const c=r.summary.channels;
+  const ack=(id)=>h("button",{class:"btn",type:"button",onclick:async()=>{await post("/api/notifications/ack",{id});render()}},id==="all"?"Acknowledge all":"Acknowledge");
+  return h("div",{class:"stack"},h("h1",{},"Notifications"),h("p",{},"Things that need you. Nothing is sent outside JobAI unless you approve it from the command line."),
+   h("div",{class:"grid"},card("Open",r.summary.open,"",""),card("Critical",r.summary.critical,"","")),
+   h("div",{class:"card"},h("h3",{},"Channels"),h("ul",{class:"plain"},h("li",{},"Dashboard inbox: ",badge(c.inbox?"on":"off",c.inbox?"ok":"warn")),h("li",{},"Run log (Cloud Logging): ",badge(c.log?"on":"off",c.log?"ok":"warn")),
+     h("li",{},"External webhook: ",badge(c.webhook.active?"ACTIVE":"off",c.webhook.active?"warn":"ok")," approved by you: ",c.webhook.approved?"yes":"no",", destination set: ",c.webhook.destination_set?"yes":"no"," (it carries counts and category names only)"))),
+   h("div",{class:"card"},h("div",{class:"row"},h("h3",{},"Inbox"),r.items.length?ack("all"):null),table([["Severity",n=>badge(n.severity,n.severity==="critical"?"bad":"warn")],["What",n=>n.title],["Why it matters",n=>n.detail],["Since",n=>(n.created_at||"").replace("T"," ").slice(0,16)],["",n=>ack(n.id)]],r.items,"Nothing needs you right now."),srcNote("/api/notifications")))};
+P.activity=async()=>{const s=await api("/api/summary");if(s.error)return h("div",{class:"error"},s.error);return h("div",{class:"stack"},h("h1",{},"Agent Activity"),h("div",{class:"card"},table([["When",e=>(e.ts||"").replace("T"," ").slice(0,19)],["Event",e=>e.kind],["Detail",e=>JSON.stringify(Object.fromEntries(Object.entries(e).filter(([k])=>!["ts","kind","job_id"].includes(k)))).slice(0,120)]],s.events,"No recent events."),srcNote("/api/summary → events")))};
+P.settings=async()=>{const[sum,ctl,acc]=await Promise.all([api("/api/summary"),api("/api/control"),api("/api/accounts")]);const fl=sum.flags||{};const a=ctl.access||{};
+  return h("div",{class:"stack"},h("h1",{},"Settings"),statusPanel(),h("div",{class:"card"},h("h3",{},"Controls"),h("ul",{class:"plain"},h("li",{},"Daily application cap: ",h("strong",{},fl.daily_cap??"—")," (a deployment setting; changing it needs your approval and a release)"),h("li",{},"Automatic submission: ",h("strong",{},fl.auto_submit?"on":"off")),
+     h("li",{},"Application email: ",h("strong",{},acc.application_email||fl.email||"—")),h("li",{},"Budget: $",(sum.budget||{}).spent??"—"," of $",(sum.budget||{}).cap??"—"),h("li",{},"Dashboard access: ",a.open?badge("OPEN","bad"):badge("login required","ok")),
+     h("li",{},"Verified immigration profile: managed on the ",h("a",{href:"#answers"},"Immigration Answers")," page"),h("li",{},"Notifications: ",h("a",{href:"#notifications"},"inbox and run log are on; the external webhook is off until you approve it")),h("li",{},"Connected services: Firestore, Cloud Run jobs, Gmail (read-only)")),srcNote("/api/summary, /api/control, /api/accounts")))};
+// ---- owner panels: applications and readiness, exclusions, limits and the run lease, Gmail health and employer replies.
+// Each panel names the endpoint it reads. A missing endpoint (404) or a failed call is shown as "unavailable"; no number is ever filled in.
+const NA=(what,r)=>h("div",{class:"unavail",role:"note"},state("unavailable")," ",what," is unavailable",r&&r.status===404?" (this JobAI version does not have that endpoint yet)":r&&r.error?": "+r.error:"",".");
+const dash=v=>v==null||v===""?"—":String(v),when=v=>v?String(v).replace("T"," ").slice(0,16):"—",yes=(v,a,b)=>badge(v?a:b,v?"ok":"warn");
+const anErr=(an,sec)=>{if(an.error)return an;const e=(an.errors||[]).filter(x=>x&&String(x.section||"").startsWith(sec));return{error:e.length?e.map(x=>x.section+": "+x.error).join("; "):"not reported"}};
+const nv=v=>v==null?"unavailable":v;
+const cstate=x=>x==null?null:typeof x==="string"?x:x.state||null;
+const jid=r=>encodeURIComponent(r.id||r.job_id||"");
+const withRd=(rows,max)=>Promise.all(rows.slice(0,max).map(async r=>({r,rd:await api("/api/jobs/"+jid(r)+"/readiness")})));
+const more=(rows,max)=>rows.length>max?h("p",{class:"cap"},"Showing the first "+max+" of "+rows.length+"."):null;
+function why(rd){if(!rd||rd.error)return NA("Readiness",rd);const b=rd.blocking||[],ho=rd.hold||{},rel=rd.release;
+  return h("div",{},b.length?h("ul",{class:"why"},b.map(x=>h("li",{},x.detail||x.code," ",h("span",{class:"src"},"(",x.code,")")))):"Nothing recorded blocks it.",
+   ho.why?h("div",{class:"cap"},"Why held: ",ho.why):null,ho.next_action?h("div",{class:"cap"},"Next: ",ho.next_action):null,
+   rel?h("div",{class:"cap"},rel.approve_releases?"Approve releases it to "+dash(rel.release_to)+".":"Approve will not release it: "+dash(rel.why_not)):null)}
+function approveBtn(r,rd){return h("button",{class:"btn primary",type:"button","aria-label":"Approve "+r.company+" "+r.title,onclick:async()=>{const rel=rd&&rd.release;
+  if(!await confirmDlg("Approve this application?",r.company+" · "+r.title+". "+(rel&&rel.plain?rel.plain+" ":"")+"Nothing is submitted now: a later apply run picks it up, and every check can still refuse it."))return;
+  const x=await post("/api/jobs/"+jid(r)+"/approve");if(x.error){toast("Not approved: "+x.error);return}
+  toast(x.release&&!x.release.released?"Approved, but the hold was not released: "+dash(x.release.why_not)+".":"Approved. Status read back from the backend: "+dash(x.status)+".");render()}},"Approve")}
+P.applications=async()=>{const[all,an,hq]=await Promise.all([api("/api/jobs"),api("/api/analytics/summary"),api("/api/handoff-queue")]);
+  if(all.error)return h("div",{class:"stack"},h("h1",{},"Applications & Approvals"),NA("The application list (/api/jobs)",all));
+  const ready=all.filter(r=>r.status==="Ready to Submit"),held=all.filter(r=>r.status==="Held"||r.status==="Manual"),unc=hq.error?[]:(hq.groups||[]).flatMap(g=>g.items||[]);
+  const[rr,hr,ur]=await Promise.all([withRd(ready,25),withRd(held,40),withRd(unc,25)]);const sc=an.error?null:an.states;
+  const apps=all.filter(r=>r.status!=="Not applied"&&r.status!=="Skipped"),per=apps.some(r=>cstate(r.state??r.canonical_state));
+  const cols=[["Status",r=>badge(dash(r.status))]].concat(per?[["Canonical state",r=>dash(cstate(r.state??r.canonical_state))]]:[],[["Company",r=>r.company],["Title",r=>r.title],["ATS",r=>dash(r.ats)],["Applied",r=>(r.applied_at||"").slice(0,10)||"—"],["Approved",r=>r.approved?"yes":"no"]]);
+  return h("div",{class:"stack"},h("h1",{},"Applications & Approvals"),h("p",{},"Approving never submits anything by itself. Uncertain submissions are never retried automatically."),
+   h("div",{class:"card"},h("h3",{},"Canonical state"),sc&&sc.counts?h("div",{},table([["State",e=>e[0]],["Applications",e=>e[1]]],Object.entries(sc.counts).filter(e=>e[1]),"No applications recorded."),
+     h("p",{class:"cap"},"Blocking: ",dash(sc.blocking)," of ",dash(sc.total)," stored jobs.")):NA("Canonical state counts",anErr(an,"states")),srcNote("/api/analytics/summary → states")),
+   h("div",{class:"card"},h("h3",{},"Ready to submit ",badge(String(ready.length),"info")),table([["Company",x=>x.r.company],["Title",x=>x.r.title],["ATS",x=>dash(x.r.ats)],["Approved",x=>yes(x.r.approved,"approved","waiting for you")],["Why it is not going yet",x=>why(x.rd)],["",x=>x.r.approved?null:approveBtn(x.r,x.rd)]],rr,"Nothing is ready to submit."),more(ready,25),srcNote("/api/jobs?status=Ready to Submit; /api/jobs/{id}/readiness → blocking")),
+   h("div",{class:"card"},h("h3",{},"Held ",badge(String(held.length),held.length?"warn":"")),table([["Company",x=>x.r.company],["Title",x=>x.r.title],["Hold",x=>x.r.hold?h("span",{},badge(dash(x.r.hold.code),"warn")," ",dash(x.r.hold.title)):dash(x.r.last_reason)],["Why blocked",x=>why(x.rd)],["",x=>approveBtn(x.r,x.rd)]],hr,"Nothing is held."),more(held,40),srcNote("/api/jobs (Held, Manual); /api/jobs/{id}/readiness → blocking, release")),
+   h("div",{class:"card"},h("h3",{},"Uncertain submissions ",hq.error?null:badge(String(unc.length),unc.length?"bad":"")),hq.error?NA("The uncertain-submission queue (/api/handoff-queue)",hq):table([["Company",x=>x.r.company],["Title",x=>x.r.title],["Portal",x=>dash(x.r.portal)],["What happened",x=>dash(x.r.what_happened)],["Since",x=>when(x.r.since)],["Why blocked",x=>why(x.rd)]],ur,"No submission is uncertain."),
+     more(unc,25),h("p",{class:"cap"},"Submit was pressed and no confirmation was seen. Check the portal or your mailbox yourself on the ",h("a",{href:"/handoff"},"hand-off page"),"; JobAI never retries these."),srcNote("/api/handoff-queue; /api/jobs/{id}/readiness")),
+   h("div",{class:"card"},h("h3",{},"All applications"),table(cols,apps.slice(0,150),"No applications yet."),more(apps,150),per?null:h("p",{class:"cap"},"The canonical state of each application is not in /api/jobs; the counts by state are above."),srcNote("/api/jobs")))};
+P.exclusions=async()=>{const x=await api("/api/exclusions");if(x.error)return h("div",{class:"stack"},h("h1",{},"Exclusions"),NA("The exclusion list (/api/exclusions)",x));
+  const change=async(op,kind,value)=>{const r=await post("/api/exclusions",{[op]:{kind,value}});toast(r.error?"Not changed: "+r.error:r.changed?(op==="add"?"Added ":"Removed ")+r.kind+" "+r.value+". Read back from storage.":"No change: it was already "+(op==="add"?"listed.":"not listed."));render()};
+  const E=x.entries||{},rows=[...(E.company||[]).map(e=>({...e,kind:"company"})),...(E.host||[]).map(e=>({...e,kind:"host"}))],R=x.removed||{},gone=[...(R.company||[]).map(e=>({...e,kind:"company"})),...(R.host||[]).map(e=>({...e,kind:"host"}))];
+  const k=h("select",{id:"ex-k"},h("option",{value:"company"},"Company"),h("option",{value:"host"},"Site (host)")),v=h("input",{type:"text",id:"ex-v",maxlength:"300",autocomplete:"off"});
+  return h("div",{class:"stack"},h("h1",{},"Exclusions"),h("p",{},"JobAI never applies to a listed company or site. Matching ignores case and spacing."),
+   h("div",{class:"card"},h("h3",{},"Excluded"),table([["Kind",e=>e.kind],["Value",e=>e.value],["Added by",e=>dash(e.by)],["When",e=>when(e.at)],["Source",e=>dash(e.source)],["",e=>h("button",{class:"btn danger",type:"button","aria-label":"Remove "+e.kind+" "+e.value,onclick:async()=>{if(await confirmDlg("Remove this exclusion?",e.value+" can be applied to again. The Learning agent will not add it back."))change("remove",e.kind,e.value)}},"Remove")]],rows,"Nothing is excluded."),srcNote("/api/exclusions → entries")),
+   h("form",{class:"card stack",onsubmit:ev=>{ev.preventDefault();const val=v.value.trim();if(!val){toast("Type a company name or a site first.");return}change("add",k.value,val)}},h("h3",{},"Add an exclusion"),
+     h("div",{class:"row"},h("div",{},h("label",{for:"ex-k"},"Kind"),k),h("div",{},h("label",{for:"ex-v"},"Company name or site"),v),h("button",{class:"btn primary",type:"submit"},"Add"))),
+   h("div",{class:"card"},h("h3",{},"Removed by you"),table([["Kind",e=>e.kind],["Value",e=>e.value],["By",e=>dash(e.by)],["When",e=>when(e.at)]],gone,"Nothing removed."),srcNote("/api/exclusions → removed")))};
+P.limits=async()=>{const[an,pl,sum]=await Promise.all([api("/api/analytics/summary"),api("/api/pilot"),api("/api/summary")]);const L=an.error?null:an.limits,fl=sum.error?null:sum.flags;
+  const rsS=!sum.error&&sum.run_state,rs=rsS||(HEALTH&&!HEALTH.error&&HEALTH.run_state)||null,ls=rs&&rs.lease,ps=pl.settings||{};
+  const lerr=L?(an.errors||[]).filter(x=>x&&String(x.section||"").startsWith("limits")):[],tlErr=lerr.some(x=>x.section==="limits.total_limit"||x.section==="limits.used_total");
+  const lim=L?h("div",{class:"stack"},h("div",{class:"grid"},card("Applied today / daily cap",nv(L.used_today)+" / "+nv(L.daily_cap),"","/api/analytics/summary → limits"),card("Total / total limit",nv(L.used_total)+" / "+(L.total_limit==null?(tlErr?"unavailable":"no total limit"):L.total_limit),"","/api/analytics/summary → limits")),
+     lerr.length?h("ul",{class:"why"},lerr.map(x=>h("li",{},state("unavailable")," ",x.section,": ",x.error))):null)
+   :h("div",{class:"stack"},NA("Application limits (/api/analytics/summary → limits)",anErr(an,"limits")),fl?card("Applied today / daily cap",dash(fl.applied_today)+" / "+dash(fl.daily_cap),"","/api/summary → flags"):null);
+  return h("div",{class:"stack"},h("h1",{},"Limits & Run Lease"),h("div",{class:"card"},h("h3",{},"Application limits"),lim),
+   h("div",{class:"card"},h("h3",{},"Pilot"),pl.error?NA("The pilot (/api/pilot)",pl):h("div",{class:"stack"},h("p",{},ps.active?badge("pilot running","info"):badge("no pilot running")," ",ps.active?"Platforms: "+(ps.allowed_ats||[]).join(", ")+", daily cap "+dash(ps.daily_cap)+", total "+dash(ps.total_limit)+".":""),
+     h("div",{class:"grid"},card("Used",dash(pl.used),"submitted with a record, plus uncertain","/api/pilot → used"),card("Remaining",pl.remaining==null?"no pilot total":pl.remaining,"","/api/pilot → remaining"),card("Room today",dash(pl.daily_room),"used today: "+dash(pl.used_today),"/api/pilot → daily_room")),
+     pl.trip_reason?h("p",{},badge("stopped","bad")," ",pl.trip_reason):null)),
+   h("div",{class:"card"},h("h3",{},"Run status"),rs?h("ul",{class:"plain"},h("li",{},"Mode: ",h("strong",{},dash(rs.mode)),rs.paused?" (paused"+(rs.by?" by "+rs.by:"")+(rs.since?" since "+when(rs.since):"")+")":""),
+     h("li",{},"Attempts in flight: ",dash(rs.in_flight)),h("li",{},"Budget stop: ",rs.budget_stopped?badge("in force","bad"):"no"),rs.drift?h("li",{},badge("record disagrees with the switch","warn")," the pause switch wins"):null):NA("Run status",sum.error?sum:HEALTH),srcNote(rsS?"/api/summary → run_state":"/api/status → run_state")),
+   h("div",{class:"card"},h("h3",{},"Run lease"),!rs||!("lease" in rs)?NA("The run lease",{}):!ls?h("p",{},"No apply run holds the lease."):ls.error?NA("The run lease",ls):h("ul",{class:"plain"},
+     h("li",{},"Holder: ",h("code",{},dash(ls.holder))," ",ls.expired?badge("expired","warn"):badge("held","info")),h("li",{},"Tasks: ",(ls.tasks||[]).join(", ")||"—"),h("li",{},"Renewed: ",when(ls.renewed_at)),h("li",{},"Expires: ",when(ls.expires_at)),
+     ls.expired?h("li",{},"A run that stopped without releasing it left this; the next run takes it over."):null),h("p",{class:"cap"},"At most one apply run applies at a time. Clearing a stuck lease is done only from the command line (see the troubleshooting guide); this page cannot clear it."),srcNote(rsS?"/api/summary → run_state.lease":"/api/status → run_state.lease")))};
+P.mail=async()=>{const[mh,nt,ev]=await Promise.all([api("/api/mail/health"),api("/api/notifications"),api("/api/mail/events?limit=50")]);
+  const rep=nt.error?[]:(nt.items||[]).filter(n=>n.category==="employer_reply");
+  const ackB=n=>h("button",{class:"btn",type:"button","aria-label":"Acknowledge "+n.title,onclick:async()=>{const r=await post("/api/notifications/ack",{id:n.id});toast(r.error?"Not acknowledged: "+r.error:"Acknowledged.");render()}},"Acknowledge");
+  return h("div",{class:"stack"},h("h1",{},"Gmail & Replies"),h("p",{},"JobAI only reads the application mailbox. It never sends, replies or deletes mail."),
+   h("div",{class:"card"},h("h3",{},"Gmail connection"),mh.error?NA("Gmail connection health (/api/mail/health)",mh):h("ul",{class:"plain"},h("li",{},"Connection: ",mh.connected?badge("connected","ok"):badge("not connected","bad"),mh.code?h("span",{class:"src"}," ",mh.code):null),
+     h("li",{},"Reason: ",dash(mh.reason)),h("li",{},"Token source: ",dash(mh.source)),h("li",{},"Checked: ",when(mh.checked_at)),h("li",{},"Last sync: ",when(mh.last_sync_at)),mh.action?h("li",{},"What to do: ",h("strong",{},mh.action)):null),srcNote("/api/mail/health")),
+   h("div",{class:"card"},h("h3",{},"Interviews and offers ",nt.error?null:badge(String(rep.length),rep.length?"warn":"")),nt.error?NA("Notifications (/api/notifications)",nt):table([["Kind",n=>badge(dash(n.kind),n.kind==="offer"?"ok":"info")],["Company",n=>dash(n.company)],["Received",n=>when(n.received_at)],["What",n=>dash(n.title)],["Next",n=>dash(n.detail)],["",n=>ackB(n)]],rep,"No interview invitation or offer is waiting."),srcNote("/api/notifications → items (employer_reply)")),
+   h("div",{class:"card"},h("h3",{},"Recent mail matched to applications"),ev.error?NA("Mail events (/api/mail/events)",ev):table([["Received",e=>when(e.received_at)],["Company",e=>dash(e.company)],["Kind",e=>badge(dash(e.kind))],["Matched to an application",e=>e.matched?"yes":"no"]],ev.items||[],"No mail recorded yet."),h("p",{class:"cap"},"Subjects and message bodies are never shown or stored here."),srcNote("/api/mail/events")))};
+async function render(){const key=(location.hash||"#overview").slice(1);const page=P[key]?key:"overview";$("#nav").replaceChildren(...PAGES.map(([k,t])=>h("a",{href:"#"+k,"aria-current":k===page?"page":null},t,k==="action"&&HEALTH&&HEALTH.actions&&HEALTH.actions.length?badge(String(HEALTH.actions.length),"warn"):null)));
+  const m=$("#main");m.replaceChildren(h("div",{class:"loading",role:"status"},"Loading"));try{m.replaceChildren(await P[page]())}catch(e){m.replaceChildren(h("div",{class:"error",role:"alert"},"This page could not be shown: "+e.message))}
+  document.title="JobAI · "+(PAGES.find(p=>p[0]===page)||[0,"Overview"])[1]}
+$("#theme").addEventListener("click",()=>{const r=document.documentElement,cur=r.dataset.theme;const nx=cur==="dark"?"light":"dark";r.dataset.theme=nx;try{localStorage.setItem("theme",nx)}catch(e){}});
+try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+window.addEventListener("hashchange",()=>{render();$("#main").focus()});
+(async()=>{await refreshStatus();await render();setInterval(async()=>{await refreshStatus()},60000)})();
+</script>
+</body>
+</html>

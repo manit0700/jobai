@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Sprint Control</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14171c;--mute:#5d6673;--line:#e3e6ea;--acc:#2563eb;--ok:#16a34a;--warn:#d97706;--bad:#dc2626;--chip:#eef1f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--card:#171a20;--ink:#e8eaed;--mute:#98a1ad;--line:#262a32;--acc:#60a5fa;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#20242c}}
+:root[data-theme=dark]{--bg:#0f1115;--card:#171a20;--ink:#e8eaed;--mute:#98a1ad;--line:#262a32;--acc:#60a5fa;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#20242c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:16px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-size:20px;margin:0}h2{font-size:13px;margin:0 0 10px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+nav a{margin-right:14px;color:var(--mute);text-decoration:none;font-weight:600}nav a.on{color:var(--ink);border-bottom:2px solid var(--acc);padding-bottom:3px}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.grid{display:grid;gap:12px;margin-bottom:12px}.two{grid-template-columns:1fr 1fr}@media(max-width:860px){.two{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.chip{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:12px}.chip b{font-variant-numeric:tabular-nums}
+.chip.critical,.chip.failing{color:var(--bad)}.chip.warning,.chip.stale,.chip.empty{color:var(--warn)}.chip.ok{color:var(--ok)}
+.row{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.row:last-child{border:0}
+.row .t{color:var(--mute);font-size:11px;margin-right:6px}.mute{color:var(--mute)}.small{font-size:12px}
+.att{padding:8px 12px;border-left:3px solid var(--line);margin-bottom:6px;background:var(--card);border-radius:0 8px 8px 0}
+.att.critical{border-color:var(--bad)}.att.warning{border-color:var(--warn)}.att.info{border-color:var(--acc)}
+.att.clear{border-color:var(--ok)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Job Sprint</h1><div class="mute small" id="sub">Control center · read-only</div></div>
+  <nav><a href="/">Dashboard</a><a href="/agents">Agents</a><a class="on" href="/control">Control</a><a href="/handoff">Hand-off</a></nav>
+  <button id="theme" title="Toggle theme">◐</button>
+</header>
+<div id="attention"></div>
+<div class="grid two">
+  <div class="card"><h2>Alerts</h2><div id="alerts"></div></div>
+  <div class="card"><h2>Refused moves</h2><div id="refused"></div></div>
+</div>
+<div class="grid two">
+  <div class="card"><h2>Source health</h2><div id="sources"></div></div>
+  <div class="card"><h2>Listings</h2><div id="listings"></div></div>
+</div>
+<div class="grid two">
+  <div class="card"><h2>Eligibility</h2><div id="elig"></div></div>
+  <div class="card"><h2>Submission evidence</h2><div id="evid"></div></div>
+</div>
+<div class="card"><h2>Resume versions</h2><div id="resumes"></div></div>
+<div class="grid two" style="margin-top:12px">
+  <div class="card"><h2>What gets replies</h2><div id="opt"></div></div>
+  <div class="card"><h2>Suggestions and thresholds</h2><div id="props"></div></div>
+</div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const h=(t,a,...c)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(a||{})){if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v)}for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e};
+const api=async p=>{const r=await fetch(p);if(r.status===401){location='/login';return}return r.json()};
+const ago=t=>{if(!t)return 'never';const s=(Date.now()-new Date(t))/1000;return s<90?'just now':s<3600?Math.round(s/60)+' min ago':s<86400?Math.round(s/3600)+' h ago':Math.round(s/86400)+' d ago'};
+const chips=(o,cls)=>h('div',{class:'chips'},...Object.entries(o||{}).map(([k,v])=>h('span',{class:'chip '+(cls?cls(k):'')},h('b',{},v),' '+String(k).replace(/_/g,' '))));
+const none=t=>h('div',{class:'mute small'},t);
+const jobRow=(j,more)=>h('div',{class:'row'},h('b',{},j.company),' · '+j.title,h('div',{class:'mute small'},more));
+function render(d){
+ const A=d.alerts,S=d.sources,L=d.listings,E=d.eligibility,V=d.evidence;
+ $('#sub').textContent='Control center · read-only · updated '+ago(d.generated_at)+' · '+(d.access.open?'OPEN to anyone with the address':'login required');
+ $('#attention').replaceChildren(...(d.attention.length?d.attention.map(a=>h('div',{class:'att '+a.level},a.text)):[h('div',{class:'att clear'},'Nothing needs you right now.')]));
+ $('#alerts').replaceChildren(chips(A.by_severity,k=>k),...(A.items.length?A.items.slice(0,12).map(a=>h('div',{class:'row'},h('span',{class:'t'},ago(a.ts)),h('span',{class:'chip '+a.severity},a.code),' '+a.text,a.company?h('div',{class:'mute small'},a.company+' · '+a.title):null)):[none('No alerts.')]));
+ $('#refused').replaceChildren(...(A.refused.length?A.refused.map(a=>h('div',{class:'row'},h('span',{class:'t'},ago(a.ts)),a.text,a.company?h('div',{class:'mute small'},a.company+' · '+a.title):null)):[none('No move has been refused. A refused move is a change the audit trail would not allow, such as going backwards after a submission.')]));
+ $('#sources').replaceChildren(chips(S.by_status,k=>k),...(S.items.length?S.items.map(s=>h('div',{class:'row'},h('span',{class:'chip '+s.status},s.status),' '+s.name,
+   h('div',{class:'mute small'},`last run ${ago(s.last_run)} · last success ${ago(s.last_ok_at)} · ${s.last_count} postings`+(s.boards_failed?` · ${s.boards_failed} boards failed`:'')+(s.consecutive_failures?` · ${s.consecutive_failures} failures in a row`:'')),
+   s.last_error?h('div',{class:'small',style:'color:var(--bad)'},s.last_error):null)):[none('No source has reported yet. Health appears after the first sourcing run.')]));
+ $('#listings').replaceChildren(h('div',{class:'chips'},h('span',{class:'chip'},h('b',{},L.jobs),' stored'),h('span',{class:'chip'},h('b',{},L.gone),' taken down'),h('span',{class:'chip'},h('b',{},L.gone_in_queue),' taken down, still queued'),h('span',{class:'chip'},h('b',{},L.legacy),' from before provenance')),
+   chips(Object.fromEntries(Object.entries(L.gaps).map(([k,v])=>['missing '+k,v])),()=>'warning'),...(L.items.length?L.items.map(j=>jobRow(j,`${j.status} · gone ${ago(j.gone_at)}`)):[none('No queued job has been taken down.')]),
+   h('div',{class:'small mute',style:'margin-top:8px'},'Where jobs come from: '+Object.entries(L.by_source).map(([k,v])=>k+' '+v).join(' · ')));
+ $('#elig').replaceChildren(chips(E.by_state,k=>k==='needs_review'?'warning':k==='ineligible'?'':'ok'),
+   h('div',{class:'small',style:'font-weight:600;margin:6px 0'},`Waiting for your decision (${E.review_total})`),...(E.review.length?E.review.map(j=>jobRow(j,j.reason)):[none('None.')]),
+   h('div',{class:'small',style:'font-weight:600;margin:10px 0 4px'},'Most common reasons for skipping'),...(E.top_skip_reasons.length?E.top_skip_reasons.map(([r,n])=>h('div',{class:'row'},`${r} `,h('span',{class:'mute'},'· '+n))):[none('None.')]));
+ $('#evid').replaceChildren(h('div',{class:'small mute',style:'margin-bottom:6px'},`${V.submitted} submitted. Applied counts only with evidence: the page, an email, or your own mark.`),chips(V.by_evidence,k=>k==='none'?'critical':'ok'),
+   h('div',{class:'small',style:'font-weight:600;margin:6px 0'},`Applied with no evidence (${V.unverified})`),...(V.unverified_items.length?V.unverified_items.map(j=>jobRow(j,'applied '+ago(j.applied_at))):[none('None.')]),
+   h('div',{class:'small',style:'font-weight:600;margin:10px 0 4px'},`Submit was pressed, outcome unknown (${V.uncertain})`),...(V.uncertain_items.length?V.uncertain_items.map(j=>jobRow(j,j.state.replace(/_/g,' ').toLowerCase()+' · since '+ago(j.since))):[none('None.')]),
+   h('div',{class:'small',style:'font-weight:600;margin:10px 0 4px'},`Stopped before Submit, waiting for you (${V.waiting}); nothing was sent`),...(V.waiting_items.length?V.waiting_items.map(j=>jobRow(j,j.state.replace(/_/g,' ').toLowerCase()+' · since '+ago(j.since))):[none('None.')]));
+ const R=d.resumes;
+ $('#resumes').replaceChildren(chips(R.by_version,k=>k==='current'?'ok':'warning'),h('div',{class:'small mute'},'Bank fingerprint '+R.bank+'. "older bank" resumes were built before the last approved change to the resume bank.'));
+ const O=d.optimization,C=O.cohort,pct=x=>x==null?'n/a':Math.round(x*100)+'%';
+ $('#opt').replaceChildren(h('div',{class:'small mute',style:'margin-bottom:6px'},`${O.verified} submitted applications have evidence; ${O.unverified} have none and are left out; ${O.too_recent} are under ${O.wait_days} days old and not judged yet. A group is compared only at ${O.min_n} or more.`),
+   h('div',{class:'chips'},h('span',{class:'chip'},h('b',{},C.n),' judged'),h('span',{class:'chip'},h('b',{},pct(C.reply_rate)),' replied'),h('span',{class:'chip'},h('b',{},pct(C.interview_rate)),' interviews')),
+   ...(C.n<O.min_n?[none(`Not enough yet to say what works (${C.n} of ${O.min_n}).`)]:Object.entries(O.groups).map(([dim,by])=>h('div',{class:'row'},h('b',{},dim),
+     h('div',{class:'small'},Object.entries(by).map(([k,g])=>`${k}: ${g.n<O.min_n?'too few ('+g.n+')':pct(g.reply_rate)+' of '+g.n}`).join(' · '))))));
+ const T=O.thresholds;
+ $('#props').replaceChildren(...(O.proposals.length?O.proposals.map(p=>h('div',{class:'row'},h('span',{class:'chip '+(p.kind==='threshold'?'warning':'')},p.kind),' '+p.text,h('div',{class:'mute small'},'id '+p.id+' · to record your decision: optimize accept|reject '+p.id))):[none('No suggestions. Nothing is changed by the system; every threshold change is yours.')]),
+   h('div',{class:'small',style:'font-weight:600;margin:10px 0 4px'},'Thresholds in force'),...T.items.map(t=>h('div',{class:'row'},t.name.replace(/_/g,' ')+': ',h('b',{},t.now),t.changed?h('span',{class:'chip warning',style:'margin-left:6px'},'default '+t.default):h('span',{class:'mute small'},' (default)'))));
+}
+async function load(){const d=await api('/api/control');if(d)render(d)}
+$('#theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=(r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches))?'light':'dark'};
+load();setInterval(load,20000);
+</script>
+</body>
+</html>

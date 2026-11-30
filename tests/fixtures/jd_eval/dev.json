@@ -1,0 +1,1237 @@
+{
+ "about": "Fictional job postings, written for this project and modeled on the structure of real public postings, with independent requirement labels, used to measure the posting extractor. No real company's text and no applicant data.",
+ "postings": [
+  {
+   "id": "dev-01",
+   "company": "Quillmoor Services",
+   "title": "(2027 Talent Pool) Software Engineer, AI/ML Platform",
+   "description": "QUILLMOOR SERVICES MAKES IT EASY TO PLAN THE DAYS PEOPLE REMEMBER.\n\nQuillmoor Services is a planning app for life\u2019s big gatherings: weddings, milestone birthdays, reunions and memorials. A host describes the event they have in mind, and we suggest a budget, a timeline and a short list of vetted caterers, photographers, florists and venues nearby. More than 40,000 independent vendors run part of their business through Quillmoor, and hosts in all fifty states use it to book them. If you want your work to show up on someone\u2019s best day, come build it with us.\n\n\nABOUT THE ML PLATFORM GROUP\n\nModels shape almost every part of Quillmoor, including search, recommendations, vendor matching, quote pricing, review moderation, fraud detection and generated event plans. The ML Platform group owns the shared systems underneath all of them, so product teams can launch a new model without rebuilding the plumbing every time. We keep those systems quick, dependable and consistent from one team to the next. Our engineers write about some of this work at https://engineering.quillmoor.example/.\n\n\nTHE OPPORTUNITY\n\nYou will join the ML Platform group as a Software Engineer and pair with product and infrastructure engineers to extend the platform behind every AI feature at Quillmoor. You will help decide how teams build, launch and grow AI-backed products in production, and your work will reach the hosts and vendors who open the app every day.\n\n\nWHAT YOU'LL DO \n\n - Grow the shared AI platform so that any team can build, operate and expand AI-backed features across Quillmoor.\n\n - Help design, build and roll out scalable tools for our applied scientists, including the systems that train and serve classic ML models, feature and data workflows, job orchestration, CI/CD, deployment, and tooling for evaluation.\n\n - Work at every layer, from backend services and compute infrastructure to the connectors that tie in AI models and tools.\n\n - Join senior engineers in trialling new frameworks and tooling for AI infrastructure that might let product teams move faster.\n\n - Carry projects all the way to launch, keeping an eye on business impact and on numbers you can measure.\n\n - Untangle hard technical problems and keep current with a field that changes from one month to the next.\n\n\nTO DO WELL HERE, YOU SHOULD ARRIVE WITH\n\n - A minimum of 2 years writing software professionally.\n\n - A firm grounding in software design, data structures and algorithms.\n\n - Fluency in at least one mainstream programming language and comfort switching between several. Most of our services are written in Go and Python.\n\n - Hands-on experience with relational or NoSQL databases, for example Postgres or DynamoDB.\n\n - A habit of using AI coding tools in everyday work, plus the judgment to check, question and improve the code they produce.\n\n - Ease with fast-moving work and a fair amount of ambiguity, including picking up unfamiliar technologies whenever a project calls for them.\n\n - A bias to action: you learn what you need quickly and make clear moves to keep work going when the path is unclear.\n\n\nEXPECTED BASE SALARY BAND\n\n - For candidates based in Alberta and Nova Scotia, the expected base salary band for this role is currently $118,000 - $152,000. \n   \n   \n   \n   Note: Quillmoor may use automated tools to help sort applications. People on our recruiting team review candidates and make every hiring decision.\n\nThe final offer depends on several things, such as the level we calibrate for the role, your qualifications, your skills and how they fit what the team needs.\n\nQuillmoor welcomes people of every background and is an equal opportunity workplace. Employment decisions here never depend on race, religion, color, sex, pregnancy, age, national origin or ancestry, sexual orientation, gender expression or identity, marital status, citizenship, disability status, genetic information, military or veteran status, or any other trait protected by local, state, provincial or federal law. In line with applicable law, we also consider qualified candidates who have arrest or conviction records.\n\nIf you need an accommodation for a disability or medical condition at any point while you apply or interview, write to placeholder@example.com and we will work it out with you.\n\nOur Applicant Privacy Notice explains what personal information Quillmoor gathers from job applicants, why, and who we pass it to. Read it at https://quillmoor.example/applicant-privacy.\n\nPeople sometimes pretend to be Quillmoor recruiters. We will never ask you to pay a fee, share bank details, or send your SSN while you interview with us. Our guide to spotting fake recruiters is at https://careers.quillmoor.example/fake-recruiters"
+  },
+  {
+   "id": "dev-02",
+   "company": "Brindlecast Games",
+   "title": "ML Infrastructure Engineer ",
+   "description": "About Brindlecast \n Brindlecast Games makes free-to-play puzzle and strategy titles and runs the live-operations platform that keeps them going: in-game offers, seasonal events and the auction service that decides which sponsored rewards a player sees. For more about Brindlecast, see: www.brindlecast.example .\n Our studios sit on four continents, and we want the people building our games to be as varied as the people who play them. We look for colleagues who are excellent at their craft and who also make the people around them better. \n A Typical Week \n On the platform infrastructure team, you'll take on hard engineering problems, such as replacing aging core services and bringing in modern infrastructure wherever it pays off. The team operates a globally distributed, high availability, high-performance set of services that other teams build new products on, and each new system that plugs in makes the whole platform stronger. \n We keep the infrastructure under our real-time offer bidding service scalable, low latency and high throughput. You'll see the full lifecycle of how our models reach players, from training to serving to tuning and everything between. \n Where You'll Make a Difference \n Design, build, and run large-scale distributed systems \n Partner with engineering teams across the studio on a broad mix of technical problems \n Work side by side with our applied research group and backend engineers to shape what we build next \n Help teammates grow and set a high bar \n Make our online models respond faster \n Streamline the path models take from training to production \n Who You Are \n Hold at least a bachelor's or master's (BS/MS) in Computer Science and have 0-2 years in industry \n Have deep knowledge of computer science fundamentals such as data structures, algorithms, and coding \n Hands-on time with Golang, C++ or Python would be a plus \n Have started and maintained projects on your own \n Brindlecast offers a competitive total rewards package tied to both individual and studio results. Pay depends on several things, including where you live and the knowledge, skills and background you bring. Depending on the role, the package can include equity or other incentive pay along with medical, dental, vision and other benefits.\n Additional Pay: Equity eligible\n Health Coverage: Medical, Vision, Dental, Disability, Life\n Retirement: 401(k) plan with company match\n Time Off: Flexible vacation\n Holidays: 11 paid holidays a year\n Sick Time: 72 hours a year\n How to Apply: Online application\n Posting Window: We expect to stop taking applications about 30 days after this posting goes live.\n Questions about this posting can be sent to placeholder@example.com.\n WA Base Pay Range $135,000 &mdash; $235,000 USD Brindlecast is an equal opportunity employer that values a wide range of backgrounds. Hiring decisions do not take into account an applicant's religion, race, sex, color, national origin, sexual orientation, gender identity, disability or veteran status, or any other characteristic protected by law. Learn about your rights under EEO law&nbsp; here . \n &nbsp; \n If a disability makes any step of applying or interviewing harder, email placeholder@example.com and we will arrange a reasonable accommodation. \n &nbsp; \n Applicants with a criminal record are considered on their merits, as applicable law requires.&nbsp; Applying in Washington? Read more&nbsp; here . \n &nbsp; \n Some screening steps may be assisted by software that uses artificial intelligence (AI) to sort applications so we can review them quickly and fairly. A person makes every hiring decision. \n See our&nbsp; Applicant Privacy Notice for how Brindlecast handles your personal information.&nbsp; \n &nbsp; \n &nbsp; \n &nbsp; \n &nbsp; \n &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;"
+  },
+  {
+   "id": "dev-03",
+   "company": "Tallowmere AI",
+   "title": "Applied AI Engineer Early Career",
+   "description": "ABOUT US\n\nWe think every serious company should be able to train models of its own.\nTallowmere AI is a small, well-funded startup building the toolkit that makes that possible. We want to cut the money, time and specialist headcount it takes to build a proprietary model, and to make each new model cheaper and quicker to produce than the one before it.\n\nWe are backed by investors who focus on AI and advised by researchers who have built large models themselves, and we are hiring a handful of standout new graduates who want to work on deep, foundational AI systems problems and own real pieces of them from the first week.\n\n\n\n\nABOUT THE ROLE\n\nFrom day one you sit on the technical staff with full standing. You'll carry real AI problems from start to finish rather than one sliver of them, and work next to the founders wherever the need is greatest: backend services, SDKs, APIs, developer tools, distributed systems, RL environments, post-training, or the speed of training and inference.\n\n\n\nWe ship quickly, hand capable engineers serious responsibility early, and like it when good work turns into papers, open-source releases, and systems customers run in production.\n\n\n\nThe role is built for exceptional early-career engineers who are finishing, or have just finished, a degree (bachelor\u2019s or master\u2019s), or who can show the same ability through what they have made. We weigh raw technical strength, initiative and how fast you learn above where you studied. That might show up as research, OSS, ambitious side projects, internships, contests, startup work, or products real people use.\n\n\n\nIf you have deeper research experience, for example an AI PhD, our early-career Research Scientist opening (https://jobs.tallowmere.example/research-scientist-early-career) may suit you better.\n\n\n\n\nWHAT YOU'LL DO\n\n - Take applied AI work from a rough problem statement through prototypes, evaluation, launch and repeated rounds of improvement.\n\n - Build agentic products and internal systems, including agent harnesses, tool use, long-running workflows, memory, and multi-step plans.\n\n - Use careful prompt, context, and loop engineering so models behave more reliably, do more, and waste less on real tasks.\n\n - Keep up with new models, papers, and AI-native developer tools; try what looks useful fast and fold new capabilities into the product.\n\n - Build evaluations, datasets, and feedback loops that show how models and agents perform, explain where they fail, and steer the next round.\n\n - Move to wherever the hardest problem sits in the stack, from model APIs and inference through developer tooling and backend services to the features users touch.\n\n - Lean hard on AI coding and development tools while keeping your own technical judgment and code quality high.\n\n\n\n\nWHY TALLOWMERE\n\nTackle open AI problems in continual learning for specialised domains, agentic RL infra, inference, and model training.\n\nBuild systems that carry research into production \u2014 covering new training recipes, post-training methods, and infrastructure built for very large workloads.\n\nShare your work openly, with room to pursue work strong enough for top AI venues and to release open-source projects the wider community actually uses, along with the papers and contrib\nutions that come out of them.\n\nReal resources to build with: solid funding, a large pool of GPUs, and competitive pay.\n\nLearn alongside founders who have trained very large models and run AI infrastructure at frontier scale, while growing your own research taste and technical leadership.\n\nOwn important problems from the start. On a small, deeply technical team you get unusual scope, freedom to explore, and a direct say in both the product and the technical roadmap.\n\nMove quickly and own the whole problem, not a tiny piece of it. Work with the founders directly, make technical calls fast, and carry an idea from a paper to production without layers of sign-off.\n\nWe sponsor H-1B visas, and OPT/CPT candidates are welcome.\n\n\n\n\nYOU'LL LIKELY DO WELL HERE IF YOU HAVE\n\n - A degree in CS, math, engineering, or a nearby subject (bachelor\u2019s or master\u2019s) \u2014 or equivalent ability you can show through your work. Usually 0\u20132 years working full time.\n\n - Strong coding skills and solid CS fundamentals, shown through projects, research, internships, contests, or things you have shipped.\n\n - A history of learning fast, acting on your own initiative, and shipping ambitious work with little structure around you.\n\n - Real curiosity about where AI is heading & a habit of continuous learning \u2014 you follow new models, papers, tools, and uses, and you enjoy trying what just became possible.\n\n - Grit and humility, plus readiness to work hard on whatever matters most, even when it sits outside what you already know.\n\n - Clear communication and comfort on a fast, low-ego team.\n\n\n\n\nBIG PLUSES\n\n - Substantial OSS contributions, or systems you built on your own that other people use.\n\n - Hands-on time with GPUs, distributed systems, ML/LLMs, databases, compilers, networking, or performance work.\n\n - Standout results in contests, research, startup work, or technical internships.\n\n - A habit of getting from idea to working system fast, then measuring and improving it.\n\n\nLocation, visa sponsorship & perks\n\n - Hybrid in Portland: in the office at least 4 days/week.\n\n - Visas: we sponsor H-1B and support OPT/CPT, and we pay for immigration counsel.\n\n - Food & perks: Lunch, dinner, snacks, and drinks on us.\n\nA word on qualifications. We care more about exceptional ability than about ticking every keyword. If the work sounds exciting and you can demonstrate real technical strength, fast learning, or ownership, please apply.\n\n\n\n\nEQUAL OPPORTUNITY\n\nTallowmere AI is an equal opportunity employer. Hiring decisions do not depend on anyone's religion, race, color, sex, gender identity or expression, sexual orientation, age, national origin, veteran status, disability, genetic information, or any trait protected under applicable law. Candidates who need an accommodation at any stage of hiring can ask for one and we will provide it.\n\n"
+  },
+  {
+   "id": "dev-04",
+   "company": "Fernhollow Research",
+   "title": "AI Researcher New Grad",
+   "description": "Who we are \n Fernhollow Research builds the machines that will run the farms of the next fifty years.\n Software has rewired offices, shops and media, yet the fields and orchards that feed everyone still depend on long hours, thin margins and equipment that has barely changed in a generation. We want to fix that.\n Fernhollow designs autonomous field vehicles for orchards, vineyards and row crops: machines that scout, spray, prune and haul on their own, day and night. Our vehicles sense the ground and canopy around them, predict how the scene will change, and act on it with care, so growers can farm more land with fewer wasted inputs.\n Getting there takes more than clever robots. It takes tight work across mechanical design, embedded software, AI, field operations, manufacturing and the growers themselves. We do not stop at demos on a test plot. Our machines work real harvests, we run them ourselves, we study every hour they spend in the field, and we keep improving them until they hold up season after season.\n The team includes roboticists, agronomists, engineers and operators. We think some of the most important technology companies of the coming decades will be the ones that change physical work, not just screens.\n If you want hard problems whose results you can stand in the middle of, come talk to the team.\n About the Role \n Fernhollow is hiring a new-graduate PhD into a full-time AI Researcher role on the founding research group, to connect leading-edge AI research to the physical control of our autonomous field vehicles. You will set the direction for core research across Action models, World Models and Perception, and you will turn promising new ideas into scalable systems that run on real machines in real fields, shaping how our vehicles see, imagine, and move through messy outdoor environments.\n What you'll do \n Follow the wider AI research community closely, spot the most promising ideas, prototype them, and carry the best ones onto our vehicles.\n Build and ship multimodal models trained end to end to turn live camera perception and high-level task goals into steering, speed and implement control.\n Invent and refine reinforcement learning and distillation methods for path and trajectory planning between tree rows.\n Turn raw drive logs from many sensors into interactive world models, so the team can replay a pass through the orchard and ask what the vehicle would have seen on a different path.\n Make sure our core autonomy models carry over to new farms, new crops and the rare situations that only show up once a season.\n Work with the validation, systems and field engineering teams to benchmark models in simulation and on real vehicles, catch regressions early, and remove the performance bottlenecks that limit the whole system.\n What we hope you bring \n Education: A PhD (awarded, or expected before this academic year ends) in Robotics, AI, EECS, Computer Science, or a closely allied field.\n Research Track Record: A publication record that includes first-author or accepted papers at leading AI or robotics venues (for example CoRL, ICRA, RSS, CVPR, ECCV, ICCV, ICML, ICLR, NeurIPS).\n Research Areas: Your doctoral work centered on one or more of:\n Diffusion Models, Video Generation, or Generative World Models\n Embodied AI or Vision-Language-Action (VLA) models\n Sequential decision-making, trajectory optimization, or Reinforcement Learning (RL)\n Multimodal Transformer architectures at large scale for spatio-temporal data or robotics\n Frameworks: Advanced, hands-on proficiency in JAX or PyTorch, including fine-tuning large foundation models and distributed scaling of training jobs.\n Code: Production-grade proficiency in Python, plus enough C++ to integrate fast components on the vehicle.\n Preferred qualifications \n Earlier research or an industry internship in off-road autonomy, spatial AI, or field and mobile robotics.\n Practical work fusing multi-modal sensor data from Radar, LiDAR and camera rigs.\n Familiarity with multi-task learning, spatial tokenization schemes, 3D occupancy forecasting, or Bird\u2019s-Eye-View (BEV) representations.\n Experience running large-scale distributed training on TPU/GPU clusters with tools like PyTorch FSDP, Ray, Megatron-LM, or DeepSpeed.\n Why join us \n Fernhollow takes on one of the biggest open problems of our time: bringing dependable automation to the physical work that feeds people. We try to learn things nobody knows yet and turn them into tools growers rely on, which means building what does not exist and accepting that a lot of it will be hard. That ambition is held together by a shared purpose and by a team that sees things through. Our work only counts if it helps the people who use it, so we invest in their trust and in each other, and we try to make this a place where you can do the best work of your career.\n Other things to know \n You will work from our Fresno field campus or our Sacramento office. Fernhollow keeps changing: we revisit how we farm, what we build and how we work all the time. We do our best thinking in person, so every office-based team works on site Monday through Friday.\n Base pay for this position: $185,000 per year. \n Final pay is set individually and depends on your background, skills and qualifications.\n Base pay is only part of total rewards. You may also receive equity and an annual bonus tied to performance.\n Benefits at a Glance (full-time US employees): \n Medical, vision, and dental coverage with a choice of plans, some HSA-eligible.\n Company-funded coverage for life and for short- and long-term disability.\n Optional accident, critical illness, and hospital indemnity cover.\n Extra life insurance you can buy for yourself, a spouse, or children.\n Pet insurance at a discount.\n 401(k).\n HSA\n FSAs for health care, dependent care, and commuting\n Time away from work:\n Flexible vacation\n 9 company holidays\n Sick days\n Bereavement leave\n Parental leave\n The company may change these benefits at its discretion.\nFernhollow reviews applications on a rolling basis.\n Want to help build the farms of the future with us? \n #LI-Onsite"
+  },
+  {
+   "id": "dev-05",
+   "company": "Grovemarket Retail",
+   "title": "Front End Engineer - Store Workforce Tools - Shift Exchange",
+   "description": "Help us build the tools that let Grovemarket Retail's store associates, shift leads and managers shape their own careers. Grovemarket runs more than 1,100 grocery and home goods stores, and the Store Workforce Tools (SWT) team builds the products our people use to pick up extra shifts, swap hours with a colleague, train for a new role and move between stores. We believe customers get great service when the people serving them have real control over their work. The apps we build let an associate earn more, try a different department, learn new skills and grow into a bigger job without leaving the company. Your code will change how hundreds of thousands of people plan their weeks and their careers. We want a self-starter who communicates clearly and ships solid work quickly in a busy environment.\n\nMain responsibilities\n- Use current technologies to solve hard problems for a very large workforce\n- Deliver products that hold up under heavy volume and handle the detail of varied store workflows and state-by-state labor rules.\n- Automate staffing workflows end to end in a full stack, largely server-less setup built on established and newer AWS services and other tools, so that the experience feels effortless for associates.\n- Take on the hard problem of growing these services to support hundreds of thousands of associates across the country in real time\n- Bring new ideas, question how things have always been done, and try better approaches.\n- Deliver against project plans and the commitments you make.\n- Work through difficult business and technical problems by digging into details, gathering data to make sound decisions, and using good judgement when the data is incomplete.\n- Gather requirements with partner teams across functions, then design, build, ship and operate the result across our delivery pipelines.\n- Lead efforts spanning several teams to build on AWS cloud infrastructure, and help set good engineering practice for how we ship software.\n- Write and design code, set up CI/CD pipelines and test automation, and build dashboards for monitoring the health of our systems and data pipelines.\n- Coach and mentor newer and junior teammates.\n- Drive engineering quality efforts across the organization\n\nIn a typical week\nAs a Front End Engineer on SWT, you will build and test business systems used by more than 200,000 store associates. You'll shape products, debug tricky systems, and work across teams to ship fast software. You'll also build flexible, high-throughput, low-latency solutions and connect them to the other internal systems that run our stores.\n\nAbout the team\nStore Workforce Tools is a cross-discipline group whose goal is to give every Grovemarket associate the best people-first technology for planning their work and growth. We build the products that decide how open shifts are offered, how training is assigned and how internal moves happen, and we try to make each of those fair and easy to understand for the associate. We do this by combining product management, program management, design and user research. Our products run in every store (mostly on AWS), and we cover the whole journey, from the first time an associate opens a shift offer to the day they start a new role. We value people-first solutions and an open exchange of ideas. We hold firm on where we want our products to go and stay flexible about how we get there.\n- 2+ years of professional (non-internship) experience building front end, mobile or web software with JavaScript, HTML and CSS\n- 1+ years of experience applying computer science fundamentals such as complexity analysis, problem solving, algorithm design, data structures and object-oriented design\n- Experience building with JavaScript frameworks like angular or react\n- 1+ years working in an agile software development process\n- Experience with everyday front-end technologies including TypeScript, JS, CSS, HTML and Node\n\nGrovemarket Retail is an equal opportunity employer. We do not make employment decisions based on disability, protected veteran status, or any other status protected by law.\n\nWe want everyone to be able to do their best work here. Anyone who needs an accommodation or adjustment because of a disability, whether while applying, interviewing or onboarding, can find details at https://careers.grovemarket.example/accommodations . If your state is not listed, please contact your recruiter.\n\n You'll find the base pay range for this job at the bottom of this posting. Offers may also include a sign-on bonus and RSUs (restricted stock). Pay is set based on experience, qualifications and location. Our benefits cover medical, vision, dental and prescription plans, life and AD&D insurance (with optional extra coverage), an employee assistance program, mental health support, a nurse advice line, FSAs, and adoption and fertility help, along with a matched 401(k), paid vacation and parental leave. Details: https://careers.grovemarket.example/benefits .\n\n\nUSA, OH, Columbus - 121,500.00 - 164,300.00 USD annually"
+  },
+  {
+   "id": "dev-06",
+   "company": "Pellucid Pay",
+   "title": "Software Engineer I - Fullstack - Merchant Search",
+   "description": "At Pellucid Pay, we build a checkout and rewards wallet that shows people exactly what they will pay before they pay it: no fine print, no surprise fees, and no trade-offs on the things they care about.\n Shoppers now start most purchases with a search, whether in a search engine, a social video app, or a rival wallet. As we open a new sponsored listings business and turn our merchant directory into a place people actually like to browse, better search is one of the most valuable things we can build, both for shoppers deciding where to buy and for merchants deciding where to spend.\n What You'll Do \n With help from your teammates, you will take on pieces of work that move the team's projects and goals forward.\n You will keep teammates and partners in the loop, working openly and proactively, and raise the risks and trade-offs you see early.\n You will balance moving quickly with doing things well, so we reach our business goals without putting our systems at risk of outages.\n You will help build a sense of community on the team by taking part in learning and growth activities.\n What We Value in Candidates\n You've used Javascript/Typescript in a job or internship.\n You've designed, built, and shipped backend systems at scale during a job or internship, working in Python or Kotlin.\n You can take a plain business problem and turn it into a working solution that spans several software components, with code that is readable, extensible and well tested.\n You find your way around a large code base comfortably, can debug code you didn't write, and give useful feedback to other engineers in code reviews.\n You own your own growth and ask for feedback from your manager, teammates and partners without waiting to be asked.\n You communicate clearly in speech and in writing, which helps you work well with engineers in several time zones.\n For this role you need a relevant Bachelor\u2019s degree or equivalent hands-on experience.\n &nbsp;\n Base Pay Band - K\n Equity Band - 4\nNew Pellucid Pay employees usually start near the bottom of the pay range. We keep our pay structure simple and open; where you land depends on your location, your experience and the skills the job needs.\nTotal compensation goes beyond base pay and can include equity, monthly allowances for health, wellness and home office costs, and benefits (including fully covered medical, dental and vision plans for you and your family.)\n Base pay range, MA / NJ / NY / WA / CA: $125,000 - $172,000 per year\n Base pay range, other U.S. states: $110,000 - $158,000 per year\n#LI-Remote\n Work from (almost) anywhere \n Pellucid Pay was built remote-first, and nearly every role works from anywhere in your country of employment. A few roles call for occasional time in one of our offices, and a small number are office-based because of what the work involves. Every new hire is invited to an in-person onboarding week.\n Benefits built around you \n Our benefits are meant to be generous, clear and flexible. Some highlights:\n Fully paid health coverage: We pay 100% of premiums for you and your dependents.\n Monthly allowances: Money each month for your home office setup, plus health and wellness options you choose.\n Real time off: Flexible time off and a generous holiday calendar so you can rest when you need it.\n Share in what you build: Buy Pellucid Pay shares at a discount through our ESPP.\n We want our interview process to work for everyone; if a disability means you need an accommodation, just ask.\n Roles in Los Angeles or San Francisco: as local law requires, we consider qualified candidates who have arrest or conviction records.\n By selecting \"Submit Application,\" you confirm that you have read Pellucid Pay's&nbsp; Candidate Privacy Notice and agree that we may use your personal information in the ways it explains."
+  },
+  {
+   "id": "dev-07",
+   "company": "Marlowe Ridge Consulting Group, Inc.",
+   "title": "Lead Data Engineer-Snowflake",
+   "description": "Job Title: Lead Data Engineer \u2013 Snowflake, SQL & ETL\nLocation: Chicago, IL\nExperience: 8-14 Years\nEmployment Type: Full-Time\nCompensation + Benefits\nOur client delivery group needs an experienced Data Engineer with deep Snowflake, SQL and ETL expertise to plan and deliver scalable, fast data platforms for a portfolio of retail and logistics clients. The role suits someone who likes modern data stacks, intricate data pipelines and working with many different teams at once.\nCore Responsibilities\nBuild, run and improve scalable, dependable data pipelines that feed business and analytics teams.\nCreate and tune ETL/ELT jobs that bring together and reshape data from many source systems.\nOwn Snowflake data warehouse work end to end: data modeling, cost-aware optimization and performance tuning.\nWrite, review and speed up the complex SQL queries behind our reporting, analytics and data processing.\nApply a solid grasp of data structures and of how data processing works so data handling stays efficient.\nPartner with architects, business stakeholders and data analysts on several teams to deliver dependable data products.\nSafeguard the performance, scalability, reliability and data quality of every stage of our engineering work.\nRequired Skills & Experience\nDeep experience in Data Engineering, especially building scalable data pipelines at volume.\nHands-on Snowflake expertise, including:\nData warehousing\nData modeling\nQuery optimization and performance tuning\nStrong experience with ETL/ELT development, plus data integration and transformation.\nExpert-level proficiency in SQL, from writing complex queries to tuning them.\nSolid understanding of efficient data processing techniques and Data Structures.\nExperience handling large-scale datasets drawn from many data sources.\nStrong collaboration and problem-solving skills.\nPreferred Candidate Background\nWe want a results-focused Data Engineer who enjoys building scalable data platforms and brings a firm base in Snowflake, SQL, ETL and current data engineering practice.\nCore Skills: Snowflake | SQL | ETL | ELT | Data Pipelines | Data Warehousing | Data Modeling | Query Optimization | Performance Tuning | Data Integration | Data Structures | Data Engineering"
+  },
+  {
+   "id": "dev-08",
+   "company": "Cobblestone Imaging",
+   "title": "Associate Data Engineer",
+   "description": "Most people need a scan at some point, yet in much of the rural West the nearest MRI is a two-hour drive and the wait can run for weeks. Cobblestone Imaging is changing that with a network of 140 community imaging centers and mobile scanning units that visit small towns on a fixed schedule, working with more than 600 partner clinics across nine states. Patients book in minutes, see a clear price before they arrive, and get results to their own doctor within a day, while the clinics and health plans we work with spend less on every study.\n We\u2019re hiring&nbsp; Data Engineers who will graduate in the window from December 2026 through June 2027 &nbsp;for our Denver data team; you would start in May or June of 2027. It is a real seat on the team, not a rotation or a shadowing program. You\u2019ll own pipelines and integrations that turn scattered inputs (insurer files, clinic schedules, scanner usage records, our own booking app) into the numbers the company runs on, all the way to the dashboard or automated report that a scheduler, billing analyst or patient coordinator opens every morning.\n You\u2019ll also join a team that adopted AI-assisted engineering early. Every engineer\u2019s coding agent runs on a common in-house harness, and we say openly that typing code is no longer the bottleneck; choosing what to build and checking what comes back are. Expect to rely on these tools a lot and to answer for everything they write on your behalf.\n What you'll do: \n Develop and look after Databricks (SparkSQL/PySpark) data pipelines that pull in, reshape, and validate data coming from our scheduling databases, insurer eligibility files, clinic and billing systems, and third-party APIs; a senior engineer mentors you and reviews your work\n Follow a dataset along its whole route - ingestion, transformation, modeling, and finally the Looker dashboard or downstream job it powers - with close support at first and more independence over time\n Help run the inbound/outbound automated file exchanges (reporting, eligibility, prior authorizations) that our operations and billing teams count on every day\n Use AI coding agents as an ordinary part of the job and own what they produce: every file in your diff is yours to explain\n For each pipeline you touch, write tests and validation checks, and treat data quality as a shipping requirement, not cleanup afterwards\n Join design reviews and code reviews starting in your first month, and review other engineers\u2019 work too; a silent approval does not count as a review here\n Push back. We work from first principles and expect engineers to question a requirement that does not add up instead of quietly implementing it\n Treat protected health information with care, building in audit logging, access controls, and data governance from the start rather than bolting them on later\n About you: \n On track to finish a bachelor's or master's (B.S./M.S.) in the December 2026 to June 2027 window, in Computer Engineering, Data Science, Computer Science, or another technical field\n You make things nobody asked you to make - side projects, class work you pushed past the assignment, hackathon builds, anything that touched real data, even a small one\n Solid SQL skills, plus enough Python to handle everyday data processing\n Some exposure to Spark, Databricks, or another distributed data processing engine - a class, an internship or a side project is plenty; production experience is not expected\n A rough picture of how records travel out of a source system, land in a lakehouse or warehouse, and end up in a report\n You have opinions about AI coding tools from using them, including where they lead you astray and how you notice\n You can walk through a technical choice you made and what you would change next time; that matters more to us than how impressive the project was\n At ease with open questions and with hearing \u201cwe don\u2019t know yet\u201d\n Honest with yourself: you update your view when the facts change, and you would sooner delete your own work than argue for it\n Clear communication, spoken and written: other teams will depend on the documentation and PR descriptions you write\n Already authorized for U.S. employment, and able to live in or near Denver\n Nice to have (truly optional): \n A co-op or internship where a data pipeline or report you built went to production\n Time with a BI tool such as Power BI, Tableau, or Looker, or a dashboard that people other than you actually used\n Exposure to AWS or a different cloud provider\n Familiarity with document or relational databases such as MongoDB or PostgreSQL\n Something you made using LLM or agent APIs, whether tools, evals, harnesses, or agents of your own\n Interest in insurance eligibility and coverage data or in healthcare data standards like DICOM, FHIR and HL7 - we will teach you the details, and we would rather you ask why healthcare works the way it does than arrive already knowing\n Classes or projects that touched data warehousing ideas, data modeling, or statistics\n What we'll give you \n A written career ladder with published promotion rules that lay out each step from Associate Software Engineer to Senior, Staff and Principal and what each one asks of you. Mentorship from a senior engineer whose own job description includes mentoring. Real ownership, early. And work that gets people the scans they need closer to home.\n Base pay for this role ranges from $82,000 to $112,000, set individually based on location, experience, skills, qualifications and applicable law. On top of base salary, this role can take part in our equity incentive plan and our full benefits program.&nbsp; \n &nbsp;\n Recruiting Fraud Notice:&nbsp; \n Fake job offers are going around. Our recruiters only ever write from the cobblestone-imaging.example &nbsp;email domain. If someone using any other domain says they are a Cobblestone Imaging recruiter or hiring manager, tell law enforcement here &nbsp;and email us at&nbsp; placeholder@example.com . \n Our EEO Commitment: \n Cobblestone Imaging hires on merit and welcomes a diverse team. Employment decisions never turn on sex (pregnancy, childbirth, related medical conditions and reproductive health choices included), race, color, religion, national origin, age, sexual orientation, gender identity or expression, disability, protected veteran status, genetic information, political views, or any other legally protected characteristic. \n Cobblestone Imaging provides accommodations to qualified individuals with disabilities throughout hiring. If a disability means you need help or an accommodation, please email placeholder@example.com .&nbsp;"
+  },
+  {
+   "id": "dev-09",
+   "company": "wrenhire.example",
+   "title": "Forward Deployed Engineer",
+   "description": "WrenHire is looking for a driven, technically capable Forward Deployed Engineer to sit between our engineers, our AI features and the staffing agencies we serve. It is a good fit for a recent graduate who likes writing software, digging into how a customer's business really runs, and turning what customers ask for into tools they use every day.\n You will work with the engineering and product teams to build, adapt, roll out and refine software for each customer's needs.\n Main Responsibilities \n Meet with customers to learn their business problems, technical constraints and day-to-day workflows.\n Plan, build, and roll out software shaped around real customer use cases.\n Connect customer systems through databases, third-party platforms, and APIs.\n Put together prototypes and proof-of-concept builds to test ideas quickly.\n Work with product and engineering to deliver what each customer specifically needs.\n Troubleshoot problems in the field and make applications faster and more reliable.\n Turn what customers tell you into concrete product and engineering changes.\n Record technical solutions, rollout steps, and project results so others can reuse them.\n A Master's degree in Data Science, Information Technology, Software Engineering, Computer Science, or a similar field.\n 0\u20131 year of hands-on experience in software development, application engineering, or a nearby technical role.\n Solid programming fundamentals, including object-oriented programming.\n Proficiency in one or more languages, for example Python, Java, JavaScript, or TypeScript.\n A good grasp of web services, REST APIs, and how applications integrate.\n Working knowledge of data structures, databases, and SQL.\n Familiarity with GitHub, Git, and everyday software development workflows.\n Comfort with cloud platforms like AWS, Azure, or Google Cloud.\n Sharp analytical, debugging, and problem-solving skills.\n Clear communication and a knack for explaining technical ideas in plain language.\n Comfort working hand in hand with customers and with engineers across functions.\n Preferred Skills \n Class projects, internships, or other hands-on work where you built and deployed software applications.\n Exposure to generative AI products, LLMs, or AI/ML tools.\n Some familiarity with Docker, Kubernetes, or deploying to the cloud.\n Hands-on time building API integrations or automating manual business workflows.\n Curiosity about technical consulting, customer-facing engineering, or building solutions for clients."
+  },
+  {
+   "id": "dev-10",
+   "company": "lanternworks.example",
+   "title": "Forward Deployed Engineer",
+   "description": "Lanternworks puts AI to work inside public infrastructure.\n\nThe tools keep getting better. The utilities, water districts and transit agencies that keep a region running rarely have the people to use them.\n\nOur goal is simple: the systems everyone depends on should run as well as the best-run companies in the world. Lanternworks gives the agencies that keep the lights on, the water clean and the trains moving the same AI advantage that large tech firms take for granted, so residents pay less, crews spend their time on work that matters, and the systems themselves get more reliable every year.\n\nWe do it by building custom AI systems for operators in critical public services \u2014 power, water, transit, ports, emergency dispatch. Not a subscription to a product that was never designed for them. Systems that belong to them, running in their own environment and in production within weeks.\n\n\nHow We Work\n\n - Win together. Small teams lose for many reasons. Pulling in different directions should not be one of them. Everyone here thinks about the whole company and asks what it takes for us to succeed.\n\n - Decide, then stay open. Bring a clear opinion, argue for it, and change it when someone shows you something better. Honest disagreement is how good decisions get made.\n\n - Share by default. Our customers hand us their hardest problems, and we give each other the same trust. Data, context and the reasons behind decisions are visible to everyone, because nobody can own a result they can only half see.\n\n\n\nYour Role | Forward Deployed Engineer\n\nAs a Forward Deployed Engineer you\u2019ll sit with the operators who run these systems, learn their hardest problems quickly, and design and build solutions that combine their critical operational data with current AI. What you ship affects whether the power stays on and the trains run on time. You\u2019ll be part of small, agile teams and own delivery of high-stakes projects from the first meeting through production.\n\n\n\nWhat We Ask For\n\n - High agency and a high tolerance for chaos, paired with first principles thinking, a focus on outcomes, and resilience.\n\n - A technical degree, ideally in Physics, Data Science, Mathematics, Computer Science, or Software Engineering.\n\n - Proficiency in at least one programming language \u2014 Python, C++, TypeScript/JavaScript, or something comparable.\n\n - Finishing your degree in 2027.\n\n - Willingness to travel to customer sites, sometimes for a week or more."
+  },
+  {
+   "id": "dev-11",
+   "company": "Kestrelgate Markets",
+   "title": "Associate Software Engineer",
+   "description": "Pricing the weather.\n Hedging made simple.\n Kestrelgate Markets runs a regulated exchange where growers, utilities and insurers trade contracts tied to rainfall, temperature and wind.\n When a farmer can lock in protection against a dry August, or a utility can offset the cost of a hard freeze, risk moves to the people best placed to carry it, and prices on our exchange become an early, public signal of what the season is expected to bring.&nbsp;\n Kestrelgate makes weather risk something anyone can measure, price and trade.\n About the role\n In this Associate Software Engineer role you will help build the cloud-based, scalable systems behind our contract listings, settlement engine and clearing services. You will work alongside senior engineers and take ownership of more components and features as your skills grow.\n What you\u2019ll do\n Help design and build core parts of the Kestrelgate platform, with senior engineers guiding you along the way.\n Take ownership of features within our microservices architecture over time, writing clean, readable code that follows team conventions.\n Help build distributed systems, getting hands-on with in-memory data structures, Postgres, and Kafka alongside experienced engineers.\n Work with teammates to turn requirements into well-scoped technical tasks while you learn the product and the way we ship.\n Join the on-call rotation and help with incidents by monitoring system health; a senior engineer will teach you to read logs and dashboards.\n What you\u2019ll bring\n A Bachelor's degree in Software Engineering, Computer Science, or a related field.\n Professional software engineering experience of 2 years or less (a solid academic or internship record also works).\n Strong proficiency in Java, and a willingness to learn our stack in depth: concurrency, memory management, and how the JVM behaves.\n Familiarity with, or coursework covering, relational databases (PostgreSQL), event streaming (Kafka), and microservices.\n A real interest in distributed systems, and in learning how high-throughput, scalable systems are built and kept running.\n Compensation &amp; Benefits\n This role pays a base salary of $85,000-$105,000 per year.&nbsp;\n Kestrelgate invests in the long-term careers and health of everyone on the team. We keep looking for better ways to support people as a whole, and today that includes paid time off, a matched 401(k) plan, and medical, dental and vision insurance for you and qualifying dependents, among other benefits.\n Why this work matters\n If you want to own important work at a young company that is building something new, this is the place for you.&nbsp;\n Kestrelgate welcomes initiative from people of every background. We are an inclusive employer: decisions about hiring and employment never depend on sex, race, age, religion, national origin, marital status, sexual orientation, veteran status, disability or handicap, or any other characteristic that federal, state or local law protects."
+  },
+  {
+   "id": "dev-12",
+   "company": "Ambermoss Credit",
+   "title": "Software Engineer New Grad",
+   "description": "About Us: \n A certified B Corp, Ambermoss Credit is one of Baltimore\u2019s fastest-growing fintech companies. Our mission is to help working families with thin or damaged credit files build real financial security. Over eight years we have built products people keep using and a business that pays its own way, and we have become the lender of choice for people the big banks overlook.\n More than 300,000 members have borrowed over $700 million through Ambermoss, and we are at an important point: growing the team, launching new products, and widening our reach. We are looking for teammates who want to help.\n We are backed by mission-focused investors and a community development lending fund.\n Here is what we offer our members today:\n Ambermoss Builder Loans: Small installment loans that report every on-time payment, so members can build a credit history while they save.\n Ambermoss Insights: A free, regularly updated view of a member's credit profile with plain-language steps to improve it.\n Ambermoss Secured Card: A card with a low starting deposit and clear terms that graduates members to an unsecured line once they qualify.\n We work together in person at our harbor-front office in Baltimore, a bright, relaxed space that makes it easy to build quickly, get to know each other, and grow. Big launches here are celebrated loudly. We mostly work on site, with common-sense flexibility for things like a sick child or an appointment, and we plan company-wide remote weeks around the major holidays. If a meaningful mission, teamwork, ownership and good perks matter to you, Ambermoss is a great place to be.\n About the Role: \n We\u2019re hiring new graduates (or people with equivalent experience) for our 2027 Software Engineering class! You\u2019ll contribute code, test &amp; release features to production, and work with partner teams in design, product, analytics, data science, and lending operations. Internship experience in software development helps, and so does a real appetite for learning. We especially want people who are excited about a mission-driven company. You\u2019ll build your skills, pick up new tools in a cohort of fellow new grads, and get guidance from senior engineers. We also run team outings and social events outside work hours, because a friendly, energetic team is a big part of a healthy culture and a strong start to a career.\n Most engineers here work fullstack, so we want people who are excited to pick up new tools and work anywhere in the stack, including places they have never worked before! What we use: Python, Django, Javascript, React, Redux, React Native, AWS, Terraform, Docker, Kubernetes, and more. \n The people here are what make Ambermoss work, and we hope you will be one of them!\n &nbsp;\n Responsibilities: \n Build, test, and ship features for our member-facing and internal products together with the engineering team\n Write code that is clean, efficient, and easy to maintain\n Partner with other functions to design simple, efficient solutions for the complicated needs of a lending business\n Contribute actively to design reviews, code reviews, and conversations that improve our software architecture and how our engineering team works\n &nbsp;\n What You\u2019ll Bring: \n Working toward, or recently finished, a Bachelor\u2019s degree or higher in Mathematics, Computer Science, or another technical subject (equivalent experience also counts)&nbsp;\n 1 to 2 prior Software Engineering internships, ideally doing fullstack software development\n Hands-on experience with a backend application framework (Django or Flask, for example)\n Experience with frontend technologies like Vue.js, Angular, or React\n A grasp of RESTful API design and how services integrate\n Experience with Python or a similar dynamically typed language\n Care about code that is clear, readable, and testable, from writing it to deploying it\n The ability to learn new technologies fast; we value software engineering fundamentals more than experience with any one tool or language\n Eagerness to learn, grow, and ask teammates for feedback\n Clear, strong communication skills\n Don\u2019t meet every point above? Apply anyway if this sounds interesting; you may be just the person we need.\n What We Offer Full-time Team Members: \n Competitive pay and equity\n Top-tier medical benefits (base plan fully paid, with a low premium for the upgraded plan)\n 5% employer 401k match\n Flexible PTO\n Remote weeks around major holidays plus an extra day off on long weekends\n Catered lunch from local restaurants, 4 days / week\n Fitness stipend\n Phone and plan paid for\n Student loan repayment match\n Family savings match\n Relocation support\n Team member discounts\n This role is fully onsite in our Baltimore office (#LI-Onsite) \n Ambermoss Credit is an equal opportunity employer that values every kind of diversity and works to keep its workplace inclusive. Employment decisions here are never based on religion, race, national origin, color, sexual orientation, gender identity, sex (including pregnancy), age, marital status, disability status, veteran status, political affiliation, or any other factor unrelated to merit. Email placeholder@example.com to request an accommodation."
+  }
+ ],
+ "labels": [
+  {
+   "id": "dev-01",
+   "company": "Quillmoor Services",
+   "required": [
+    "data structures",
+    "algorithms",
+    "software design",
+    "Go",
+    "Python",
+    "relational databases",
+    "NoSQL",
+    "PostgreSQL",
+    "DynamoDB",
+    "AI coding tools"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "ML platform",
+    "AI platform",
+    "machine learning",
+    "model training",
+    "model serving",
+    "feature pipelines",
+    "data pipelines",
+    "CI/CD",
+    "orchestration",
+    "deployment",
+    "model evaluation",
+    "backend services",
+    "AI model integration",
+    "scalability",
+    "search",
+    "recommendations",
+    "pricing",
+    "fraud detection"
+   ],
+   "soft_skills": [
+    "bias to action",
+    "ambiguity tolerance",
+    "fast learner",
+    "collaboration",
+    "ownership",
+    "business impact",
+    "problem-solving"
+   ],
+   "degree_years": "2+ years professional software engineering experience; no degree stated",
+   "aliases": {
+    "PostgreSQL": [
+     "Postgres"
+    ],
+    "ML platform": [
+     "ML Platform",
+     "AI infrastructure"
+    ],
+    "AI platform": [
+     "shared AI platform"
+    ],
+    "model training": [
+     "train and serve classic ML models"
+    ],
+    "model serving": [
+     "serve classic ML models"
+    ],
+    "feature pipelines": [
+     "feature and data workflows"
+    ],
+    "data pipelines": [
+     "data workflows"
+    ],
+    "orchestration": [
+     "job orchestration"
+    ],
+    "model evaluation": [
+     "tooling for evaluation"
+    ],
+    "AI model integration": [
+     "connectors that tie in AI models and tools"
+    ],
+    "AI coding tools": [
+     "AI coding tools"
+    ],
+    "software design": [
+     "software design"
+    ],
+    "bias to action": [
+     "bias to action"
+    ],
+    "ambiguity tolerance": [
+     "ambiguity",
+     "the path is unclear"
+    ],
+    "pricing": [
+     "quote pricing"
+    ]
+   }
+  },
+  {
+   "id": "dev-02",
+   "company": "Brindlecast Games",
+   "required": [
+    "computer science fundamentals",
+    "data structures",
+    "algorithms",
+    "coding"
+   ],
+   "preferred": [
+    "C++",
+    "Python",
+    "Go"
+   ],
+   "responsibility": [
+    "distributed systems",
+    "software infrastructure",
+    "ML infrastructure",
+    "model training",
+    "model serving",
+    "model optimization",
+    "ML pipelines",
+    "high availability",
+    "high throughput",
+    "low latency",
+    "scalability",
+    "performance optimization",
+    "real-time bidding",
+    "game live operations"
+   ],
+   "soft_skills": [
+    "collaboration",
+    "self-directed",
+    "leadership",
+    "mentoring"
+   ],
+   "degree_years": "BS and/or MS in Computer Science (minimum); 0-2 years experience",
+   "aliases": {
+    "Go": [
+     "Golang"
+    ],
+    "computer science fundamentals": [
+     "computer science fundamentals"
+    ],
+    "ML pipelines": [
+     "path models take from training to production",
+     "lifecycle of how our models reach players"
+    ],
+    "model optimization": [
+     "Make our online models respond faster"
+    ],
+    "distributed systems": [
+     "large-scale distributed systems",
+     "globally distributed"
+    ],
+    "real-time bidding": [
+     "real-time offer bidding service"
+    ],
+    "game live operations": [
+     "live-operations platform"
+    ],
+    "self-directed": [
+     "started and maintained projects on your own"
+    ],
+    "leadership": [
+     "set a high bar"
+    ],
+    "mentoring": [
+     "Help teammates grow"
+    ]
+   }
+  },
+  {
+   "id": "dev-03",
+   "company": "Tallowmere AI",
+   "required": [
+    "coding",
+    "computer science fundamentals"
+   ],
+   "preferred": [
+    "open source",
+    "machine learning",
+    "LLMs",
+    "distributed systems",
+    "GPUs",
+    "compilers",
+    "databases",
+    "networking",
+    "performance optimization",
+    "research",
+    "competitive programming"
+   ],
+   "responsibility": [
+    "applied AI",
+    "prototyping",
+    "model evaluation",
+    "production deployment",
+    "AI agents",
+    "agent harnesses",
+    "tool use",
+    "agent workflows",
+    "agent memory",
+    "multi-step execution",
+    "prompt engineering",
+    "context engineering",
+    "datasets",
+    "feedback loops",
+    "model APIs",
+    "inference",
+    "backend services",
+    "APIs",
+    "SDKs",
+    "developer tools",
+    "AI coding tools",
+    "code quality",
+    "post-training",
+    "reinforcement learning",
+    "model training",
+    "distributed systems"
+   ],
+   "soft_skills": [
+    "fast learner",
+    "initiative",
+    "communication",
+    "grit",
+    "humility",
+    "teamwork",
+    "ownership",
+    "curiosity",
+    "ambiguity tolerance"
+   ],
+   "degree_years": "Bachelor's or master's in CS, engineering, math or a nearby field (or the same ability shown through work); usually 0-2 years full-time experience",
+   "aliases": {
+    "coding": [
+     "Strong coding skills"
+    ],
+    "computer science fundamentals": [
+     "CS fundamentals"
+    ],
+    "open source": [
+     "OSS contributions",
+     "OSS"
+    ],
+    "machine learning": [
+     "ML"
+    ],
+    "LLMs": [
+     "LLMs"
+    ],
+    "GPUs": [
+     "GPUs"
+    ],
+    "performance optimization": [
+     "performance work",
+     "speed of training and inference"
+    ],
+    "competitive programming": [
+     "contests"
+    ],
+    "AI agents": [
+     "agentic products and internal systems"
+    ],
+    "agent workflows": [
+     "workflows"
+    ],
+    "agent memory": [
+     "memory"
+    ],
+    "multi-step execution": [
+     "multi-step plans"
+    ],
+    "prompt engineering": [
+     "prompt",
+     "loop engineering"
+    ],
+    "context engineering": [
+     "context"
+    ],
+    "model evaluation": [
+     "evaluations",
+     "evaluation"
+    ],
+    "production deployment": [
+     "launch"
+    ],
+    "model APIs": [
+     "model APIs"
+    ],
+    "reinforcement learning": [
+     "RL environments",
+     "agentic RL infra"
+    ],
+    "post-training": [
+     "post-training",
+     "post-training methods"
+    ],
+    "developer tools": [
+     "developer tooling",
+     "developer tools",
+     "AI-native developer tools"
+    ],
+    "AI coding tools": [
+     "AI coding and development tools"
+    ],
+    "fast learner": [
+     "learning fast",
+     "how fast you learn"
+    ],
+    "teamwork": [
+     "low-ego team"
+    ],
+    "ambiguity tolerance": [
+     "little structure around you"
+    ]
+   }
+  },
+  {
+   "id": "dev-04",
+   "company": "Fernhollow Research",
+   "required": [
+    "research publications",
+    "world models",
+    "video generation",
+    "diffusion models",
+    "vision-language-action models",
+    "embodied AI",
+    "reinforcement learning",
+    "trajectory optimization",
+    "decision-making systems",
+    "multimodal models",
+    "transformers",
+    "robotics",
+    "PyTorch",
+    "JAX",
+    "distributed training",
+    "fine-tuning",
+    "foundation models",
+    "Python",
+    "C++"
+   ],
+   "preferred": [
+    "off-road autonomy",
+    "mobile robotics",
+    "spatial AI",
+    "sensor fusion",
+    "camera",
+    "LiDAR",
+    "radar",
+    "bird's-eye-view representations",
+    "3D occupancy forecasting",
+    "multi-task learning",
+    "spatial tokenization",
+    "distributed training",
+    "GPUs",
+    "TPUs",
+    "DeepSpeed",
+    "Megatron-LM",
+    "Ray",
+    "PyTorch FSDP"
+   ],
+   "responsibility": [
+    "AI research",
+    "perception",
+    "computer vision",
+    "world models",
+    "action models",
+    "multimodal models",
+    "model training",
+    "model deployment",
+    "reinforcement learning",
+    "knowledge distillation",
+    "trajectory planning",
+    "simulation",
+    "autonomous vehicles",
+    "benchmarking",
+    "model evaluation",
+    "regression detection",
+    "performance bottlenecks"
+   ],
+   "soft_skills": [
+    "leadership",
+    "collaboration"
+   ],
+   "degree_years": "PhD in Computer Science, EECS, Robotics, AI or closely related field (awarded or expected within this academic year)",
+   "aliases": {
+    "research publications": [
+     "publication record",
+     "first-author or accepted papers"
+    ],
+    "world models": [
+     "Generative World Models",
+     "World Models",
+     "interactive world models"
+    ],
+    "vision-language-action models": [
+     "Vision-Language-Action (VLA) models",
+     "VLA"
+    ],
+    "reinforcement learning": [
+     "Reinforcement Learning (RL)",
+     "reinforcement learning"
+    ],
+    "multimodal models": [
+     "Multimodal Transformer architectures at large scale",
+     "multimodal models trained end to end"
+    ],
+    "transformers": [
+     "Transformer architectures"
+    ],
+    "foundation models": [
+     "large foundation models"
+    ],
+    "distributed training": [
+     "distributed scaling",
+     "large-scale distributed training"
+    ],
+    "sensor fusion": [
+     "fusing multi-modal sensor data"
+    ],
+    "camera": [
+     "camera rigs"
+    ],
+    "radar": [
+     "Radar"
+    ],
+    "bird's-eye-view representations": [
+     "Bird's-Eye-View (BEV) representations",
+     "BEV"
+    ],
+    "GPUs": [
+     "GPU"
+    ],
+    "TPUs": [
+     "TPU"
+    ],
+    "computer vision": [
+     "live camera perception"
+    ],
+    "knowledge distillation": [
+     "distillation methods"
+    ],
+    "autonomous vehicles": [
+     "autonomous field vehicles",
+     "core autonomy models"
+    ],
+    "regression detection": [
+     "catch regressions"
+    ],
+    "simulation": [
+     "replay a pass",
+     "benchmark models in simulation and on real vehicles"
+    ]
+   }
+  },
+  {
+   "id": "dev-05",
+   "company": "Grovemarket Retail",
+   "required": [
+    "front-end development",
+    "web development",
+    "mobile development",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "TypeScript",
+    "Node.js",
+    "Angular",
+    "React",
+    "object-oriented design",
+    "data structures",
+    "algorithm design",
+    "problem solving",
+    "complexity analysis",
+    "agile"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "AWS",
+    "serverless",
+    "full stack development",
+    "cloud infrastructure",
+    "workflow automation",
+    "CI/CD",
+    "test automation",
+    "monitoring dashboards",
+    "data pipelines",
+    "scalability",
+    "low latency",
+    "high throughput",
+    "debugging",
+    "system design",
+    "business systems",
+    "requirements gathering",
+    "real-time systems"
+   ],
+   "soft_skills": [
+    "communication",
+    "self-starter",
+    "collaboration",
+    "mentoring",
+    "leadership",
+    "ownership",
+    "judgment",
+    "innovation"
+   ],
+   "degree_years": "2+ years professional (non-internship) front end/web/mobile development; 1+ years applying CS fundamentals; 1+ years agile; no degree stated",
+   "aliases": {
+    "JavaScript": [
+     "JavaScript",
+     "JS"
+    ],
+    "Node.js": [
+     "Node"
+    ],
+    "Angular": [
+     "angular"
+    ],
+    "React": [
+     "react"
+    ],
+    "front-end development": [
+     "front end",
+     "front-end technologies"
+    ],
+    "agile": [
+     "agile software development process"
+    ],
+    "AWS": [
+     "AWS services",
+     "AWS cloud infrastructure",
+     "AWS"
+    ],
+    "serverless": [
+     "server-less"
+    ],
+    "full stack development": [
+     "full stack"
+    ],
+    "CI/CD": [
+     "CI/CD pipelines"
+    ],
+    "monitoring dashboards": [
+     "dashboards for monitoring the health of our systems"
+    ],
+    "workflow automation": [
+     "Automate staffing workflows"
+    ],
+    "mentoring": [
+     "Coach and mentor newer and junior teammates"
+    ],
+    "real-time systems": [
+     "in real time"
+    ]
+   }
+  },
+  {
+   "id": "dev-06",
+   "company": "Pellucid Pay",
+   "required": [
+    "JavaScript",
+    "TypeScript",
+    "backend systems",
+    "Python",
+    "Kotlin",
+    "scalability",
+    "software design",
+    "testing",
+    "debugging",
+    "code reviews",
+    "large codebases"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "search",
+    "full stack development",
+    "reliability"
+   ],
+   "soft_skills": [
+    "communication",
+    "written communication",
+    "collaboration",
+    "ownership",
+    "feedback seeking",
+    "proactive"
+   ],
+   "degree_years": "Bachelor's degree in a related field or equivalent hands-on experience; job or internship experience",
+   "aliases": {
+    "JavaScript": [
+     "Javascript"
+    ],
+    "TypeScript": [
+     "Typescript"
+    ],
+    "backend systems": [
+     "backend systems at scale"
+    ],
+    "scalability": [
+     "at scale"
+    ],
+    "software design": [
+     "extensible",
+     "spans several software components"
+    ],
+    "testing": [
+     "well tested"
+    ],
+    "large codebases": [
+     "large code base"
+    ],
+    "full stack development": [
+     "Fullstack"
+    ],
+    "reliability": [
+     "at risk of outages"
+    ],
+    "communication": [
+     "communicate clearly in speech and in writing"
+    ]
+   }
+  },
+  {
+   "id": "dev-07",
+   "company": "Marlowe Ridge Consulting Group, Inc.",
+   "required": [
+    "data engineering",
+    "data pipelines",
+    "Snowflake",
+    "data warehousing",
+    "data modeling",
+    "performance tuning",
+    "query optimization",
+    "ETL",
+    "ELT",
+    "data integration",
+    "data transformation",
+    "SQL",
+    "data structures",
+    "large-scale datasets"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "data pipelines",
+    "ETL",
+    "ELT",
+    "Snowflake",
+    "data warehousing",
+    "data modeling",
+    "performance tuning",
+    "query optimization",
+    "SQL",
+    "data processing",
+    "reporting",
+    "analytics",
+    "data quality",
+    "scalability"
+   ],
+   "soft_skills": [
+    "problem-solving",
+    "collaboration",
+    "results-driven"
+   ],
+   "degree_years": "8-14 years experience; no degree stated",
+   "aliases": {
+    "data warehousing": [
+     "Data warehousing",
+     "Snowflake data warehouse"
+    ],
+    "ETL": [
+     "ETL/ELT"
+    ],
+    "ELT": [
+     "ETL/ELT"
+    ],
+    "large-scale datasets": [
+     "large-scale datasets",
+     "many data sources"
+    ],
+    "SQL": [
+     "complex SQL queries"
+    ],
+    "data structures": [
+     "Data Structures"
+    ],
+    "results-driven": [
+     "results-focused"
+    ]
+   }
+  },
+  {
+   "id": "dev-08",
+   "company": "Cobblestone Imaging",
+   "required": [
+    "SQL",
+    "Python",
+    "Databricks",
+    "Apache Spark",
+    "distributed data processing",
+    "data warehouse",
+    "lakehouse",
+    "AI coding tools",
+    "documentation"
+   ],
+   "preferred": [
+    "data pipelines",
+    "BI tools",
+    "Looker",
+    "Tableau",
+    "Power BI",
+    "dashboards",
+    "AWS",
+    "cloud",
+    "relational databases",
+    "document databases",
+    "PostgreSQL",
+    "MongoDB",
+    "LLMs",
+    "AI agents",
+    "LLM evaluation",
+    "healthcare data",
+    "HL7",
+    "FHIR",
+    "DICOM",
+    "insurance eligibility data",
+    "statistics",
+    "data modeling",
+    "data warehousing"
+   ],
+   "responsibility": [
+    "data pipelines",
+    "Databricks",
+    "Spark SQL",
+    "PySpark",
+    "data ingestion",
+    "data transformation",
+    "data validation",
+    "data modeling",
+    "Looker",
+    "dashboards",
+    "third-party APIs",
+    "file exchanges",
+    "AI coding agents",
+    "testing",
+    "data quality",
+    "design reviews",
+    "code reviews",
+    "protected health information",
+    "data governance",
+    "access controls",
+    "audit logging"
+   ],
+   "soft_skills": [
+    "communication",
+    "written communication",
+    "ownership",
+    "accountability",
+    "initiative",
+    "ambiguity tolerance",
+    "intellectual honesty",
+    "first-principles thinking"
+   ],
+   "degree_years": "B.S. or M.S. in CS, Data Science, Computer Engineering or related, finishing Dec 2026-June 2027; US work authorization; based in or near Denver",
+   "aliases": {
+    "Apache Spark": [
+     "Spark"
+    ],
+    "Spark SQL": [
+     "SparkSQL"
+    ],
+    "distributed data processing": [
+     "distributed data processing engine"
+    ],
+    "data warehouse": [
+     "warehouse"
+    ],
+    "AI coding tools": [
+     "AI coding tools",
+     "AI-assisted engineering"
+    ],
+    "AI coding agents": [
+     "AI coding agents",
+     "in-house harness"
+    ],
+    "BI tools": [
+     "BI tool"
+    ],
+    "AWS": [
+     "AWS"
+    ],
+    "cloud": [
+     "a different cloud provider"
+    ],
+    "LLMs": [
+     "LLM"
+    ],
+    "AI agents": [
+     "agent APIs",
+     "agents",
+     "harnesses"
+    ],
+    "LLM evaluation": [
+     "evals"
+    ],
+    "healthcare data": [
+     "healthcare data standards"
+    ],
+    "insurance eligibility data": [
+     "insurance eligibility and coverage data"
+    ],
+    "file exchanges": [
+     "inbound/outbound automated file exchanges"
+    ],
+    "testing": [
+     "tests and validation checks"
+    ],
+    "data validation": [
+     "validate",
+     "validation checks"
+    ],
+    "protected health information": [
+     "protected health information"
+    ],
+    "documentation": [
+     "documentation and PR descriptions you write"
+    ],
+    "first-principles thinking": [
+     "work from first principles"
+    ]
+   }
+  },
+  {
+   "id": "dev-09",
+   "company": "wrenhire.example",
+   "required": [
+    "programming fundamentals",
+    "object-oriented programming",
+    "Python",
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "REST APIs",
+    "web services",
+    "application integrations",
+    "SQL",
+    "databases",
+    "data structures",
+    "Git",
+    "GitHub",
+    "software development workflows",
+    "cloud platforms",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "debugging",
+    "problem-solving"
+   ],
+   "preferred": [
+    "software deployment",
+    "AI/ML tools",
+    "LLMs",
+    "generative AI",
+    "Docker",
+    "Kubernetes",
+    "cloud deployment",
+    "API integrations",
+    "workflow automation",
+    "technical consulting",
+    "customer-facing engineering"
+   ],
+   "responsibility": [
+    "requirements gathering",
+    "software development",
+    "software deployment",
+    "API integrations",
+    "databases",
+    "third-party platforms",
+    "prototyping",
+    "performance optimization",
+    "reliability",
+    "troubleshooting",
+    "technical documentation",
+    "AI"
+   ],
+   "soft_skills": [
+    "communication",
+    "explaining technical concepts",
+    "collaboration",
+    "customer-facing",
+    "analytical skills",
+    "problem-solving"
+   ],
+   "degree_years": "Master's degree in CS, Software Engineering, IT, Data Science or similar; 0-1 year experience",
+   "aliases": {
+    "object-oriented programming": [
+     "object-oriented programming"
+    ],
+    "REST APIs": [
+     "REST APIs"
+    ],
+    "Google Cloud": [
+     "Google Cloud"
+    ],
+    "cloud platforms": [
+     "cloud platforms"
+    ],
+    "application integrations": [
+     "how applications integrate"
+    ],
+    "API integrations": [
+     "Connect customer systems",
+     "API integrations"
+    ],
+    "prototyping": [
+     "prototypes and proof-of-concept builds"
+    ],
+    "AI/ML tools": [
+     "AI/ML tools"
+    ],
+    "workflow automation": [
+     "automating manual business workflows"
+    ],
+    "cloud deployment": [
+     "deploying to the cloud"
+    ],
+    "software deployment": [
+     "built and deployed software applications",
+     "roll out software"
+    ],
+    "performance optimization": [
+     "make applications faster"
+    ],
+    "technical documentation": [
+     "Record technical solutions"
+    ]
+   }
+  },
+  {
+   "id": "dev-10",
+   "company": "lanternworks.example",
+   "required": [
+    "Python",
+    "C++",
+    "TypeScript",
+    "JavaScript",
+    "willingness to travel"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "AI",
+    "custom AI systems",
+    "solution architecture",
+    "operational data",
+    "end-to-end delivery",
+    "agile"
+   ],
+   "soft_skills": [
+    "high agency",
+    "first-principles thinking",
+    "outcome orientation",
+    "resiliency",
+    "ownership",
+    "candor"
+   ],
+   "degree_years": "Technical degree, ideally CS, Mathematics, Software Engineering, Physics or Data Science; finishing in 2027",
+   "aliases": {
+    "TypeScript": [
+     "TypeScript/JavaScript"
+    ],
+    "JavaScript": [
+     "TypeScript/JavaScript"
+    ],
+    "willingness to travel": [
+     "Willingness to travel"
+    ],
+    "solution architecture": [
+     "design and build solutions"
+    ],
+    "end-to-end delivery": [
+     "own delivery of high-stakes projects"
+    ],
+    "agile": [
+     "small, agile teams"
+    ],
+    "first-principles thinking": [
+     "first principles thinking"
+    ],
+    "resiliency": [
+     "resilience"
+    ]
+   }
+  },
+  {
+   "id": "dev-11",
+   "company": "Kestrelgate Markets",
+   "required": [
+    "Java",
+    "concurrency",
+    "memory management",
+    "JVM",
+    "microservices",
+    "event streaming",
+    "Kafka",
+    "relational databases",
+    "PostgreSQL",
+    "distributed systems",
+    "scalability",
+    "high throughput"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "cloud architecture",
+    "scalability",
+    "system design",
+    "microservices",
+    "distributed systems",
+    "Kafka",
+    "PostgreSQL",
+    "in-memory data structures",
+    "on-call",
+    "incident management",
+    "monitoring",
+    "logging",
+    "dashboards",
+    "settlements",
+    "clearing systems",
+    "weather derivatives"
+   ],
+   "soft_skills": [
+    "collaboration",
+    "ownership",
+    "eagerness to learn"
+   ],
+   "degree_years": "Bachelor's degree in CS, Software Engineering or related; 2 years or less professional experience (or solid academic/internship record)",
+   "aliases": {
+    "PostgreSQL": [
+     "Postgres",
+     "PostgreSQL"
+    ],
+    "event streaming": [
+     "event streaming (Kafka)"
+    ],
+    "JVM": [
+     "how the JVM behaves"
+    ],
+    "microservices": [
+     "microservices architecture"
+    ],
+    "cloud architecture": [
+     "cloud-based, scalable systems"
+    ],
+    "system design": [
+     "design and build core parts"
+    ],
+    "monitoring": [
+     "monitoring system health"
+    ],
+    "logging": [
+     "read logs"
+    ],
+    "on-call": [
+     "on-call rotation"
+    ],
+    "clearing systems": [
+     "clearing services"
+    ],
+    "settlements": [
+     "settlement engine"
+    ],
+    "weather derivatives": [
+     "contracts tied to rainfall, temperature and wind"
+    ]
+   }
+  },
+  {
+   "id": "dev-12",
+   "company": "Ambermoss Credit",
+   "required": [
+    "full stack development",
+    "backend frameworks",
+    "Django",
+    "Flask",
+    "frontend development",
+    "React",
+    "Angular",
+    "Vue.js",
+    "REST APIs",
+    "API design",
+    "Python",
+    "dynamically typed languages",
+    "testing",
+    "deployment",
+    "software engineering fundamentals"
+   ],
+   "preferred": [],
+   "responsibility": [
+    "JavaScript",
+    "React",
+    "React Native",
+    "Redux",
+    "Python",
+    "Django",
+    "Kubernetes",
+    "AWS",
+    "Docker",
+    "Terraform",
+    "testing",
+    "release management",
+    "clean code",
+    "code reviews",
+    "design reviews",
+    "software architecture"
+   ],
+   "soft_skills": [
+    "communication",
+    "eagerness to learn",
+    "feedback seeking",
+    "collaboration",
+    "cross-functional collaboration",
+    "fast learner"
+   ],
+   "degree_years": "Pursuing or recently finished Bachelor's or higher in CS, Mathematics or related (or equivalent experience); 1-2 software engineering internships",
+   "aliases": {
+    "full stack development": [
+     "fullstack software development",
+     "fullstack"
+    ],
+    "backend frameworks": [
+     "backend application framework"
+    ],
+    "frontend development": [
+     "frontend technologies"
+    ],
+    "REST APIs": [
+     "RESTful API design",
+     "RESTful API"
+    ],
+    "API design": [
+     "RESTful API design"
+    ],
+    "dynamically typed languages": [
+     "dynamically typed language"
+    ],
+    "testing": [
+     "testable",
+     "test & release features"
+    ],
+    "deployment": [
+     "from writing it to deploying it"
+    ],
+    "JavaScript": [
+     "Javascript"
+    ],
+    "release management": [
+     "release features to production"
+    ],
+    "clean code": [
+     "clean, efficient, and easy to maintain"
+    ],
+    "fast learner": [
+     "learn new technologies fast"
+    ]
+   }
+  }
+ ]
+}

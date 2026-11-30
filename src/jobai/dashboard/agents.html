@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Sprint Agents</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14171c;--mute:#5d6673;--line:#e3e6ea;--acc:#2563eb;--ok:#16a34a;--warn:#d97706;--bad:#dc2626;--chip:#eef1f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--card:#171a20;--ink:#e8eaed;--mute:#98a1ad;--line:#262a32;--acc:#60a5fa;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#20242c}}
+:root[data-theme=dark]{--bg:#0f1115;--card:#171a20;--ink:#e8eaed;--mute:#98a1ad;--line:#262a32;--acc:#60a5fa;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#20242c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:16px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-size:20px;margin:0}h2{font-size:13px;margin:0 0 10px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+nav a{margin-right:14px;color:var(--mute);text-decoration:none;font-weight:600}nav a.on{color:var(--ink);border-bottom:2px solid var(--acc);padding-bottom:3px}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid{display:grid;gap:12px}.cards{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.top{display:flex;align-items:center;gap:8px;margin-bottom:4px}.top b{font-size:15px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mute)}.dot.on{background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:p 1.6s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+@media (prefers-reduced-motion:reduce){.dot.on{animation:none}}
+.st{margin-left:auto;font-size:12px;color:var(--mute)}
+.role{color:var(--mute);font-size:12.5px;margin-bottom:8px}
+.counts{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.chip{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:12px}
+.chip b{font-variant-numeric:tabular-nums}
+.line{font-size:12.5px;padding:5px 0;border-top:1px solid var(--line)}.line .t{color:var(--mute);font-size:11px;margin-right:6px}
+.two{grid-template-columns:1.2fr 1fr;margin-top:12px}@media(max-width:860px){.two{grid-template-columns:1fr}}
+.j{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.j:last-child{border:0}.j .ag{font-weight:600;margin-right:6px}.j .t{color:var(--mute);font-size:11px;margin-right:6px}
+.q{padding:8px 0;border-bottom:1px solid var(--line)}.q:last-child{border:0}.q .qt{font-weight:600}.q .meta{color:var(--mute);font-size:12px}
+.q form{display:flex;gap:6px;margin-top:6px}.q input{flex:1;padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:inherit;font:inherit}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0}.bar i{display:block;height:9px;border-radius:5px;background:var(--warn);min-width:3px}.bar span{width:120px;font-size:12px}.bar em{font-style:normal;font-size:12px;color:var(--mute)}
+.mem{font-size:12.5px;padding:4px 0;border-bottom:1px solid var(--line)}.mem .a{color:var(--mute)}
+.mute{color:var(--mute)}.small{font-size:12px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Agents</h1><div class="mute small">What each agent is doing, in plain words, and how they get better</div></div>
+  <nav><a href="/">Dashboard</a><a class="on" href="/agents">Agents</a><a href="/control">Control</a><a href="/handoff">Hand-off</a></nav>
+  <div><button id="theme" title="Toggle theme">◐</button></div>
+</header>
+<div class="grid cards" id="cards"></div>
+<div class="grid two">
+  <div class="card"><h2>Live journal (newest first)</h2><div id="journal"></div></div>
+  <div style="display:grid;gap:12px;align-content:start">
+    <div class="card"><h2>Teach the agents (questions they could not answer)</h2>
+      <div class="mute small" style="margin-bottom:6px">Answer once. Every future form with the same question fills automatically, and held applications retry.</div><div id="unans"></div></div>
+    <div class="card"><h2>QA agent: every application is inspected before it is sent</h2><div id="qa"></div></div>
+    <div class="card"><h2>Auditor: how well is the system really working?</h2><div id="audit"></div></div>
+    <div class="card"><h2>Why applications are held: what stopped each one and who acts next</h2><div id="holds"></div></div>
+    <div class="card"><h2>Recovery Center: CAPTCHA stops and unconfirmed submits</h2><div id="rc"></div></div>
+    <div class="card"><h2>Held applications: what blocks them and how many</h2><div id="recov"></div></div>
+    <div class="card"><h2>What the owner can do and what they cannot (the Capability agent applies this to every job)</h2><div id="cap"></div></div>
+    <div class="card"><h2>Learning plan (deep-technical questions held back honestly)</h2><div id="learn"></div></div>
+    <div class="card"><h2>Skills gap (required by jobs, not on your resume)</h2><div id="gaps"></div></div>
+    <div class="card"><h2>What the agents have learned</h2><div class="small mute" id="learnstat"></div><div id="mem"></div></div>
+  </div>
+</div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const h=(t,a,...c)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(a||{})){if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v)}for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e};
+const api=async(p,o)=>{const r=await fetch(p,o);if(r.status===401){location='/login';return}return r.json()};
+const post=(p,b)=>api(p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b||{})});
+const ago=t=>{if(!t)return 'no activity yet';const s=(Date.now()-new Date(t))/1000;return s<90?'just now':s<3600?Math.round(s/60)+' min ago':s<86400?Math.round(s/3600)+' h ago':Math.round(s/86400)+' d ago'};
+const hm=t=>new Date(t).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+function render(d){
+ $('#cards').replaceChildren(...d.cards.map(c=>h('div',{class:'card'},
+  h('div',{class:'top'},h('span',{class:'dot'+(c.working?' on':'')}),h('b',{},c.name),h('span',{class:'st'},c.working?'working now':'idle · '+ago(c.last_ts))),
+  h('div',{class:'role'},c.role),
+  h('div',{class:'counts'},...Object.entries(c.counts).map(([k,v])=>h('span',{class:'chip'},h('b',{},v),' '+k))),
+  ...c.recent.slice(0,3).map(r=>h('div',{class:'line'},h('span',{class:'t'},hm(r.ts)),r.text)))));
+ $('#journal').replaceChildren(...(d.journal.length?d.journal.map(j=>h('div',{class:'j'},h('span',{class:'t'},hm(j.ts)),h('span',{class:'ag'},j.agent),j.text)):[h('div',{class:'mute'},'Nothing yet. The journal fills as soon as the agents start work.')]));
+ const L=d.lab;
+ $('#unans').replaceChildren(...(L.unanswered.length?L.unanswered.map(u=>{const inp=h('input',{placeholder:'Your answer, in your own words'});
+   const f=h('form',{onsubmit:async e=>{e.preventDefault();if(!inp.value.trim())return;await post('/api/qa/teach',{question:u.question,answer:inp.value});load()}},inp,h('button',{class:'primary'},'Teach'));
+   return h('div',{class:'q'},h('div',{class:'qt'},u.question),h('div',{class:'meta'},`${u.count} application${u.count>1?'s':''} stuck on this · e.g. ${u.example}`),f)}):[h('div',{class:'mute small'},'No stuck questions right now.')]));
+ $('#learn').replaceChildren(...((L.learning||[]).length?L.learning.map(l=>{const p=l.plan;
+   return h('div',{class:'q'},h('div',{class:'qt'},l.question.slice(0,170)),h('div',{class:'meta'},`${l.count} application${l.count>1?'s':''} · ${l.companies.join(', ')}`),
+    p?h('div',{class:'small',style:'margin-top:4px'},h('b',{},(p.topic||'Plan')+' · about '+(p.weeks||'?')+' weeks'),h('div',{},'Say today: '+(p.honest_answer_today||'')),h('div',{},'Learn: '+(p.skills||[]).join('; ')),h('div',{},'Build: '+(p.mini_project||'')),h('div',{class:'mute'},'Resources: '+(p.resources||[]).join(', '))):h('div',{class:'small mute'},'Plan is written on the next daily run.'))}):[h('div',{class:'mute small'},'None yet. Questions like "describe a transformer you post-trained" land here instead of being faked.')]));
+ $('#cap').replaceChildren(h('div',{class:'small',style:'font-weight:600;color:var(--ok);margin-bottom:4px'},'CAN DO'),...L.capability.can.map(x=>h('div',{class:'q'},h('div',{class:'qt'},x.area),h('div',{class:'meta'},x.detail))),
+   h('div',{class:'small',style:'font-weight:600;color:var(--bad);margin:10px 0 4px'},'CANNOT DO'),...L.capability.cannot.map(x=>h('div',{class:'q'},h('div',{class:'qt'},x.area),h('div',{class:'meta'},x.detail))));
+ const QS=L.qa||{};
+ $('#qa').replaceChildren(h('div',{class:'counts'},...['PASS','FIX','REVIEW','BLOCK'].map(k=>h('span',{class:'chip'},h('b',{},QS[k]||0),' '+k))),h('div',{class:'small mute',style:'margin:6px 0'},`${QS.checked||0} applications inspected. FIX goes back for correction, REVIEW needs you, BLOCK is never sent.`),...((QS.top_failures||[]).map(([c,n])=>h('div',{class:'bar'},h('span',{style:'width:190px'},c.replace(/_/g,' ')),h('em',{},n+' times')))),...((QS.recent||[]).slice(0,6).map(r=>h('div',{class:'line'},h('span',{class:'t'},r.company||''),r.verdict+' · '+(r.reasons||[]).join('; ')))));
+ const AU=L.audit||{},MT=AU.metrics||{};
+ const fmtv=(k,m)=>m.value==null?'not enough data yet':(['cost_per_application'].includes(k)?'$'+m.value:(m.value<=1&&!['median_days_to_response'].includes(k)?Math.round(m.value*100)+'%':m.value));
+ $('#audit').replaceChildren(...(AU.flags||[]).map(f=>h('div',{class:'q',style:'border-left:3px solid var(--warn);padding-left:8px'},f)),
+   ...Object.entries(MT).map(([k,m])=>h('div',{class:'bar'},h('span',{style:'width:190px'},k.replace(/_/g,' ')),h('em',{style:'width:150px'},fmtv(k,m)),h('span',{class:'mute small',style:'width:auto'},`n=${m.n} · ${m.note||''}`))),
+   AU.lifecycle?h('div',{class:'small mute',style:'margin-top:8px'},'Lifecycle: '+Object.entries(AU.lifecycle).filter(([,v])=>v).map(([k,v])=>k+' '+v).join(' · ')):h('div',{class:'mute small'},'The auditor reports after the next daily run.'));
+ $('#recov').replaceChildren(...((L.recovery||[]).length?L.recovery.map(r=>h('div',{class:'q'},h('div',{class:'qt'},(r.field||r.action||'').slice(0,150)),h('div',{class:'meta'},`${r.count} application${r.count>1?'s':''} · ${r.class.replace('_',' ')} · ${r.action}`))):[h('div',{class:'mute small'},'Nothing held, or the recovery agent has not run yet.')]));
+
+ const RC=L.recovery_center||{counts:{},groups:{}};
+ const rcRow=(r,btns)=>h('div',{class:'q'},h('div',{class:'qt'},`${r.company} · ${r.title}`),
+   h('div',{class:'meta'},`${(r.state||'').replace(/_/g,' ').toLowerCase()} · ${r.failure||''}`),
+   r.last_verified_action?h('div',{class:'small mute'},'Last check: '+r.last_verified_action):'',
+   h('div',{class:'small'},'Next: '+r.next_action),h('div',{style:'display:flex;gap:6px;flex-wrap:wrap;margin-top:4px'},...btns));
+ const doRC=(job,path,msg)=>async()=>{const r=await post('/api/jobs/'+job+'/'+path);if(msg)alert(typeof msg==='function'?msg(r):msg);load()};
+ const open1=async id=>{const p=await api('/api/jobs/'+id+'/handoff');if(!p)return;if(p.warning&&!confirm(p.warning+'\n\nOpen the application anyway?'))return;window.open(p.url,'_blank');load()};
+ const RG=(title,key,mk)=>[h('div',{class:'small',style:'font-weight:600;margin:10px 0 4px'},`${title} (${(RC.counts||{})[key]||0})`),...((RC.groups||{})[key]||[]).map(mk),...(((RC.groups||{})[key]||[]).length?[]:[h('div',{class:'mute small'},'None')])];
+ const HD=L.holds||{by_code:[],awaiting_answers:[]};
+ $('#holds').replaceChildren(...(HD.by_code.length?HD.by_code.map(g=>h('div',{style:'margin:8px 0'},
+   h('div',{style:'font-weight:600'},`${g.title} (${g.jobs.length}) · acts next: ${g.who}`),h('div',{class:'small mute'},g.next_action),
+   ...g.jobs.slice(0,8).map(j=>h('div',{class:'small',style:'margin-left:8px'},`${j.company}: ${j.title}`+(j.detail?' · '+j.detail:''),' ',g.code==='READY_FOR_REVIEW'?h('button',{onclick:async()=>{await post('/api/jobs/'+j.id+'/approve');load()}},'Approve'):'')))):[h('div',{class:'mute small'},'Nothing is held right now.')]),
+   ...(HD.awaiting_answers.length?[h('div',{class:'small',style:'font-weight:600;margin-top:8px'},'Waiting for your answer (answer once under "Teach the agents" above)'),...HD.awaiting_answers.map(a=>h('div',{class:'small',style:'margin-left:8px'},a.question+' · '+a.jobs.join(', ')))]:[]));
+ $('#rc').replaceChildren(
+   h('div',{class:'counts'},h('span',{class:'chip'},h('b',{},RC.total||0),' in recovery'),h('span',{class:'chip'},h('b',{},RC.success_rate==null?'n/a':RC.success_rate+'%'),' recovered'),h('span',{class:'chip'},h('b',{},RC.avg_recovery_hours==null?'n/a':RC.avg_recovery_hours+' h'),' avg recovery time')),
+   ...RG('Needs your human check (CAPTCHA)','captcha',r=>rcRow(r,[h('button',{class:'primary',onclick:()=>open1(r.id)},'Resume Application'),h('button',{onclick:doRC(r.id,'verify-submission',x=>'State: '+(x.state||'?'))},'Verify Submission'),h('button',{onclick:()=>{if(confirm('Mark as completed and submitted by you?'))doRC(r.id,'verification-complete')()}},'I completed it')])),
+   ...RG('Waiting for a confirmation email','awaiting',r=>rcRow(r,[h('button',{onclick:doRC(r.id,'verify-submission',x=>'State: '+(x.state||'?'))},'Verify Submission')])),
+   ...RG('Needs manual review','manual_review',r=>rcRow(r,[h('button',{onclick:doRC(r.id,'verify-submission',x=>'State: '+(x.state||'?'))},'Verify Submission'),h('button',{onclick:()=>open1(r.id)},'Open application'),h('button',{onclick:doRC(r.id,'approve-retry',x=>x.ok?'Queued for another try; QA runs first.':'Not safe to retry: '+x.reasons.join('; '))},'Approve retry')])),
+   ...RG('Recovered','recovered',r=>rcRow(r,[])),...RG('Duplicates','duplicates',r=>rcRow(r,[])));
+ const mx=Math.max(1,...L.skill_gaps.map(g=>g[1]));
+ $('#gaps').replaceChildren(...(L.skill_gaps.length?L.skill_gaps.map(([s,n])=>h('div',{class:'bar'},h('span',{},s),h('i',{style:`width:${Math.max(3,150*n/mx)}px`}),h('em',{},n+' jobs'))):[h('div',{class:'mute small'},'Fills as the council reviews jobs.')]),
+   h('div',{class:'small mute',style:'margin-top:6px'},'Learning one of these is the surest way to unlock more roles. They are never claimed on a resume until you have used them.'));
+ $('#learnstat').textContent=`Gemini answered ${L.assistant.answered} of ${L.assistant.asked} questions it was asked · ${L.memory_size} answers remembered · council verdicts: ${Object.entries(L.verdicts).map(([k,v])=>k+' '+v).join(', ')||'none yet'}`;
+ $('#mem').replaceChildren(...L.memory.slice(0,12).map(m=>h('div',{class:'mem'},m.question,h('div',{class:'a'},'→ '+m.answer,' ',h('a',{href:'#',onclick:async e=>{e.preventDefault();await post('/api/qa/forget',{question:m.question});load()}},'forget')))));
+}
+async function load(){const d=await api('/api/agents');if(d)render(d)}
+$('#theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=(r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches))?'light':'dark'};
+load();setInterval(load,15000);
+</script>
+</body>
+</html>

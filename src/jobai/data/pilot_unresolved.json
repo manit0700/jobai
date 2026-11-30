@@ -1,0 +1,7 @@
+{
+ "approved_on": "",
+ "approved_by": "",
+ "rule": "These applications are unresolved for pilot reporting: excluded from confirmed-success counts and pilot metrics, still anchors for duplicate and prior-application checks, never retried, resubmitted, withdrawn or modified. Records stay as they are. This bundled copy is empty; your own list lives in pilot_unresolved.json in your profile folder.",
+ "uncertain": [],
+ "weak_evidence": []
+}

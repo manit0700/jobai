@@ -1,0 +1,198 @@
+# JobAI CI: the test suite on Linux, macOS and Windows, plus a parse check of both installers.
+# Prepared for the public repository; it needs no credentials and talks to no cloud project.
+#
+# Tests left out here (they also run on the developer's machine, see scripts/cloud_test/run.sh):
+#   scripts/cloud_test/local_only.txt     whole test files that need the developer's private applicant evidence (~/.jobai-evidence);
+#                                         CI has no evidence, so they are passed to pytest as --ignore
+#   scripts/cloud_test/cloud_deselect.txt single tests that pass on the developer's Mac but not in a Linux container (--deselect)
+# Tests that need tectonic or poppler (pdftotext, pdfinfo) skip themselves when a tool is missing (tests/tooling.py); both are
+# installed on Linux and macOS below.
+#
+# Cost control. Standard runners are free in a public repository. In a PRIVATE repository they draw on the account's monthly included
+# Actions allowance (macOS minutes cost about 10x Linux), so there:
+#   * no job runs on push or pull_request: a run happens only when started by hand (Actions tab, or `gh workflow run tests`);
+#   * the test matrix is reduced to Python 3.12 on Ubuntu, macOS and Windows (the 3.11 / 3.13 rows run only in a public repository);
+#   * every job has a hard time limit (timeout-minutes), so a hung job cannot use more than that.
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      os:
+        description: "pytest on one OS only (all = Ubuntu, macOS and Windows). The installer jobs always run on Ubuntu and Windows."
+        type: choice
+        options: [all, ubuntu, macos, windows]
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: pytest (${{ matrix.os }}, Python ${{ matrix.python-version }})
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}   # private repository: manual runs only
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: ${{ matrix.os == 'macos-latest' && 75 || 90 }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # A manual run can pick one OS (re-checking one platform without paying for macOS minutes again); everything else runs all three.
+        os: ${{ fromJSON(inputs.os == 'ubuntu' && '["ubuntu-latest"]' || inputs.os == 'macos' && '["macos-latest"]' || inputs.os == 'windows' && '["windows-latest"]' || '["ubuntu-latest","macos-latest","windows-latest"]') }}
+        python-version: ["3.12"]
+        # pyproject says requires-python >= 3.11: a public repository also tests both ends of the declared range on Linux and macOS.
+        # A private repository runs only the three 3.12 rows above (the include list is empty there).
+        include: ${{ fromJSON((github.event.repository.private || (inputs.os != '' && inputs.os != 'all')) && '[]' || '[{"os":"ubuntu-latest","python-version":"3.11"},{"os":"ubuntu-latest","python-version":"3.13"},{"os":"macos-latest","python-version":"3.11"},{"os":"macos-latest","python-version":"3.13"}]') }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      # No PYTHONUTF8 here on purpose: users do not set it, and on Windows the default text encoding is the ANSI code page (cp1252),
+      # which is what this job has to prove the code survives (tests/test_text_io_encoding.py guards every open/read_text/write_text).
+      # PYTHONIOENCODING only makes the job log (stdout/stderr) UTF-8; files still get the platform default.
+      PYTHONIOENCODING: "utf-8"
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Syntax check every Python file with this interpreter
+        # Imports only cover what the tests load; this also covers scripts/ and lines no test reaches (3.12-only f-strings, PEP 695, ...).
+        run: |
+          python - <<'EOF'
+          import os, sys
+          bad = 0
+          for d, dirs, files in os.walk("."):
+              dirs[:] = [x for x in dirs if x not in (".git", ".venv")]
+              for f in files:
+                  if f.endswith(".py"):
+                      p = os.path.join(d, f)
+                      with open(p, "rb") as fh:
+                          try:
+                              compile(fh.read(), p, "exec", dont_inherit=True)
+                          except SyntaxError as e:
+                              bad += 1
+                              print(f"{p}:{e.lineno}: {e.msg}")
+          sys.exit(1 if bad else 0)
+          EOF
+
+      - name: Install JobAI from pyproject.toml
+        run: python -m pip install -e ".[dev]"
+
+      - name: Playwright Chromium (Linux, with system libraries)
+        if: runner.os == 'Linux'
+        run: python -m playwright install --with-deps chromium
+
+      - name: Playwright Chromium (macOS, Windows)
+        if: runner.os != 'Linux'
+        run: python -m playwright install chromium
+
+      - name: poppler and tectonic (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          mkdir -p "$HOME/.local/bin" && (cd "$HOME/.local/bin" && curl --proto '=https' --tlsv1.2 -fsSL https://drop-sh.fullyjustified.net | sh)
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: poppler and tectonic (macOS)
+        if: runner.os == 'macOS'
+        run: brew install poppler tectonic
+
+      - name: pytest (without the evidence-dependent tests)
+        # PYTHONPATH is built with os.pathsep so the same step works on Windows (;) and POSIX (:).
+        # The test home folder is a temporary directory (tests/conftest.py); nothing reads a real ~/.jobai.
+        run: |
+          python - <<'EOF'
+          import os, subprocess, sys
+          from pathlib import Path
+
+          def entries(name):
+              p = Path("scripts/cloud_test") / name
+              if not p.exists():
+                  return []
+              return [l.strip() for l in p.read_text().splitlines() if l.strip() and not l.lstrip().startswith("#")]
+
+          args = [f"--ignore={t}" for t in entries("local_only.txt")] + [f"--deselect={t}" for t in entries("cloud_deselect.txt")]
+          env = {**os.environ, "PYTHONPATH": os.pathsep.join(["src", "tests", "scripts", "prototypes", "."])}
+          sys.exit(subprocess.call([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", *args], env=env))
+          EOF
+
+  installers:
+    name: installer parse check (${{ matrix.os }})
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}   # private repository: manual runs only
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: bash -n install.sh
+        shell: bash
+        run: bash -n install.sh
+
+      - name: PowerShell parse check of install.ps1
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $tokens = $null; $errors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path .\install.ps1), [ref]$tokens, [ref]$errors) | Out-Null
+          if ($errors.Count -gt 0) { $errors | ForEach-Object { Write-Error $_.ToString() }; exit 1 }
+          Write-Host "install.ps1 parsed: $($tokens.Count) tokens, no errors"
+
+  installer-run:
+    # Runs the real installers end to end (pip, Playwright Chromium, jobai doctor) with -No / --no, so nothing is installed system-wide.
+    # This is the only place install.ps1 is executed on Windows; the parse check above proves syntax only.
+    name: installer run (${{ matrix.os }})
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}   # private repository: manual runs only
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: ./install.sh --no
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          ./install.sh --no
+          .venv/bin/python - <<'EOF'
+          import json, subprocess
+          checks = {c["name"]: c["status"] for c in json.loads(subprocess.run([".venv/bin/jobai", "doctor", "--json"], capture_output=True, text=True).stdout)}
+          print(checks)
+          assert all(checks.get(k) == "ok" for k in ("python", "dependencies", "playwright browser")), checks
+          EOF
+
+      - name: install.ps1 -No (Windows PowerShell 5.1)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -No
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if (-not (Test-Path .\.venv\Scripts\jobai.exe)) { Write-Error "no jobai.exe in .venv\Scripts"; exit 1 }
+          $checks = .\.venv\Scripts\jobai.exe doctor --json | Out-String | ConvertFrom-Json     # exit 1 is expected: no JOBAI_HOME yet
+          $checks | Format-Table name, status, detail -AutoSize | Out-String -Width 200 | Write-Host
+          foreach ($k in "python", "dependencies", "playwright browser") {
+            $c = $checks | Where-Object { $_.name -eq $k }
+            if (-not $c -or $c.status -ne "ok") { Write-Error "doctor check '$k' is not ok"; exit 1 }
+          }
+          exit 0

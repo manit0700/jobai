@@ -1,0 +1,19 @@
+title: Full-Stack Software Engineer, New Grad
+Who we are
+A small product team building a scheduling tool for clinics.
+
+What you will do:
+- Build end-to-end features with React, TypeScript and Next.js on the front end and Node.js with Express on the back end
+- Design REST APIs and database schemas in PostgreSQL
+- Deploy to Vercel and keep the app fast and responsive
+- Write tests with Playwright and Vitest
+
+Requirements:
+- Experience building web applications with React and TypeScript
+- Experience with Node.js and SQL
+- Comfortable with Git and code reviews
+
+Nice to have:
+- Experience with Angular or Vue
+- Familiarity with MongoDB
+- Mobile development with Flutter

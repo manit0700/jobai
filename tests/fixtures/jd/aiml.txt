@@ -1,0 +1,19 @@
+title: Machine Learning Engineer, New Grad
+About us
+We use computer vision to inspect manufactured parts.
+
+Responsibilities:
+- Train and evaluate deep learning models for image classification using PyTorch
+- Build data preparation pipelines in Python with pandas and NumPy
+- Run experiments, track metrics and compare model variants
+- Package models behind APIs with FastAPI and Docker
+
+Requirements:
+- Experience with Python and PyTorch or TensorFlow
+- Understanding of CNNs, transfer learning and model evaluation
+- Familiarity with scikit-learn and OpenCV
+
+Preferred:
+- Experience with MLOps tooling
+- Familiarity with AWS SageMaker
+- Experience with Spark
